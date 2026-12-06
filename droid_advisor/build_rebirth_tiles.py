@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from .cycles import CYCLES, MAX_REBIRTH
-from .engine import canonical
+from .engine import rebirth_uses
 from .qualities import quality_table
 from .rebirth_metadata import CREDIT_COSTS, REGULAR_REBIRTH_NOVA, SUPER_REBIRTH_REWARDS, rarity_for
 
@@ -29,6 +29,10 @@ QUALITY_COLORS = {
     # and white star points.
     "STELLAR": "#fbbf24",
     "KYBER": "#63df84",
+    "KYBER_GREEN": "#63df84",
+    "KYBER_BLUE": "#55baff",
+    "KYBER_PURPLE": "#bf7bff",
+    "KYBER_YELLOW": "#ffe16b",
     "SCOURGE": "#dc78ff",
 }
 RARITY_COLORS = {
@@ -57,11 +61,7 @@ FONT_REWARD = font("arialbd.ttf", 17)
 
 
 def next_use(cycle: int, rank: int, droid: str) -> int | None:
-    target = canonical(droid)
-    for future_rank in range(rank + 1, MAX_REBIRTH + 1):
-        if any(canonical(name) == target for name in CYCLES[cycle][future_rank - 1]):
-            return future_rank
-    return None
+    return min((rb for rb, _, _ in rebirth_uses(cycle, droid) if rb > rank), default=None)
 
 
 def stellar_icon(size: int, seed: int) -> Image.Image:
@@ -209,7 +209,7 @@ def main() -> None:
     parser.add_argument(
         "--replace-all",
         action="store_true",
-        help="Regenerate all 240 cards in the consistent Droid Advisor layout.",
+        help="Regenerate all rebirth cards in the consistent Droid Advisor layout.",
     )
     args = parser.parse_args()
     written = 0

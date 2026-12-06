@@ -90,7 +90,7 @@ function renderTable() {
 
 async function loadDroids() {
   try {
-    const response = await fetch("/assets/all-droid-income.json?v=v137-20261101");
+    const response = await fetch("/assets/all-droid-income.json?v=v142-20261206");
     if (!response.ok) throw new Error(`Droid income request failed: ${response.status}`);
     allDroidData = await response.json();
     [searchInput, rarityFilter, roleFilter, kindFilter].forEach((control) => control.addEventListener("input", renderTable));

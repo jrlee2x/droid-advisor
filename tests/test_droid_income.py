@@ -8,9 +8,9 @@ def test_all_droid_roster_is_complete_and_unique():
     names = [droid["name"] for droid in payload["droids"]]
 
     assert len(STANDARD_DROIDS) == 73
-    assert len(FUSION_RECIPES) == 17
-    assert len(ICONIC_DROIDS) == 11
-    assert payload["totals"]["all"] == 101
+    assert len(FUSION_RECIPES) == 28
+    assert len(ICONIC_DROIDS) == 13
+    assert payload["totals"]["all"] == 114
     assert len(names) == len(set(names))
 
 
@@ -18,7 +18,7 @@ def test_fixed_income_rows_have_all_nine_variant_keys():
     payload = all_droids_payload()
     fixed_rows = [droid for droid in payload["droids"] if droid["kind"] != "ICONIC"]
 
-    assert len(fixed_rows) == 90
+    assert len(fixed_rows) == 101
     assert all(tuple(droid["income_per_second"]) == INCOME_VARIANTS for droid in fixed_rows)
 
 
@@ -32,4 +32,4 @@ def test_current_source_now_documents_previously_missing_rates():
     ]
 
     assert missing == []
-    assert payload["totals"]["documented_fixed_values"] == 810
+    assert payload["totals"]["documented_fixed_values"] == 909

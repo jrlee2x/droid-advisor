@@ -611,7 +611,7 @@ def blueprint_details(tokens: list[OcrToken]) -> tuple[str | None, str | None]:
     rarity = next(iter(rarities)) if len(rarities) == 1 else None
     if finish == "KYBER":
         colours = re.findall(
-            r"\b(?:KYBER[\s_-]+(GREEN|BLUE|PURPLE)|(GREEN|BLUE|PURPLE)[\s_-]+KYBER)\b", words,
+            r"\b(?:KYBER[\s_-]+(GREEN|BLUE|PURPLE|YELLOW)|(GREEN|BLUE|PURPLE|YELLOW)[\s_-]+KYBER)\b", words,
         )
         colours = {left or right for left, right in colours}
         if len(colours) == 1:

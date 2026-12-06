@@ -199,6 +199,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   },
   "2": {
@@ -401,6 +451,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   },
   "3": {
@@ -603,6 +703,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   },
   "4": {
@@ -805,6 +955,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   },
   "5": {
@@ -1007,6 +1207,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   },
   "6": {
@@ -1209,6 +1459,56 @@
       "KYBER",
       "KYBER",
       "KYBER"
+    ],
+    "41": [
+      "GALACTIC",
+      "STELLAR",
+      "KYBER"
+    ],
+    "42": [
+      "STELLAR",
+      "KYBER",
+      "KYBER"
+    ],
+    "43": [
+      "STELLAR",
+      "KYBER",
+      "KYBER_BLUE"
+    ],
+    "44": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_BLUE"
+    ],
+    "45": [
+      "STELLAR",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "46": [
+      "KYBER",
+      "KYBER_BLUE",
+      "KYBER_PURPLE"
+    ],
+    "47": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_PURPLE"
+    ],
+    "48": [
+      "KYBER_BLUE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "49": [
+      "KYBER_PURPLE",
+      "KYBER_PURPLE",
+      "KYBER_YELLOW"
+    ],
+    "50": [
+      "KYBER_PURPLE",
+      "KYBER_YELLOW",
+      "KYBER_YELLOW"
     ]
   }
 }

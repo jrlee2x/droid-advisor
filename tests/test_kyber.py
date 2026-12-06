@@ -23,7 +23,7 @@ def test_groundmech_owned_panel_and_focused_header(name):
     assert selected_droid(identity + controls, 1000, 1000)[0] == "GROUNDMECH"
     assert advise(1, 34, name).next_needed == 37
     assert advise(4, 34, name).next_needed == 38
-    assert advise(4, 38, name).safe_to_sell
+    assert advise(4, 38, name).fusion_for == "SCRP-R"
 
 
 def test_groundmech_split_title():
@@ -61,8 +61,8 @@ def test_kyber_ocr_does_not_mistake_blueprint_for_blue_activation():
     assert high_value_spawn([token("Kyber Droid (Mythic) spawned at the Sandcrawler")], 1000, 1000) == ("KYBER", "MYTHIC")
 
 
-def test_rank_40_is_recognized_without_accepting_41():
-    assert rebirth_rank([token("Rank 40")]) == 40
-    assert rebirth_rank([token("Rank 41")]) is None
-    assert completed_rebirth([token("40", 180, 790)], 1000, 1000) == 40
-    assert completed_rebirth([token("41", 180, 790)], 1000, 1000) is None
+def test_rank_50_is_recognized_without_accepting_51():
+    assert rebirth_rank([token("Rank 50")]) == 50
+    assert rebirth_rank([token("Rank 51")]) is None
+    assert completed_rebirth([token("50", 180, 790)], 1000, 1000) == 50
+    assert completed_rebirth([token("51", 180, 790)], 1000, 1000) is None

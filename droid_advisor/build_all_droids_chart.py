@@ -104,7 +104,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
     draw.text((190, 35), "DROID ADVISOR ALL-DROID INCOME CHART", font=TITLE, fill=INK)
     draw.text(
         (194, 116),
-        "101 DROIDS  •  73 STANDARD  •  17 FUSION  •  11 ICONIC  •  BASE CREDITS PER SECOND",
+        f"{len(payload['droids'])} DROIDS  •  {len(STANDARD_DROIDS)} STANDARD  •  {len(FUSION_RECIPES)} FUSION  •  {len(ICONIC_DROIDS)} ICONIC  •  BASE CREDITS PER SECOND",
         font=SUBTITLE,
         fill=CYAN,
     )

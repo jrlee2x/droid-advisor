@@ -215,7 +215,7 @@ def test_fusion_income_and_corrected_names_match_current_references():
 
 
 def test_update_132_extends_every_cycle_and_wraps_after_cycle_six():
-    assert MAX_REBIRTH == 40
+    assert MAX_REBIRTH == 50
     assert set(CYCLES) == {1, 2, 3, 4, 5, 6}
     assert all(len(rows) == MAX_REBIRTH for rows in CYCLES.values())
     assert next_cycle(4) == 5
@@ -731,7 +731,7 @@ def test_blueprint_finish_and_rarity_are_optional_context():
 def test_rebirth_rank_accepts_update_132_range_only():
     assert rebirth_rank([_token("Rank 35", 100, 30)]) == 35
     assert rebirth_rank([_token("Rank 40", 100, 30)]) == 40
-    assert rebirth_rank([_token("Rank 41", 100, 30)]) is None
+    assert rebirth_rank([_token("Rank 51", 100, 30)]) is None
 
 
 def test_high_value_spawn_filter_is_strict():
@@ -1019,12 +1019,12 @@ def test_update_release_requires_filename_to_match_tag_exactly():
         raise AssertionError("mismatched installer filename was accepted")
 
 
-def test_active_rebirth_wraps_after_rank_40():
+def test_active_rebirth_wraps_after_rank_50():
     assert active_rebirth(4, 34) == (4, 35)
     assert active_rebirth(4, 35) == (4, 36)
-    assert active_rebirth(4, 40) == (5, 1)
-    assert active_rebirth(5, 40) == (6, 1)
-    assert active_rebirth(6, 40) == (1, 1)
+    assert active_rebirth(4, 50) == (5, 1)
+    assert active_rebirth(5, 50) == (6, 1)
+    assert active_rebirth(6, 50) == (1, 1)
 
 
 def test_saved_config_is_normalized_and_written_atomically(monkeypatch, tmp_path):
@@ -1048,7 +1048,7 @@ def test_saved_config_is_normalized_and_written_atomically(monkeypatch, tmp_path
     )
     normalized = config.load_config()
     assert normalized["cycle"] == 1
-    assert normalized["completed_rebirth"] == 40
+    assert normalized["completed_rebirth"] == 50
     assert normalized["spawn_alert_sound"] == "droid_chime"
     assert normalized["spawn_alert_volume"] == 70
     assert normalized["spawn_alert_min_variant"] == "BESKAR"

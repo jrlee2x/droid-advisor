@@ -3,9 +3,11 @@
 import re
 from dataclasses import dataclass
 from difflib import SequenceMatcher
+from functools import lru_cache
 
 from .cycles import CYCLES
-from .qualities import QUALITY_ORDER, quality_table
+from .qualities import QUALITY_ORDER, quality_covers, quality_table
+from .fusion_recipes import FUSION_RECIPES
 
 ALIASES = {
     "GROUNDMEC": "GROUNDMECH",
@@ -25,7 +27,28 @@ def canonical(name: str) -> str:
     return ALIASES.get(value, value)
 
 
-ALL_DROIDS = sorted({name for rows in CYCLES.values() for row in rows for name in row})
+ALL_DROIDS = sorted({name for rows in CYCLES.values() for row in rows for name in row}
+                    | {r["output"] for r in FUSION_RECIPES})
+
+
+@lru_cache(maxsize=2048)
+def rebirth_uses(cycle: int, droid: str, include_ingredients: bool = True) -> tuple[tuple[int, str, str | None], ...]:
+    """Direct uses, component coverage by owned fusions, and future recipe stock."""
+    target = canonical(droid)
+    owned_recipe = next((r for r in FUSION_RECIPES if canonical(r["output"]) == target), None)
+    covers = {target} | ({canonical(n) for n in owned_recipe["ingredients"]} if owned_recipe else set())
+    recipes = {canonical(r["output"]): r for r in FUSION_RECIPES}
+    requirements = quality_table()[str(cycle)]
+    uses = []
+    for rb, names in enumerate(CYCLES[cycle], 1):
+        for name, quality in zip(names, requirements[str(rb)]):
+            if canonical(name) in covers:
+                uses.append((rb, quality, None))
+            elif include_ingredients:
+                recipe = recipes.get(canonical(name))
+                if recipe and target in {canonical(n) for n in recipe["ingredients"]}:
+                    uses.append((rb, quality, recipe["output"]))
+    return tuple(sorted(uses, key=lambda use: (use[0], use[2] is not None)))
 
 
 @dataclass(frozen=True)
@@ -37,6 +60,7 @@ class Advice:
     last_needed: int | None
     quality: str | None = None
     next_required_quality: str | None = None
+    fusion_for: str | None = None
 
     @property
     def message(self) -> str:
@@ -45,38 +69,36 @@ class Advice:
         if self.safe_to_sell:
             suffix = f"LAST NEEDED AT RB{self.last_needed}" if self.last_needed else "NOT USED IN THIS CYCLE"
             return f"SAFE TO SELL: {suffix}"
+        if self.fusion_for:
+            return f"KEEP FOR FUSION: {self.fusion_for} FOR RB{self.next_needed}; CHECK INPUT VARIANTS AND QUANTITIES"
         if (
             self.quality
             and self.next_required_quality
-            and QUALITY_ORDER[self.quality] < QUALITY_ORDER[self.next_required_quality]
+            and not quality_covers(self.quality, self.next_required_quality)
         ):
-            return f"KEEP: UPGRADE TO {self.next_required_quality} FOR RB{self.next_needed}"
+            if self.next_required_quality.startswith("KYBER_") and self.quality == "SCOURGE":
+                return f"KEEP: NEED {self.next_required_quality} OR HIGHER FOR RB{self.next_needed}; SCOURGE DOES NOT COVER KYBER COLOURS"
+            action = "ROLL" if self.next_required_quality.startswith("KYBER_") else "UPGRADE"
+            if action == "ROLL" and not self.quality.startswith("KYBER"):
+                return f"KEEP: UPGRADE TO KYBER, THEN ROLL {self.next_required_quality} FOR RB{self.next_needed}"
+            return f"KEEP: {action} TO {self.next_required_quality} FOR RB{self.next_needed}"
         return f"KEEP: NEEDED AT RB{self.next_needed}"
 
 
 def advise(cycle: int, completed_rebirth: int, droid: str, quality: str | None = None) -> Advice:
-    target = canonical(droid)
     normalized_quality = quality.upper() if quality and quality.upper() in QUALITY_ORDER else None
-    requirements = quality_table()[str(cycle)]
-    appearances = []
-    for rb, required in enumerate(CYCLES[cycle], start=1):
-        for slot, item in enumerate(required):
-            if canonical(item) != target:
-                continue
-            required_quality = requirements[str(rb)][slot]
-            # Any owned quality can satisfy a future requirement. A higher quality
-            # already outranks it, while a lower quality can be upgraded into it.
-            appearances.append((rb, required_quality))
-    future = [(rb, required_quality) for rb, required_quality in appearances if rb > completed_rebirth]
+    appearances = rebirth_uses(cycle, droid)
+    future = [use for use in appearances if use[0] > completed_rebirth]
     next_future = min(future, default=None, key=lambda item: item[0])
     return Advice(
         droid=droid,
         safe_to_sell=not future and normalized_quality != "SCOURGE",
         completed_rebirth=completed_rebirth,
         next_needed=next_future[0] if next_future else None,
-        last_needed=max((rb for rb, _ in appearances), default=None),
+        last_needed=max((use[0] for use in appearances), default=None),
         quality=normalized_quality,
         next_required_quality=next_future[1] if next_future else None,
+        fusion_for=next_future[2] if next_future else None,
     )
 
 

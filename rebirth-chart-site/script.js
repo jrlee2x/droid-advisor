@@ -13,14 +13,14 @@ let activeQuickCycle = "1";
 function showView(view) {
   const isAll = view === "all";
   image.src = isAll
-    ? "/assets/droid-advisor-all-rebirth-cycles.png?v=v137-20261101"
-    : `/assets/rebirth-cycle-${view}.png?v=v137-20261101`;
+    ? "/assets/droid-advisor-all-rebirth-cycles.png?v=v142-20261206"
+    : `/assets/rebirth-cycle-${view}.png?v=v142-20261206`;
   image.alt = isAll
-    ? "All six Droid Advisor rebirth cycles from RB1 through RB40"
-    : `Droid Advisor rebirth Cycle ${view} from RB1 through RB40`;
+    ? "All six Droid Advisor rebirth cycles from RB1 through RB50"
+    : `Droid Advisor rebirth Cycle ${view} from RB1 through RB50`;
   download.href = isAll
-    ? "/assets/droid-advisor-all-rebirth-cycles.png?v=v137-20261101"
-    : `/assets/rebirth-cycle-${view}.png?v=v137-20261101`;
+    ? "/assets/droid-advisor-all-rebirth-cycles.png?v=v142-20261206"
+    : `/assets/rebirth-cycle-${view}.png?v=v142-20261206`;
   download.textContent = isAll ? "Download full chart" : `Download Cycle ${view}`;
   frame.classList.toggle("all", isAll);
   frame.scrollTo({ top: 0, left: 0, behavior: "smooth" });
@@ -53,7 +53,7 @@ function renderQuickCards(cycle) {
       makeTextElement(
         "span",
         "quick-clear",
-        tierLast < 40 ? `Sell from RB${tierLast + 1}` : "Check next cycle",
+        tierLast < 50 ? `Sell from RB${tierLast + 1}` : "Check next cycle",
       ),
     );
     card.append(header);
@@ -64,7 +64,7 @@ function renderQuickCards(cycle) {
       row.className = `quality-${record.quality.toLowerCase()}`;
       row.append(
         makeTextElement("span", "quick-name", record.name),
-        makeTextElement("span", "quick-quality", record.quality),
+        makeTextElement("span", "quick-quality", record.quality.replace("KYBER_BLUE", "K BLUE+").replace("KYBER_PURPLE", "K PURPLE+").replace("KYBER_YELLOW", "K YELLOW") + (record.fusion_last ? ` | F${record.fusion_last}` : "")),
         makeTextElement("strong", "quick-last", `RB${record.last}`),
       );
       list.append(row);
@@ -82,7 +82,7 @@ function setQuickCycle(cycle) {
     button.classList.toggle("active", active);
     button.setAttribute("aria-pressed", String(active));
   });
-  quickDownload.href = `/assets/rebirth-quick-list-cycle-${cycle}.png?v=v137-20261101`;
+  quickDownload.href = `/assets/rebirth-quick-list-cycle-${cycle}.png?v=v142-20261206`;
   quickDownload.textContent = `Download Cycle ${cycle} quick list`;
   renderQuickCards(cycle);
 }
@@ -90,7 +90,7 @@ function setQuickCycle(cycle) {
 async function loadQuickLists() {
   quickGrid.textContent = "Loading quick list…";
   try {
-    const response = await fetch("/assets/rebirth-quick-lists.json?v=v137-20261101");
+    const response = await fetch("/assets/rebirth-quick-lists.json?v=v142-20261206");
     if (!response.ok) throw new Error(`Quick-list request failed: ${response.status}`);
     quickData = await response.json();
     setQuickCycle(activeQuickCycle);

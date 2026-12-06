@@ -1,6 +1,6 @@
 """Verified rebirth-cycle data shared by the workbook and advisor."""
 
-MAX_REBIRTH = 40
+MAX_REBIRTH = 50
 NUM_CYCLES = 6
 
 CYCLES = {
@@ -198,6 +198,71 @@ CYCLES[6] = [
     ('JO9-4MN', 'CYCLO-GRAV', 'TRI-TEK'),
     ('PLNK', 'ECG', 'DRFT-R'),
 ]
+
+
+# v1.42, cross-checked against two independent RB41-50 tables.
+LATE_REBIRTHS = {1: [('SEN-TRI', 'SKM-MR', 'TDA'),
+     ('HV-EE', 'PLNK', 'LNG-SHOT'),
+     ('ARM-CORE', 'GUNRUNNER', 'ECG'),
+     ('FUS-3', 'EGL', 'LEP'),
+     ('SRV-O', 'B2 HEAVY', 'HAUL-R'),
+     ('RO-TOR', 'PZ', 'MPH'),
+     ('BI-BIT', 'TRI-TEK', 'STRIKE-ORB'),
+     ('STRD-3', 'UTIL-TEC', 'SEN-TRI'),
+     ('OPT-AR', 'B2 SUPER', 'TRAK-R'),
+     ('N-UL', 'RIC-1200', 'JO9-4MN')],
+ 2: [('X-ONK', 'LNG-SHOT', 'LOM'),
+     ('QIK-BIT', 'JO9-4MN', 'EGL'),
+     ('OPT-AR', 'BB', 'LNG-SHOT'),
+     ('BI-BIT', 'SEN-TRI', 'KT'),
+     ('LOW-MO', 'PLNK', 'CYCLENS'),
+     ('KL-NK', 'HAUL-R', 'ECG'),
+     ('N-UL', 'MO-TRAK', 'RIC-1200'),
+     ('AX-L', 'GROUNDMECH', 'IG'),
+     ('STRD-3', 'OPTI-POD', 'B1 HEAVY'),
+     ('RO-TOR', 'UTIL-TEC', 'MPH')],
+ 3: [('AXI-POD', 'SEN-TRI', 'TDA'),
+     ('STRD-3', 'R6', 'LO'),
+     ('SCRP-R', 'B1 HEAVY', 'JO9-4MN'),
+     ('SRV-O', 'MPH', 'OPTI-POD'),
+     ('FUS-3', 'EGL', 'GUNRUNNER'),
+     ('ORB-XL', 'KT', 'R2'),
+     ('RIV-3T', 'SNOW MOUSE', 'CYCLENS'),
+     ('MO-TRO', 'PLNK', 'PZ'),
+     ('LOW-MO', 'ORB-WALKER', 'ECG'),
+     ('HV-EE', 'KX', 'BB')],
+ 4: [('LUG-G', 'PZ', 'LNG-SHOT'),
+     ('ORB-XL', 'ORB-WALKER', 'UTIL-TEC'),
+     ('TOR-Q', 'RIC', 'PLNK'),
+     ('SCRP-R', 'ECG', 'LO'),
+     ('AXI-POD', 'BB', 'JO9-4MN'),
+     ('MO-TRO', 'R6', 'AMP WALKER'),
+     ('X-ONK', 'EGL', 'MPH'),
+     ('BI-BIT', 'R2', 'KT'),
+     ('SRV-O', 'TDA', 'HAUL-R'),
+     ('SKM-MR', 'LOADLIFTER', 'STRIKE-ORB')],
+ 5: [('RO-TOR', 'OPTI-POD', 'ECG'),
+     ('N-UL', 'KT', 'MPH'),
+     ('LOW-MO', 'ORB-WALKER', 'KX'),
+     ('LUG-G', 'PZ', 'B1 HEAVY'),
+     ('SCRP-R', 'SEN-TRI', 'GUNRUNNER'),
+     ('QIK-BIT', 'LOM', 'OPTI-POD'),
+     ('ARM-CORE', 'DRFT-R', 'JO9-4MN'),
+     ('AXI-POD', 'MONO-WLKR', 'AMP WALKER'),
+     ('ORB-XL', 'LNG-SHOT', 'PLNK'),
+     ('TOR-Q', 'EGL', 'SNOW MOUSE')],
+ 6: [('MO-TRO', 'BB', 'B1 HEAVY'),
+     ('AX-L', 'HAUL-R', 'TDA'),
+     ('RIV-3T', 'SEN-TRI', 'OPTI-POD'),
+     ('OPT-AR', 'RIC-1200', 'UTIL-TEC'),
+     ('SKM-MR', 'R6', 'KX'),
+     ('TOR-Q', 'RIC', 'ORB-WALKER'),
+     ('HV-EE', 'LNG-SHOT', 'LOADLIFTER'),
+     ('ARM-CORE', 'LEP', 'LO'),
+     ('QIK-BIT', 'GUNRUNNER', 'B2 HEAVY'),
+     ('FUS-3', 'LOM', 'OPTI-STRK')]}
+for _cycle, _rows in LATE_REBIRTHS.items():
+    CYCLES[_cycle].extend(_rows)
 
 
 def next_cycle(cycle: int) -> int:

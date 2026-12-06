@@ -21,7 +21,7 @@ from .rebirth_metadata import rarity_for
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "rebirth-chart-site" / "assets"
-WIDTH, HEIGHT = 2200, 1450
+WIDTH, HEIGHT = 2200, 2200
 
 TITLE = font("ariblk.ttf", 62)
 SUBTITLE = font("arialbd.ttf", 23)
@@ -31,7 +31,7 @@ BODY = font("arialbd.ttf", 18)
 SMALL = font("arialbd.ttf", 14)
 COUNT = font("ariblk.ttf", 22)
 
-ROLE_COLORS = {"WORKER": "#62d27a", "BATTLE": "#ff5964", "ASTRO": "#c875e1"}
+ROLE_COLORS = {"WORKER": "#62d27a", "BATTLE": "#ff5964", "ASTRO": "#c875e1", "PROTOCOL": "#ffd166"}
 
 
 def compact_credits(value: int) -> str:
@@ -81,7 +81,8 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
     logo = fitted_logo((118, 118))
     image.paste(logo, (34, 24), logo)
     draw.text((176, 31), "DROID ADVISOR FUSION CHART", font=TITLE, fill=INK)
-    draw.text((180, 103), "17 RECIPES  •  29 UNIQUE INGREDIENT DROIDS  •  51 TOTAL DROID UNITS", font=SUBTITLE, fill=CYAN)
+    totals = payload["totals"]
+    draw.text((180, 103), f"{totals['recipes']} RECIPES  •  {totals['unique_droids']} UNIQUE INGREDIENT DROIDS  •  {totals['droid_units']} TOTAL DROID UNITS", font=SUBTITLE, fill=CYAN)
     draw.line((34, 151, WIDTH - 34, 151), fill=ORANGE, width=4)
 
     recipes = list(payload["recipes"])
@@ -119,9 +120,9 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
             draw.text((x + 16, card_y + 64), ingredients, font=BODY, fill=INK)
         y += ((len(group) + 1) // 2) * 100 + 16
 
-    draw.text((34, 1332), "SCOURGE: LEFT-MOST INGREDIENT + TWO STELLAR / KYBER / SCOURGE INPUTS", font=BODY, fill="#dc78ff")
-    draw.text((34, 1365), "Named recipes only. Lower inputs reduce the output. Check the machine preview; no chip upgrade into Scourge.", font=SMALL, fill=MUTED)
-    draw.text((34, 1394), "Base income excludes Hive Mind. Keep rebirth and Scourgedex stock before consuming ingredients.", font=SMALL, fill=MUTED)
+    draw.text((34, HEIGHT - 118), "SCOURGE: LEFT-MOST INGREDIENT + TWO STELLAR / KYBER / SCOURGE INPUTS", font=BODY, fill="#dc78ff")
+    draw.text((34, HEIGHT - 85), "Named recipes only. Check the machine preview; chips now upgrade fusion droids through Kyber, never into Scourge.", font=SMALL, fill=MUTED)
+    draw.text((34, HEIGHT - 56), "Fusion droids cover their recipe components at their current variant. Preserve future rebirth fusion stock.", font=SMALL, fill=MUTED)
     shopping_left = 1490
     draw.rounded_rectangle((shopping_left, 172, WIDTH - 34, HEIGHT - 34), radius=24, fill="#050b14", outline=CYAN, width=3)
     draw.text((shopping_left + 24, 198), "DROIDS TO BUY", font=GROUP, fill=CYAN)
@@ -131,8 +132,9 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
     shopping = list(payload["shopping"])
     column_width = 323
     for index, item in enumerate(shopping):
-        column = index // 15
-        row = index % 15
+        rows_per_column = (len(shopping) + 1) // 2
+        column = index // rows_per_column
+        row = index % rows_per_column
         x = shopping_left + 24 + column * column_width
         item_y = 292 + row * 63
         rarity_color = RARITY_COLORS[str(item["rarity"])]
@@ -143,7 +145,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
         draw.text((x + column_width - 20 - quantity_width, item_y), quantity, font=COUNT, fill=ORANGE)
         draw.line((x, item_y + 42, x + column_width - 20, item_y + 42), fill="#13243a", width=1)
 
-    draw.text((shopping_left + 24, HEIGHT - 78), "TOTAL: 51 DROID UNITS", font=GROUP, fill=ORANGE)
+    draw.text((shopping_left + 24, HEIGHT - 78), f"TOTAL: {totals['droid_units']} DROID UNITS", font=GROUP, fill=ORANGE)
     return image
 
 

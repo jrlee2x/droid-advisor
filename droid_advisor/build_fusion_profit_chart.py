@@ -47,6 +47,8 @@ INGREDIENT_ALIASES = {
     "B2 HEAVY": "B2 Heavy",
     "B2 SUPER": "B2 Super",
     "MOUSE": "Mouse",
+    "IMPERIAL PROBE": "Imperial Probe",
+    "SENATE HOVERCAM": "Senate Hovercam",
 }
 
 
@@ -138,7 +140,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
     totals = payload["totals"]
     draw.text(
         (192, 111),
-        f"17 RECIPES  •  {totals['gain']} GAIN CELLS  •  {totals['loss']} LOSS CELLS  •  {totals['undocumented']} N/A",
+        f"{len(comparisons)} RECIPES  •  {totals['gain']} GAIN CELLS  •  {totals['loss']} LOSS CELLS  •  {totals['undocumented']} N/A",
         font=SUBTITLE,
         fill=CYAN,
     )
@@ -172,7 +174,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
             draw.rectangle((MARGIN, y, WIDTH - MARGIN, y + ROW_HEIGHT - 2), fill=row_fill)
             draw.text((MARGIN + 16, y + 9), comparison["output"], font=NAME, fill=rarity_color)
             role = comparison["role"]
-            draw.text((MARGIN + 206, y + 13), role, font=SMALL, fill={"WORKER": GAIN, "BATTLE": LOSS, "ASTRO": "#c875e1"}[role])
+            draw.text((MARGIN + 206, y + 13), role, font=SMALL, fill={"WORKER": GAIN, "BATTLE": LOSS, "ASTRO": "#c875e1", "PROTOCOL": "#ffd166"}[role])
             ingredients = " + ".join(comparison["ingredients"])
             draw.text((MARGIN + 16, y + 38), ingredients, font=SMALL, fill=MUTED)
 

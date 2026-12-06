@@ -12,6 +12,7 @@ from .build_rebirth_tiles import WIDTH as CARD_WIDTH
 from .build_rebirth_tiles import QUALITY_COLORS, RARITY_COLORS, render_card
 from .cycles import CYCLES, MAX_REBIRTH, NUM_CYCLES
 from .qualities import QUALITY_ORDER, quality_table
+from .engine import rebirth_uses
 from .rebirth_metadata import rarity_for
 
 
@@ -27,7 +28,7 @@ MUTED = "#9cb0c8"
 CYAN = "#34d7ff"
 ORANGE = "#ff9d00"
 PINK = "#ff2870"
-GAME_UPDATE = "1.37"
+GAME_UPDATE = "1.42"
 
 
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
@@ -62,6 +63,10 @@ QUALITY_SHORT = {
     "GALACTIC": "GALACTIC",
     "STELLAR": "STELLAR",
     "KYBER": "KYBER",
+    "KYBER_GREEN": "K GREEN+",
+    "KYBER_BLUE": "K BLUE+",
+    "KYBER_PURPLE": "K PURPLE+",
+    "KYBER_YELLOW": "K YELLOW",
     "SCOURGE": "SCOURGE",
 }
 LIST_WIDTH = 2200
@@ -118,6 +123,22 @@ def prep_records(cycle: int) -> dict[str, list[dict[str, object]]]:
             if QUALITY_ORDER[quality] > QUALITY_ORDER[str(record["quality"])]:
                 record["quality"] = quality
 
+    # Keep ingredient stock through the last required fusion, too.
+    from .fusion_recipes import FUSION_RECIPES
+    ingredient_names = {name for recipe in FUSION_RECIPES for name in recipe["ingredients"]}
+    for name in ingredient_names | set(records):
+        uses = rebirth_uses(cycle, name)
+        if not uses:
+            continue
+        record = records.setdefault(name, {"name": name, "rarity": rarity_for(name),
+                                           "first": uses[0][0], "last": uses[-1][0], "quality": "BASE"})
+        record["last"] = max(int(record["last"]), uses[-1][0])
+        for _, needed_quality, reason in uses:
+            if reason is None and QUALITY_ORDER[needed_quality] > QUALITY_ORDER[str(record["quality"])]:
+                record["quality"] = needed_quality
+        # Recipe inputs can be mixed. Do not imply the output's colour must be
+        # supplied on every ingredient; the machine preview decides that.
+        record["fusion_last"] = max((rb for rb, _, reason in uses if reason), default=None)
     grouped = {rarity: [] for rarity in RARITY_ORDER}
     for record in records.values():
         grouped[str(record["rarity"])].append(record)
@@ -128,9 +149,10 @@ def prep_records(cycle: int) -> dict[str, list[dict[str, object]]]:
 
 def prep_list_landscape(cycle: int) -> Image.Image:
     """Render all five rarity lists side by side for one cycle."""
-    image = starfield((LIST_WIDTH, LIST_HEIGHT), 8000 + cycle)
-    draw = ImageDraw.Draw(image)
     grouped = prep_records(cycle)
+    list_height = max(LIST_HEIGHT, 260 + max(len(rows) for rows in grouped.values()) * 30)
+    image = starfield((LIST_WIDTH, list_height), 8000 + cycle)
+    draw = ImageDraw.Draw(image)
 
     logo = fitted_logo((82, 82))
     image.paste(logo, (28, 18), logo)
@@ -144,7 +166,7 @@ def prep_list_landscape(cycle: int) -> Image.Image:
     padding = 24
     gap = 12
     card_top = 134
-    card_bottom = 650
+    card_bottom = list_height - 50
     card_width = (LIST_WIDTH - padding * 2 - gap * (len(RARITY_ORDER) - 1)) // len(RARITY_ORDER)
     for index, rarity in enumerate(RARITY_ORDER):
         records = grouped[rarity]
@@ -176,13 +198,13 @@ def prep_list_landscape(cycle: int) -> Image.Image:
             quality_text = QUALITY_SHORT[quality]
             quality_width = draw.textlength(quality_text, font=LIST_SMALL)
             draw.text((right - 68 - quality_width, row_y + 5), quality_text, font=LIST_SMALL, fill=MUTED)
-            last_text = f"RB{last}"
+            last_text = f"F{last}" if record.get("fusion_last") == last else f"RB{last}"
             last_width = draw.textlength(last_text, font=LIST_ROW)
             draw.text((right - 14 - last_width, row_y + 1), last_text, font=LIST_ROW, fill=INK)
             row_y += 30
 
-    footer = "SCOURGE COVERS ANY VARIANT OF THE SAME DROID. CHECK SCOURGEDEX / FUSION AND THE NEXT CYCLE BEFORE SELLING."
-    draw_centered(draw, 669, footer, LIST_SMALL, ORANGE, LIST_WIDTH)
+    footer = "KYBER COLOUR MINIMUMS APPLY; SCOURGE DOES NOT COVER THEM. F = KEEP FOR A REQUIRED FUSION. CHECK NEXT CYCLE BEFORE SELLING."
+    draw_centered(draw, list_height - 31, footer, LIST_SMALL, ORANGE, LIST_WIDTH)
     return image
 
 
@@ -196,6 +218,7 @@ def prep_json() -> dict[str, dict[str, list[dict[str, object]]]]:
                     "name": str(record["name"]),
                     "quality": str(record["quality"]),
                     "last": int(record["last"]),
+                    "fusion_last": record.get("fusion_last"),
                 }
                 for record in records
             ]
@@ -223,7 +246,7 @@ def cycle_chart(cycle: int, stack: Image.Image) -> Image.Image:
     draw = ImageDraw.Draw(image)
     draw.rounded_rectangle((padding, 18, width - padding, 84), radius=18, fill=PANEL, outline=ORANGE, width=3)
     draw_centered(draw, 25, f"REBIRTH CYCLE {cycle}", CYCLE_TITLE, INK, width)
-    draw_centered(draw, 59, "RB1-40 | SCOURGE COVERS ANY VARIANT", CYCLE_META, CYAN, width)
+    draw_centered(draw, 59, f"RB1-{MAX_REBIRTH} | KYBER COLOUR MINIMUMS APPLY", CYCLE_META, CYAN, width)
     image.paste(stack, (padding, header))
     return image
 
@@ -243,14 +266,14 @@ def master_chart(stacks: dict[int, Image.Image]) -> Image.Image:
     image.alpha_composite(logo, (padding + 2, 26)) if image.mode == "RGBA" else image.paste(logo, (padding + 2, 26), logo)
     draw.text((206, 36), "DROID ADVISOR", font=TITLE, fill=INK)
     draw.text((209, 116), "COMPLETE REBIRTH CYCLE CHART", font=SUBTITLE, fill=CYAN)
-    draw.text((209, 153), f"UPDATE {GAME_UPDATE}  •  CYCLES 1-{NUM_CYCLES}  •  RB1-RB{MAX_REBIRTH}  •  SCOURGE COVERS ANY VARIANT OF THE SAME DROID", font=SUBTITLE, fill=MUTED)
+    draw.text((209, 153), f"UPDATE {GAME_UPDATE}  •  CYCLES 1-{NUM_CYCLES}  •  RB1-RB{MAX_REBIRTH}  •  KYBER COLOUR MINIMUMS APPLY", font=SUBTITLE, fill=MUTED)
     draw.line((padding, masthead - 10, width - padding, masthead - 10), fill=ORANGE, width=4)
 
     for index, cycle in enumerate(range(1, NUM_CYCLES + 1)):
         x = padding + index * (CARD_WIDTH + gap)
         draw.rounded_rectangle((x, masthead + 2, x + CARD_WIDTH, masthead + 66), radius=18, fill=PANEL, outline=ORANGE, width=3)
         draw_centered_in_box(draw, (x, masthead + 11, x + CARD_WIDTH, masthead + 48), f"REBIRTH CYCLE {cycle}", CYCLE_TITLE, INK)
-        draw_centered_in_box(draw, (x, masthead + 45, x + CARD_WIDTH, masthead + 64), "40 REBIRTHS", CYCLE_META, CYAN)
+        draw_centered_in_box(draw, (x, masthead + 45, x + CARD_WIDTH, masthead + 64), f"{MAX_REBIRTH} REBIRTHS", CYCLE_META, CYAN)
         image.paste(stacks[cycle], (x, masthead + column_header))
     return image
 
@@ -313,7 +336,7 @@ def build() -> None:
     if set(CYCLES) != set(range(1, NUM_CYCLES + 1)):
         raise ValueError("Cycle numbers are incomplete")
     if any(len(rows) != MAX_REBIRTH for rows in CYCLES.values()):
-        raise ValueError("Every cycle must include RB1 through RB40")
+        raise ValueError(f"Every cycle must include RB1 through RB{MAX_REBIRTH}")
 
     ASSETS.mkdir(parents=True, exist_ok=True)
     quick_data = prep_json()

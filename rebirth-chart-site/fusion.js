@@ -1,4 +1,4 @@
-const rarityOrder = ["MYTHIC", "LEGENDARY", "EPIC", "RARE"];
+const rarityOrder = ["MYTHIC", "LEGENDARY", "EPIC", "RARE", "COMMON"];
 const groups = document.querySelector("#fusion-groups");
 const shoppingGrid = document.querySelector("#shopping-grid");
 const copyButton = document.querySelector("#copy-shopping");
@@ -312,9 +312,9 @@ async function copyShoppingList() {
 async function loadFusionData() {
   try {
     const [fusionResponse, chipResponse, impactResponse] = await Promise.all([
-      fetch("/assets/fusion-recipes.json?v=v137-20261101"),
-      fetch("/assets/upgrade-chip-costs.json?v=v137-20261101"),
-      fetch("/assets/fusion-profitability.json?v=v137-20261101"),
+      fetch("/assets/fusion-recipes.json?v=v142-20261206"),
+      fetch("/assets/upgrade-chip-costs.json?v=v142-20261206"),
+      fetch("/assets/fusion-profitability.json?v=v142-20261206"),
     ]);
     if (!fusionResponse.ok) throw new Error(`Fusion request failed: ${fusionResponse.status}`);
     if (!chipResponse.ok) throw new Error(`Chip-cost request failed: ${chipResponse.status}`);

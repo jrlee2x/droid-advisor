@@ -13,7 +13,8 @@ from typing import Any
 
 from .cycles import CYCLES
 from .engine import canonical
-from .qualities import QUALITY_ORDER, quality_table
+from .fusion_recipes import FUSION_RECIPES
+from .qualities import QUALITY_ORDER, quality_covers, quality_table
 
 
 SCHEMA_VERSION = 2
@@ -100,11 +101,13 @@ class InventoryAssessment:
     def message(self) -> str:
         if self.next_needed is None:
             return "NOT NEEDED AGAIN THIS CYCLE"
+        if self.covered and self.quantity <= 0:
+            return f"COVERED BY OWNED FUSION FOR RB{self.next_needed}"
         if self.quantity <= 0:
             return f"KEEP: NEED {self.next_required_quality} AT RB{self.next_needed}; NONE OWNED"
         if self.covered:
             return f"DUPLICATE: ALREADY OWN {self.owned_quality}; COVERED FOR RB{self.next_needed}"
-        if QUALITY_ORDER[self.owned_quality] >= QUALITY_ORDER[self.next_required_quality]:
+        if quality_covers(self.owned_quality, self.next_required_quality):
             return f"KEEP: OWN {self.owned_quality}; NEED {self.required_quality} LATER"
         return f"KEEP/UPGRADE: OWN {self.owned_quality}, NEED {self.next_required_quality} AT RB{self.next_needed}"
 
@@ -441,7 +444,13 @@ class InventoryLedger:
         next_rb = min(rb for rb, _ in future)
         next_quality = next(quality for rb, quality in future if rb == next_rb)
         max_quality = max((quality for _, quality in future), key=QUALITY_ORDER.get)
-        covered = bool(entry and entry.quantity > 0 and QUALITY_ORDER[entry.quality] >= QUALITY_ORDER[max_quality])
+        candidates = [unit for unit in self.list_units() if any(
+            canonical(name) == target for name in (
+                [unit.droid] + next((list(r["ingredients"]) for r in FUSION_RECIPES
+                                    if canonical(r["output"]) == canonical(unit.droid)), [])
+            ))]
+        covered = bool(candidates) and all(any(quality_covers(unit.finish, quality) for unit in candidates)
+                                           for _, quality in future)
         return InventoryAssessment(
             droid=droid,
             quantity=entry.quantity if entry else 0,

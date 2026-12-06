@@ -14,10 +14,11 @@ QUALITY_ORDER = {
     "GALACTIC": 5,
     "STELLAR": 6,
     "KYBER": 7,
-    # Activation colours are forms of the same rebirth tier.
+    # Display order only. Use quality_covers for rebirth eligibility.
     "KYBER_GREEN": 7,
-    "KYBER_BLUE": 7,
-    "KYBER_PURPLE": 7,
+    "KYBER_BLUE": 7.1,
+    "KYBER_PURPLE": 7.2,
+    "KYBER_YELLOW": 7.3,
     "SCOURGE": 8,
 }
 
@@ -42,6 +43,15 @@ RARITY_ORDER = {
 SPAWN_VARIANTS = tuple(SPAWN_VARIANT_ORDER)
 RARITIES = tuple(RARITY_ORDER)
 INVENTORY_RARITIES = RARITIES + ("ICONIC",)
+
+ACTIVE_KYBER = ("KYBER_GREEN", "KYBER_BLUE", "KYBER_PURPLE", "KYBER_YELLOW")
+
+
+def quality_covers(owned: str, required: str) -> bool:
+    """Scourge substitutes for tiers, but never a required Kyber colour."""
+    if required in ACTIVE_KYBER:
+        return owned in ACTIVE_KYBER and ACTIVE_KYBER.index(owned) >= ACTIVE_KYBER.index(required)
+    return QUALITY_ORDER.get(owned, -1) >= QUALITY_ORDER.get(required, 99)
 
 
 @lru_cache(maxsize=1)

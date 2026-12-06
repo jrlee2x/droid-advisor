@@ -49,13 +49,16 @@ def test_scourge_inventory_round_trip_and_kyber_requirement(tmp_path):
 
 
 @pytest.mark.parametrize("cycle", range(1, 7))
-def test_every_rebirth_slot_accepts_same_droid_scourge(cycle):
+def test_scourge_keeps_future_requirements_but_requires_kyber_colors(cycle):
     for rank, names in enumerate(CYCLES[cycle], 1):
         for name in names:
             advice = advise(cycle, rank - 1, name, "SCOURGE")
             assert not advice.safe_to_sell
             assert "UPGRADE" not in advice.message
             assert advice.next_needed == rank
+            required = quality_table()[str(cycle)][str(rank)][names.index(name)]
+            if required.startswith("KYBER_"):
+                assert "SCOURGE DOES NOT COVER KYBER COLOURS" in advice.message
 
 
 def test_scourge_after_last_rebirth_use_does_not_get_sell_banner():

@@ -118,7 +118,7 @@ def confirm(app, name="R2", source="card"):
 @pytest.mark.parametrize("source", ["card", "blueprint"])
 def test_switching_from_r2_removes_sell_message_before_new_title_is_confirmed(app, source):
     ticket = confirm(app, source=source)
-    assert "R2" in ticket.message and "NO MORE REBIRTH USE" in ticket.message
+    assert "R2" in ticket.message and "KEEP: NEEDED AT RB48" in ticket.message
     assert scan(app, "GROUNDMECH", source=source) == [("advice_clear", None)]
     result = scan(app, "GROUNDMECH", source=source)
     assert "GROUNDMECH" in result[0][1].message and "KEEP: NEEDED AT RB38" in result[0][1].message
@@ -370,12 +370,20 @@ def test_unsupported_catalog_names_never_get_rebirth_sell_advice(app):
 
 
 def test_all_cycle_rank_droid_decisions_match_remaining_requirements():
-    for cycle, rows in CYCLES.items():
-        for completed in range(41):
-            for name in ALL_DROIDS:
-                future = [index for index, row in enumerate(rows, 1)
-                          if index > completed and name in row]
-                result = advise(cycle, completed, name)
+    import json
+    from pathlib import Path
+    reference = json.loads((Path(__file__).parent / 'fixtures/update-v1.42.json').read_text())
+    recipes = {canonical(r['name']): {canonical(n) for n in r['inputs']} for r in reference['recipes']}
+    for cycle, rows in reference['cycles'].items():
+        for name in ALL_DROIDS:
+            key = canonical(name)
+            coverage = {key} | recipes.get(key, set())
+            uses = [row['to'] for row in rows if any(
+                canonical(d['droidName']) in coverage or key in recipes.get(canonical(d['droidName']), set())
+                for d in row['requiredDroids'])]
+            for completed in range(51):
+                future = [rank for rank in uses if rank > completed]
+                result = advise(int(cycle), completed, name)
                 assert result.safe_to_sell == (not future), (cycle, completed, name)
                 assert result.next_needed == (min(future) if future else None)
 

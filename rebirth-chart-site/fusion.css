@@ -409,3 +409,8 @@
   .chart-lightbox-controls .chart-lightbox-close { margin-left: auto; }
   .chart-lightbox-help { display: none; }
 }
+
+.quality-kyber_blue { --quality-color: #55baff; color: #55baff; }
+.quality-kyber_purple { --quality-color: #bf7bff; color: #bf7bff; }
+.quality-kyber_yellow { --quality-color: #ffe16b; color: #ffe16b; }
+.role-protocol { --role-color: #ffd166; }

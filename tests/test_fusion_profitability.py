@@ -8,9 +8,9 @@ def comparison_for(payload, name):
 def test_fusion_profitability_covers_every_recipe_and_variant():
     payload = fusion_profitability_payload()
 
-    assert payload["totals"]["recipes"] == 17
-    assert payload["totals"]["variant_comparisons"] == 153
-    assert len(payload["comparisons"]) == 17
+    assert payload["totals"]["recipes"] == 28
+    assert payload["totals"]["variant_comparisons"] == 252
+    assert len(payload["comparisons"]) == 28
     assert all(tuple(comparison["variants"]) == tuple(payload["variants"]) for comparison in payload["comparisons"])
 
 
