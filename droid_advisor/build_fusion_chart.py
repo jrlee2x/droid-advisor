@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
+from datetime import date
+from decimal import Decimal
 from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from .build_rebirth_chart import BG, CYAN, INK, MUTED, ORANGE, PANEL, fitted_logo, font, starfield
-from .build_rebirth_tiles import RARITY_COLORS
+from .build_rebirth_chart import CYAN, INK, MUTED, ORANGE, PANEL, fitted_logo, font, starfield
+from .build_rebirth_tiles import QUALITY_COLORS, RARITY_COLORS
 from .fusion_recipes import (
     FUSION_INCOME_PER_SECOND,
     FUSION_RARITY_ORDER,
@@ -21,24 +24,28 @@ from .rebirth_metadata import rarity_for
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "rebirth-chart-site" / "assets"
-WIDTH, HEIGHT = 2200, 2200
+WIDTH, HEIGHT = 2800, 3030
+MARGIN, TOP = 42, 180
+ROW_HEIGHT, GROUP_HEIGHT, GAP = 82, 72, 12
+TABLE_RIGHT = WIDTH - MARGIN - 444 - 26
+INK_SOFT = "#d6e5f2"
+LINE = "#19334d"
+ACCENTS = {
+    "Inactive": "#bdcde0",
+    "Green": QUALITY_COLORS["KYBER_GREEN"],
+    "Blue": QUALITY_COLORS["KYBER_BLUE"],
+    "Purple": QUALITY_COLORS["KYBER_PURPLE"],
+    "Yellow": QUALITY_COLORS["KYBER_YELLOW"],
+    "Red": "#ff757f",
+}
 
-TITLE = font("ariblk.ttf", 62)
-SUBTITLE = font("arialbd.ttf", 23)
-GROUP = font("ariblk.ttf", 25)
-OUTPUT = font("ariblk.ttf", 22)
-BODY = font("arialbd.ttf", 18)
-SMALL = font("arialbd.ttf", 14)
-COUNT = font("ariblk.ttf", 22)
-
-ROLE_COLORS = {"WORKER": "#62d27a", "BATTLE": "#ff5964", "ASTRO": "#c875e1", "PROTOCOL": "#ffd166"}
-
-
-def compact_credits(value: int) -> str:
-    for threshold, suffix in ((1_000_000_000, "B"), (1_000_000, "M"), (1_000, "K")):
-        if value >= threshold:
-            return f"{value / threshold:.2f}".rstrip("0").rstrip(".") + suffix
-    return str(value)
+TITLE = font("ariblk.ttf", 72)
+HEAD = font("ariblk.ttf", 31)
+NAME = font("ariblk.ttf", 26)
+LABEL = font("arialbd.ttf", 22)
+META = font("arialbd.ttf", 18)
+VALUE = font("arialbd.ttf", 26)
+INGREDIENT = font("arialbd.ttf", 24)
 
 
 def recipe_payload() -> dict[str, object]:
@@ -75,91 +82,186 @@ def recipe_payload() -> dict[str, object]:
     }
 
 
+def _credits(value: Decimal | float) -> str:
+    return f"{value:,.2f}".rstrip("0").rstrip(".")
+
+
+def _portrait(image, data, name, x, y, size):
+    """Center the entire supplied portrait, retaining its proportions and transparency."""
+    with Image.open(ASSETS / "portraits" / data["portraits"][name]) as source:
+        tile = source.convert("RGBA")
+    tile.thumbnail((size, size), Image.Resampling.LANCZOS)
+    image.paste(tile, (x - tile.width // 2, y - tile.height // 2), tile)
+
+
+def _columns(data):
+    # Each label and value shares its right edge. The same headers repeat for every rarity.
+    columns = [
+        ("Default", INK_SOFT, 0, 140),
+        ("Scourge", QUALITY_COLORS["SCOURGE"], 0, 168),
+        *((label, color, data["multipliers"][label], 183) for label, color in ACCENTS.items()),
+    ]
+    left = MARGIN + 840
+    for label, color, multiplier, width in columns:
+        yield left, left + width - 15, label, color, multiplier
+        left += width
+
+
+def _recipe_row(image, draw, recipe, data, y, index):
+    center = y + ROW_HEIGHT // 2
+    draw.rectangle((MARGIN, y, TABLE_RIGHT - 1, y + ROW_HEIGHT - 1),
+                   fill=("#0a192b", "#0d2035")[index % 2])
+    _portrait(image, data, recipe["output"], MARGIN + 49, center, 70)
+    draw.text((MARGIN + 100, center - 12), recipe["output"], font=NAME, fill=INK, anchor="lm")
+    draw.text((MARGIN + 101, center + 18), recipe["role"], font=META, fill=MUTED, anchor="lm")
+
+    # Keep the first occurrence order while making duplicate ingredients explicit.
+    parts = Counter(recipe["ingredients"])
+    x = MARGIN + 342
+    for number, (name, count) in enumerate(parts.items()):
+        if number:
+            draw.text((x, center), " + ", font=INGREDIENT, fill=CYAN, anchor="lm")
+            x += draw.textlength(" + ", font=INGREDIENT)
+        draw.text((x, center), name, font=INGREDIENT, fill=INK_SOFT, anchor="lm")
+        x += draw.textlength(name, font=INGREDIENT)
+        if count > 1:
+            draw.text((x, center), f" ×{count}", font=INGREDIENT, fill=ORANGE, anchor="lm")
+            x += draw.textlength(f" ×{count}", font=INGREDIENT)
+
+    incomes = recipe["income_per_second"]
+    base = Decimal(str(incomes["KYBER"]))
+    for left, right, label, color, multiplier in _columns(data):
+        value = base * Decimal(str(multiplier)) if multiplier else incomes[label.upper()]
+        draw.line((left, y, left, y + ROW_HEIGHT - 1), fill=LINE)
+        draw.text((right, center), _credits(value), font=VALUE, fill=color, anchor="rm")
+
+
+def _shopping_list(image, draw, payload, data, bottom):
+    left, right = TABLE_RIGHT + 26, WIDTH - MARGIN
+    draw.rectangle((left, TOP, right, bottom - 1), fill=PANEL)
+    draw.rectangle((left, TOP, right, TOP + GROUP_HEIGHT - 1), fill="#153552")
+    draw.text((left + 18, TOP + 36), "SHOPPING LIST", font=HEAD, fill=INK, anchor="lm")
+    draw.text((right - 18, TOP + 36), f"×{payload['totals']['droid_units']}", font=HEAD, fill=ORANGE, anchor="rm")
+    draw.text((left + 18, TOP + 102), "For one of each fusion", font=LABEL, fill=CYAN, anchor="lm")
+    top = TOP + 133
+    step = (bottom - top) / len(payload["shopping"])
+    for index, item in enumerate(payload["shopping"]):
+        y = round(top + index * step)
+        center = round(y + step / 2)
+        draw.line((left + 16, y, right - 16, y), fill=LINE)
+        _portrait(image, data, item["name"], left + 42, center, 54)
+        draw.text((left + 84, center), item["name"], font=LABEL, fill=INK_SOFT, anchor="lm")
+        draw.text((right - 19, center), f"×{item['quantity']}", font=NAME, fill=ORANGE, anchor="rm")
+
+
+def _projection_note(data):
+    release = date.fromisoformat(data["projected"]["Red"])
+    return f"* Red Kyber is projected for {release:%b %d, %Y}."
+
+
 def render_chart(payload: dict[str, object]) -> Image.Image:
+    data = json.loads((ASSETS / "fusion-kyber.json").read_text(encoding="utf-8"))
     image = starfield((WIDTH, HEIGHT), 240826)
     draw = ImageDraw.Draw(image)
-    logo = fitted_logo((118, 118))
-    image.paste(logo, (34, 24), logo)
-    draw.text((176, 31), "DROID ADVISOR FUSION CHART", font=TITLE, fill=INK)
+    logo = fitted_logo((142, 142))
+    image.paste(logo, (MARGIN, 15), logo)
     totals = payload["totals"]
-    draw.text((180, 103), f"{totals['recipes']} RECIPES  •  {totals['unique_droids']} UNIQUE INGREDIENT DROIDS  •  {totals['droid_units']} TOTAL DROID UNITS", font=SUBTITLE, fill=CYAN)
-    draw.line((34, 151, WIDTH - 34, 151), fill=ORANGE, width=4)
+    draw.text((207, 47), "DROID ADVISOR", font=NAME, fill=CYAN, anchor="lm")
+    draw.text((204, 106), "FUSION RECIPES", font=TITLE, fill=INK, anchor="lm")
+    draw.text((1030, 61), "CREDITS PER SECOND", font=HEAD, fill=INK, anchor="lm")
+    draw.text((1030, 111), "Base rates before boosts. Kyber multipliers use inactive income.",
+              font=INGREDIENT, fill=INK_SOFT, anchor="lm")
+    draw.text((WIDTH - MARGIN, 61), f"{totals['recipes']} RECIPES   /   {totals['unique_droids']} INGREDIENTS",
+              font=HEAD, fill=CYAN, anchor="rm")
+    draw.text((WIDTH - MARGIN, 111), _projection_note(data), font=INGREDIENT, fill=ACCENTS["Red"], anchor="rm")
+    draw.line((MARGIN, 160, WIDTH - MARGIN, 160), fill=ORANGE, width=4)
 
-    recipes = list(payload["recipes"])
-    left, top = 34, 172
-    recipe_width, recipe_gap = 704, 12
-    y = top
+    y = TOP
     for rarity in FUSION_RARITY_ORDER:
-        group = [recipe for recipe in recipes if recipe["rarity"] == rarity]
-        rarity_color = RARITY_COLORS[rarity]
-        draw.text((left, y), f"{rarity} FUSIONS  •  {len(group)}", font=GROUP, fill=rarity_color)
-        y += 40
+        group = [row for row in payload["recipes"] if row["rarity"] == rarity]
+        color = RARITY_COLORS[rarity]
+        draw.rectangle((MARGIN, y, TABLE_RIGHT - 1, y + GROUP_HEIGHT - 1), fill="#122f4a")
+        draw.rectangle((MARGIN, y, MARGIN + 8, y + GROUP_HEIGHT - 1), fill=color)
+        draw.text((MARGIN + 24, y + 35), rarity, font=HEAD, fill=INK, anchor="lm")
+        draw.text((MARGIN + 342, y + 35), "INGREDIENTS", font=LABEL, fill=INK_SOFT, anchor="lm")
+        for left, right, label, accent, multiplier in _columns(data):
+            if label in data["projected"]:
+                label += "*"
+            draw.text((right, y + 22), label.upper(), font=LABEL, fill=accent, anchor="rm")
+            detail = f"Kyber  {multiplier}×" if multiplier else "Raw" if label == "Scourge" else "Base"
+            draw.text((right, y + 49), detail, font=META, fill=INK_SOFT, anchor="rm")
+            draw.line((left + 1, y + GROUP_HEIGHT - 2, right + 13, y + GROUP_HEIGHT - 2), fill=accent, width=2)
+        y += GROUP_HEIGHT
         for index, recipe in enumerate(group):
-            column = index % 2
-            row = index // 2
-            x = left + column * (recipe_width + recipe_gap)
-            card_y = y + row * 100
-            draw.rounded_rectangle(
-                (x, card_y, x + recipe_width, card_y + 88),
-                radius=16,
-                fill="#050b14",
-                outline=rarity_color,
-                width=2,
-            )
-            draw.text((x + 16, card_y + 11), recipe["output"], font=OUTPUT, fill=rarity_color)
-            role = str(recipe["role"])
-            role_width = draw.textlength(role, font=SMALL)
-            draw.text((x + recipe_width - 16 - role_width, card_y + 17), role, font=SMALL, fill=ROLE_COLORS[role])
-            per_second = recipe["income_per_second"]
-            income_summary = (
-                f"DEFAULT {compact_credits(per_second['DEFAULT'])}/S  •  "
-                f"SCOURGE {compact_credits(per_second['SCOURGE'])}/S (RAW)"
-            )
-            draw.text((x + 16, card_y + 43), income_summary, font=SMALL, fill=CYAN)
-            ingredients = " + ".join(recipe["ingredients"])
-            draw.text((x + 16, card_y + 64), ingredients, font=BODY, fill=INK)
-        y += ((len(group) + 1) // 2) * 100 + 16
+            _recipe_row(image, draw, recipe, data, y, index)
+            y += ROW_HEIGHT
+        y += GAP
+    bottom = y - GAP
+    _shopping_list(image, draw, payload, data, bottom)
+    draw.line((MARGIN, bottom + 20, WIDTH - MARGIN, bottom + 20), fill=LINE, width=3)
+    draw.text((MARGIN, bottom + 55), "KYBER", font=LABEL, fill=CYAN, anchor="lm")
+    draw.text((MARGIN, bottom + 97), "SCOURGE", font=LABEL, fill=QUALITY_COLORS["SCOURGE"], anchor="lm")
+    draw.text((MARGIN + 147, bottom + 55),
+              "With three Kyber ingredients, average their color ranks and round down. Inactive counts as zero.",
+              font=LABEL, fill=INK_SOFT, anchor="lm")
+    draw.text((MARGIN + 147, bottom + 97),
+              "Put Scourge on the left. Use Stellar, Kyber or Scourge in the other slots. Check the machine preview.",
+              font=LABEL, fill=INK_SOFT, anchor="lm")
+    draw.text((WIDTH - MARGIN, bottom + 55), "droid-advisor-rebirth-chart.vercel.app/fusion",
+              font=LABEL, fill=CYAN, anchor="rm")
+    draw.text((WIDTH - MARGIN, bottom + 97), "Droid Tycoon 1.43   /   Dec 20, 2026",
+              font=LABEL, fill=MUTED, anchor="rm")
+    return image
 
-    draw.text((34, HEIGHT - 118), "SCOURGE: LEFT-MOST INGREDIENT + TWO STELLAR / KYBER / SCOURGE INPUTS", font=BODY, fill="#dc78ff")
-    draw.text((34, HEIGHT - 85), "Named recipes only. Check the machine preview; chips now upgrade fusion droids through Kyber, never into Scourge.", font=SMALL, fill=MUTED)
-    draw.text((34, HEIGHT - 56), "Fusion droids cover their recipe components at their current variant. Preserve future rebirth fusion stock.", font=SMALL, fill=MUTED)
-    shopping_left = 1490
-    draw.rounded_rectangle((shopping_left, 172, WIDTH - 34, HEIGHT - 34), radius=24, fill="#050b14", outline=CYAN, width=3)
-    draw.text((shopping_left + 24, 198), "DROIDS TO BUY", font=GROUP, fill=CYAN)
-    draw.text((shopping_left + 24, 234), "ONE OF EVERY FUSION RECIPE", font=SMALL, fill=MUTED)
-    draw.line((shopping_left + 24, 270, WIDTH - 58, 270), fill=ORANGE, width=2)
 
-    shopping = list(payload["shopping"])
-    column_width = 323
-    for index, item in enumerate(shopping):
-        rows_per_column = (len(shopping) + 1) // 2
-        column = index // rows_per_column
-        row = index % rows_per_column
-        x = shopping_left + 24 + column * column_width
-        item_y = 292 + row * 63
-        rarity_color = RARITY_COLORS[str(item["rarity"])]
-        draw.ellipse((x, item_y + 8, x + 12, item_y + 20), fill=rarity_color)
-        draw.text((x + 21, item_y + 2), str(item["name"]), font=BODY, fill=INK)
-        quantity = f"×{item['quantity']}"
-        quantity_width = draw.textlength(quantity, font=COUNT)
-        draw.text((x + column_width - 20 - quantity_width, item_y), quantity, font=COUNT, fill=ORANGE)
-        draw.line((x, item_y + 42, x + column_width - 20, item_y + 42), fill="#13243a", width=1)
-
-    draw.text((shopping_left + 24, HEIGHT - 78), f"TOTAL: {totals['droid_units']} DROID UNITS", font=GROUP, fill=ORANGE)
+def _social_preview(payload):
+    """Show one readable example rather than squeezing the entire chart into a link card."""
+    data = json.loads((ASSETS / "fusion-kyber.json").read_text(encoding="utf-8"))
+    image = starfield((1200, 630), 240826)
+    draw = ImageDraw.Draw(image)
+    recipe = payload["recipes"][0]
+    logo = fitted_logo((128, 128))
+    image.paste(logo, (42, 26), logo)
+    draw.text((190, 49), "DROID ADVISOR", font=NAME, fill=CYAN, anchor="lm")
+    draw.text((186, 108), "FUSION RECIPES", font=TITLE, fill=INK, anchor="lm")
+    draw.text((1156, 106), f"{len(payload['recipes'])} RECIPES", font=NAME, fill=ORANGE, anchor="rm")
+    draw.line((44, 168, 1156, 168), fill=ORANGE, width=3)
+    for index, name in enumerate([*recipe["ingredients"], recipe["output"]]):
+        x = [149, 434, 719, 1042][index]
+        _portrait(image, data, name, x, 316, 222 if index == 3 else 190)
+        draw.text((x, 455), name, font=HEAD, fill=CYAN if index == 3 else INK, anchor="mm")
+    for x, symbol in ((291, "+"), (577, "+"), (874, "=")):
+        draw.text((x, 309), symbol, font=TITLE, fill=ORANGE if symbol == "=" else MUTED, anchor="mm")
+    draw.rectangle((0, 506, 1199, 629), fill=PANEL)
+    draw.text((44, 548), f"{recipe['output']} KYBER", font=LABEL, fill=CYAN, anchor="lm")
+    draw.text((44, 585), "Credits per second", font=META, fill=MUTED, anchor="lm")
+    for index, (label, accent) in enumerate(ACCENTS.items()):
+        if label in data["projected"]:
+            continue
+        x = 380 + index * 181
+        base = Decimal(str(recipe["income_per_second"]["KYBER"]))
+        value = base * Decimal(str(data["multipliers"][label]))
+        draw.text((x, 548), label.upper(), font=LABEL, fill=accent, anchor="mm")
+        draw.text((x, 586), _credits(value), font=VALUE, fill=INK, anchor="mm")
     return image
 
 
 def build() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     payload = recipe_payload()
-    (ASSETS / "fusion-recipes.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     chart = render_chart(payload)
+    (ASSETS / "fusion-recipes.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
     chart.save(ASSETS / "droid-advisor-fusion-chart.png", optimize=True)
     web = chart.copy()
-    web.thumbnail((1200, 760), Image.Resampling.LANCZOS)
-    web.save(ASSETS / "droid-advisor-fusion-chart-web.webp", "WEBP", quality=62, method=6)
-    preview = chart.resize((1200, 747), Image.Resampling.LANCZOS).crop((0, 58, 1200, 688))
-    preview.save(ASSETS / "droid-advisor-fusion-preview.jpg", quality=88, optimize=True, progressive=True)
+    web.thumbnail((1600, 1760), Image.Resampling.LANCZOS)
+    web_path = ASSETS / "droid-advisor-fusion-chart-web.webp"
+    for quality in (76, 70, 64, 58, 52, 46):
+        web.save(web_path, "WEBP", quality=quality, method=6)
+        if web_path.stat().st_size < 250_000:
+            break
+    _social_preview(payload).save(
+        ASSETS / "droid-advisor-fusion-preview.jpg", quality=91, optimize=True, progressive=True,
+    )
     print(f"Built fusion chart with {payload['totals']}")
     for path in sorted(ASSETS.glob("*fusion*")):
         print(f"{path.name}: {path.stat().st_size:,} bytes")
