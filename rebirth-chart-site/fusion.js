@@ -19,12 +19,59 @@ const chipCostTable = document.querySelector("#chip-cost-table");
 let fusionData = null;
 let chartZoom = 1;
 
-function alignHashTarget() {
-  if (!window.location.hash) return;
-  const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
-  if (!target) return;
-  requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
+const expandAll = document.querySelector("#fusion-expand");
+const collapseAll = document.querySelector("#fusion-collapse");
+const sectionSelector = "details.fusion-group, #fusion-references > details";
+const sectionsOnPage = () => [...document.querySelectorAll(sectionSelector)];
+
+function updateSectionTools() {
+  const sections = sectionsOnPage();
+  expandAll.disabled = sections.every(section => section.open);
+  collapseAll.disabled = sections.every(section => !section.open);
 }
+
+function setSectionsOpen(open) {
+  closePortrait();
+  for (const section of sectionsOnPage()) section.open = open;
+  updateSectionTools();
+}
+
+function revealTarget(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return;
+  const section = target.closest(sectionSelector);
+  if (section) section.open = true;
+  return section || target;
+}
+
+function alignHashTarget() {
+  const target = revealTarget(location.hash);
+  if (target) requestAnimationFrame(() => target.scrollIntoView({block: "start", behavior: "instant"}));
+}
+
+expandAll.addEventListener("click", () => setSectionsOpen(true));
+collapseAll.addEventListener("click", () => setSectionsOpen(false));
+document.addEventListener("toggle", event => {
+  if (!event.target.matches(sectionSelector)) return;
+  if (!event.target.open) closePortrait();
+  updateSectionTools();
+}, true);
+document.addEventListener("click", event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    // A second click on the same fragment does not fire hashchange.
+    revealTarget(link.hash);
+  }
+  const header = event.target.closest(".fusion-group > summary, .reference > summary");
+  if (!header) return;
+  const section = header.parentElement;
+  const box = header.getBoundingClientRect();
+  const pinned = box.top > section.getBoundingClientRect().top + 2;
+  const low = box.bottom > innerHeight - Math.min(400, innerHeight / 2);
+  if (section.open ? pinned : low) {
+    requestAnimationFrame(() => section.scrollIntoView({block: "start", behavior: "instant"}));
+  }
+});
 
 function setChartZoom(nextZoom) {
   chartZoom = Math.min(3, Math.max(0.5, nextZoom));
@@ -95,106 +142,11 @@ function textElement(tag, className, text) {
 const search = document.querySelector("#recipe-search");
 const filterBar = document.querySelector("#rarity-filter");
 const resultCount = document.querySelector("#result-count");
-const preview = document.querySelector("#droid-preview");
-let kyber, colors, roster, impactData;
+let kyber, colors, impactData;
 let selectedRarity = "ALL";
 let period = "second";
-let activePortrait = null;
-let pinned = false;
-let closeTimer;
-const pretty = (value) => value.charAt(0) + value.slice(1).toLowerCase();
-const canonical = (name) => name.toUpperCase().replace(/[^A-Z0-9]/g, "");
-const number = new Intl.NumberFormat("en-US", {maximumFractionDigits: 2});
-const exact = (rate) => number.format(rate);
 const income = (base, color, hours = false) =>
   Math.round(base * kyber.multipliers[color] * 100) / 100 * (hours ? 3600 : 1);
-
-function portrait(name, type) {
-  const button = document.createElement("button");
-  button.className = "portrait " + type;
-  button.type = "button";
-  button.dataset.name = name;
-  button.setAttribute("aria-label", "Enlarge " + name + " portrait");
-  button.setAttribute("aria-controls", "droid-preview");
-  button.setAttribute("aria-expanded", "false");
-  const img = document.createElement("img");
-  img.alt = "";
-  img.src = "/assets/portraits/" + kyber.portraits[name] + "?v=20261220";
-  img.decoding = "async";
-  img.loading = "lazy";
-  button.append(img);
-  return button;
-}
-
-function closePortrait() {
-  clearTimeout(closeTimer);
-  activePortrait?.setAttribute("aria-expanded", "false");
-  activePortrait = null;
-  pinned = false;
-  preview.hidden = true;
-}
-
-function showPortrait(button, lock = false) {
-  clearTimeout(closeTimer);
-  if (activePortrait === button && !lock) return;
-  closePortrait();
-  activePortrait = button;
-  pinned = lock;
-  button.setAttribute("aria-expanded", "true");
-  const name = button.dataset.name;
-  const droid = roster.get(canonical(name));
-  preview.querySelector("img").src = button.querySelector("img").src;
-  preview.querySelector("strong").textContent = name;
-  preview.querySelector("small").textContent = pretty(droid.rarity) + " · " + pretty(droid.role);
-  preview.querySelector(".preview-rate").textContent = "Inactive Kyber  " + exact(droid.income_per_second.KYBER) + "/s";
-  preview.className = "rarity-" + droid.rarity.toLowerCase();
-  preview.hidden = false;
-  const box = button.getBoundingClientRect();
-  const w = preview.offsetWidth, h = preview.offsetHeight;
-  const gap = 9, maxX = document.documentElement.clientWidth - w - gap;
-  let left = box.right + gap;
-  let top = box.top + (box.height - h) / 2;
-  if (left > maxX) {
-    if (box.left > w + gap * 2) left = box.left - w - gap;
-    else {
-      left = box.left + (box.width - w) / 2;
-      top = box.top > h + gap ? box.top - h - gap : box.bottom + gap;
-    }
-  }
-  preview.style.left = Math.max(gap, Math.min(maxX, left)) + "px";
-  preview.style.top = Math.max(gap, Math.min(innerHeight - h - gap, top)) + "px";
-}
-
-function delayClose() {
-  if (!pinned) closeTimer = setTimeout(closePortrait, 140);
-}
-
-document.addEventListener("pointerover", (event) => {
-  const button = event.target.closest(".portrait");
-  if (event.pointerType === "mouse" && button && !pinned) showPortrait(button);
-});
-document.addEventListener("pointerout", (event) => {
-  if (activePortrait && activePortrait.contains(event.target) && !activePortrait.contains(event.relatedTarget)) delayClose();
-});
-preview.addEventListener("pointerenter", () => clearTimeout(closeTimer));
-preview.addEventListener("pointerleave", delayClose);
-document.addEventListener("focusin", (event) => {
-  const button = event.target.closest(".portrait");
-  if (button && button.matches(":focus-visible")) showPortrait(button);
-});
-document.addEventListener("focusout", (event) => {
-  if (activePortrait === event.target) closePortrait();
-});
-document.addEventListener("click", (event) => {
-  const button = event.target.closest(".portrait");
-  if (button && (button !== activePortrait || !pinned)) showPortrait(button, true);
-  else if (!preview.contains(event.target)) closePortrait();
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") closePortrait();
-});
-window.addEventListener("scroll", closePortrait, { passive: true, capture: true });
-window.addEventListener("resize", closePortrait);
 
 function colorHeading(color) {
   const label = textElement("span", "color-label", color);
@@ -268,9 +220,15 @@ function recipeRow(recipe) {
   return row;
 }
 
-function renderRecipes() {
+// Filtering reveals matches temporarily. Clearing it restores the original groups.
+let unfilteredOpen = new Set();
+let filtered = false;
+function renderRecipes({keepOpen = false} = {}) {
   closePortrait();
+  const previous = new Set([...groups.querySelectorAll("details[open]")].map(group => group.id));
+  if (!filtered) unfilteredOpen = previous;
   const query = canonical(search.value);
+  filtered = Boolean(query) || selectedRarity !== "ALL";
   const matching = fusionData.recipes.filter((recipe) =>
     [recipe.output, ...recipe.ingredients].some(name => canonical(name).includes(query)));
   const visible = matching.filter(recipe => selectedRarity === "ALL" || recipe.rarity === selectedRarity);
@@ -278,21 +236,34 @@ function renderRecipes() {
   for (const rarity of rarityOrder) {
     const recipes = visible.filter(recipe => recipe.rarity === rarity);
     if (!recipes.length) continue;
-    const section = document.createElement("section");
+    const section = document.createElement("details");
     section.className = "fusion-group rarity-" + rarity.toLowerCase();
+    section.id = "group-" + rarity.toLowerCase();
+    section.open = keepOpen ? previous.has(section.id) : filtered || unfilteredOpen.has(section.id);
+    const header = document.createElement("summary");
     const title = textElement("h2", "fusion-group-title", pretty(rarity));
-    title.id = "group-" + rarity.toLowerCase();
-    title.append(textElement("span", "", recipes.length));
+    const samples = document.createElement("span");
+    samples.className = "recipe-samples";
+    samples.setAttribute("aria-hidden", "true");
+    for (const recipe of recipes) {
+      const img = new Image(32, 32);
+      img.alt = "";
+      img.src = "/assets/portraits/" + kyber.portraits[recipe.output] + "?v=20261220";
+      samples.append(img);
+    }
+    const count = recipes.length + (recipes.length === 1 ? " recipe" : " recipes");
+    header.append(title, samples, textElement("span", "recipe-count", count));
     const table = document.createElement("table");
     table.className = period === "hour" ? "recipe-table hourly" : "recipe-table";
     table.setAttribute("aria-label", pretty(rarity) + " recipes and Kyber credits per " + period + ". Red is projected.");
     const body = document.createElement("tbody");
     body.append(...recipes.map(recipeRow));
     table.append(recipeHeader(), body);
-    section.append(title, table);
+    section.append(header, table);
     sections.push(section);
   }
   groups.replaceChildren(...sections);
+  updateSectionTools();
   resultCount.textContent = visible.length + " of " + fusionData.recipes.length + " recipes";
   document.querySelector("#empty-results").hidden = visible.length > 0;
   for (const button of filterBar.children) {
@@ -314,7 +285,7 @@ function setupRecipes() {
     });
     filterBar.append(button);
   }
-  search.addEventListener("input", renderRecipes);
+  search.addEventListener("input", () => renderRecipes());
   document.querySelector("#clear-search").addEventListener("click", () => {
     selectedRarity = "ALL";
     search.value = "";
@@ -324,7 +295,7 @@ function setupRecipes() {
   for (const button of document.querySelectorAll("[data-period]")) {
     button.addEventListener("click", () => {
       period = button.dataset.period;
-      renderRecipes();
+      renderRecipes({keepOpen: true});
     });
   }
   document.querySelector("#impact-colors").addEventListener("change", () => renderFusionImpact(impactData));
@@ -534,7 +505,7 @@ async function loadFusionData() {
       fetch("/assets/upgrade-chip-costs.json?v=fusion-20261220"),
       fetch("/assets/fusion-profitability.json?v=fusion-20261220"),
       fetch("/assets/fusion-kyber.json?v=fusion-20261220"),
-      fetch("/assets/all-droid-income.json?v=fusion-20261220"),
+      fetch("/assets/all-droid-income.json?v=traits-20261223"),
     ]);
     if (!fusionResponse.ok) throw new Error(`Fusion request failed: ${fusionResponse.status}`);
     if (!chipResponse.ok) throw new Error(`Chip-cost request failed: ${chipResponse.status}`);
@@ -542,7 +513,7 @@ async function loadFusionData() {
     if (!kyberResponse.ok || !rosterResponse.ok) throw new Error("Failed to load portrait and Kyber data");
     kyber = await kyberResponse.json();
     colors = Object.keys(kyber.multipliers);
-    roster = new Map((await rosterResponse.json()).droids.map(droid => [canonical(droid.name), droid]));
+    configurePortraits(kyber.portraits, (await rosterResponse.json()).droids);
     fusionData = await fusionResponse.json();
     const chipCostData = await chipResponse.json();
     impactData = await impactResponse.json();

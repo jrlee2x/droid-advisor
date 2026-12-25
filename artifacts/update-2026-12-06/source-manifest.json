@@ -1,0 +1,68 @@
+[
+  {
+    "file": "cycle-1.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-1.json",
+    "sha256": "59da9aa4e32548029eb3aa8d2808b246295fb2ad6df585b3773bebb956faadd5",
+    "bytes": 15915
+  },
+  {
+    "file": "cycle-2.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-2.json",
+    "sha256": "b8e149aef8d511a8778c549384470667d248eb2ed7d7f881bfac8b560639c213",
+    "bytes": 15901
+  },
+  {
+    "file": "cycle-3.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-3.json",
+    "sha256": "ce46c77e45b835a70a7036bbd1106400c62bfcefd110d4d90335c0ac6d423c2f",
+    "bytes": 15919
+  },
+  {
+    "file": "cycle-4.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-4.json",
+    "sha256": "410b63ccffac60e65df9aabe58866deff89827efc1bf8b6c79dd765b8aa54433",
+    "bytes": 15917
+  },
+  {
+    "file": "cycle-5.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-5.json",
+    "sha256": "f8490dc24f8c111f659138e062fe19c9c56d0b14b0941221aca0c4151bd78387",
+    "bytes": 15885
+  },
+  {
+    "file": "cycle-6.json",
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-6.json",
+    "sha256": "5db400ed1d0f1735ee1ba36d464d100e8c0e063f37ac304d4b38d26065b92e89",
+    "bytes": 15786
+  },
+  {
+    "file": "droid-rules.js",
+    "url": "https://droidarchives.co.uk/droid-rules.js",
+    "sha256": "efc658b3906749472ff6a31b0dfe71afd0872f62a8ce7454cbc26cb902462ecd",
+    "bytes": 6946
+  },
+  {
+    "file": "droids.json",
+    "url": "https://droidarchives.co.uk/data/droids.json",
+    "sha256": "6ade64173786c9fd077ed822f12fc8be4bc0a501ad908c1d9c064efb852489c1",
+    "bytes": 376590
+  },
+  {
+    "file": "fusion.json",
+    "url": "https://droidarchives.co.uk/data/fusion.json",
+    "sha256": "cef7e928b8ec0fa6ab2b59f09c30d8bf5a61132881fbdd33246772d0070134ad",
+    "bytes": 3138
+  },
+  {
+    "file": "helper.html",
+    "url": "https://droidtycoon.net/",
+    "sha256": "120a29cd7e54e5526cb64241565ed404ac267ce02e53ea75e4df8221a9284ab9",
+    "bytes": 275509
+  },
+  {
+    "file": "nova-shop.json",
+    "url": "https://droidarchives.co.uk/data/nova-shop.json",
+    "sha256": "3dc8dd0e9523c2a75582cf625518f9f10e0aaecc4e2a515e1caee38d558dac34",
+    "bytes": 87726
+  }
+]

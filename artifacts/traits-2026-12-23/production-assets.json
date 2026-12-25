@@ -1,0 +1,170 @@
+[
+  {
+    "file": "assets/all-droid-income.json",
+    "match": true,
+    "sha256": "c67b2d81db68a6a0323864693b2fb70861278d1f0254b8a17d917ff74b1f897e",
+    "status": 200
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income-preview.jpg",
+    "match": true,
+    "sha256": "f9ee5bec74be15b37c6d6d46e420cba6549981767e9f0ee0c6e44612aa813bd9",
+    "status": 200
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income-web.webp",
+    "match": true,
+    "sha256": "e1f32adb7461524b090ac176523a5ad74a8639ec1aac243aa21d0c268a51b634",
+    "status": 200
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income.png",
+    "match": true,
+    "sha256": "f50ee600d67d6934bd015301e98c8da249ad13fa7b2ad9a0cd5d369f755d75d5",
+    "status": 200
+  },
+  {
+    "file": "assets/droid-traits.json",
+    "match": true,
+    "sha256": "eed360bda20d917f96fa7d2607a412b5744fce4b9f5290137c261548ceddee2a",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-b1-mercenary.webp",
+    "match": true,
+    "sha256": "9f6a7f10336c584021d92ad607ea935432d4d1e917b9f50921143bab27d0c80d",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-b2emo.webp",
+    "match": true,
+    "sha256": "aad33365a08d5a7b2f85a2e271d003e3683ea6e664ab29b9c14da7c601c67e41",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-bb-8.webp",
+    "match": true,
+    "sha256": "f0b75cf0796d442eeacc54fcfdf56546e472adb592e3a1c351ab57c39473cb25",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-boss-b9.webp",
+    "match": true,
+    "sha256": "08bdc6b0f8f70acd7508c4b52c85fb566f7534aaa3f915f11a0d699cd3c571b7",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-c-3po.webp",
+    "match": true,
+    "sha256": "807060ab8442a8d532a0ad5afb49318df60f7ce2fdd188f37f594154d2946ac2",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-cb-23.webp",
+    "match": true,
+    "sha256": "bb687fe4197c7af5c21131963c80648483d32912e67d76ff2fc7a51a7b88b248",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-chopper.webp",
+    "match": true,
+    "sha256": "d6456a75ff167d032c18610d1d4cbfdbf7cc7c729c2498e663c382ff23c0800a",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-d-o.webp",
+    "match": true,
+    "sha256": "690e188019f408b9d3886b23d79b85846daa1970199e589f5dd3f89d390725ab",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-dj-r-3x.webp",
+    "match": true,
+    "sha256": "47ca9dc5fe789b20b8cf817ed7f5dbc6f551c5ee59f9da46dcb679e96e5c915b",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-ig-11-marshal.webp",
+    "match": true,
+    "sha256": "0c68c6442b5a4fa106733c30103b51cd73b35cd7ed1422880becb8052a52e334",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-mister-bones.webp",
+    "match": true,
+    "sha256": "1bab3c94966d1bafbcb77b796a661a3783403295015c34215e809defc404921b",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-r2-d2.webp",
+    "match": true,
+    "sha256": "008a0f6b98e65b5fbc3c458ca10c31bdd7d29959cc22db5df6d33c8a7172577d",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-scourge-prime.webp",
+    "match": true,
+    "sha256": "d8a0fed9d883422f4d88a94b90a11fc29fa2ec421968d6893d99a1bf05237d6b",
+    "status": 200
+  },
+  {
+    "file": "assets/portraits/iconic-wg-22.webp",
+    "match": true,
+    "sha256": "222befba03acc7c6747298ffec31025193b40dfc3cb2a3a81dddd02bcf136c56",
+    "status": 200
+  },
+  {
+    "file": "droids.html",
+    "match": true,
+    "sha256": "12172607e2e59b389f1b47dc1d003daac11f6c365a47d0202af28cf22dfdd991",
+    "status": 200
+  },
+  {
+    "file": "droids.js",
+    "match": true,
+    "sha256": "b201d1660547e80d291d5f5a5d88a76949be4e1149d05a358dc08bbe10b02d17",
+    "status": 200
+  },
+  {
+    "file": "fusion.html",
+    "match": true,
+    "sha256": "ba84761132d7e9cd544c2e7725298d2b882c5fa5bf33e3b12d5bc6d67b8320d0",
+    "status": 200
+  },
+  {
+    "file": "fusion.js",
+    "match": true,
+    "sha256": "dab6adb5cd96c4e93cd439d35e39a06eb8e5c91b2f4f113efecdbedab6e7db6e",
+    "status": 200
+  },
+  {
+    "file": "index.html",
+    "match": true,
+    "sha256": "3994ace2d3a4601392d2cecc5aa72e8d88dcd42f07ff6772b6cad9192bc51b11",
+    "status": 200
+  },
+  {
+    "file": "portraits.js",
+    "match": true,
+    "sha256": "08095708dd687bfa9d94706eaa46aa85c03a2cf069314fb909c87eb77a85d84a",
+    "status": 200
+  },
+  {
+    "file": "script.js",
+    "match": true,
+    "sha256": "4d25f05da17b0d147b7ccac3a51c5beeda8b9021115bc00fe61f4f51678cc2b9",
+    "status": 200
+  },
+  {
+    "file": "traits.css",
+    "match": true,
+    "sha256": "41cac18214acbf5c61ea7574179d1066f78b83264c0512b030457ca0f15ea8c8",
+    "status": 200
+  },
+  {
+    "file": "traits.js",
+    "match": true,
+    "sha256": "f3d761c2abd51bfa01ccfbc73d87380ec3726414fbe5b829712afbeee41e0565",
+    "status": 200
+  }
+]

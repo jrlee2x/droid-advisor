@@ -116,6 +116,58 @@ def confirm(app, name="R2", source="card"):
 
 
 @pytest.mark.parametrize("source", ["card", "blueprint"])
+def test_fusion_only_advice_has_its_own_color_after_the_last_direct_target(app, source):
+    app.config.update(cycle=5, completed_rebirth=15)
+    ticket = confirm(app, name="B2 HEAVY", source=source)
+    assert "1× B2 HEAVY → ARM-CORE (RB47)" in ticket.message
+    assert "SELL" not in ticket.message and "UPGRADE" not in ticket.message
+    assert ticket.color == app_module.COLORS["amber"]
+
+
+@pytest.mark.parametrize("source", ["card", "blueprint"])
+def test_optional_substitution_has_its_own_banner_color_after_a_fusion_target(app, source):
+    app.config.update(cycle=4, completed_rebirth=44)
+    ticket = confirm(app, name="SCRP-R", source=source)
+    assert "Optional substitute for R6 at RB46 · Blue Kyber or higher" in ticket.message
+    assert "NEEDED" not in ticket.message and "SELL" not in ticket.message
+    assert ticket.color == app_module.COLORS["mint"]
+
+
+def test_direct_target_retains_keep_color_alongside_an_earlier_fusion(app):
+    app.config.update(cycle=6, completed_rebirth=47)
+    ticket = confirm(app, name="B2 HEAVY")
+    assert "KEEP: NEEDED AT RB49" in ticket.message
+    assert "1× B2 HEAVY → ARM-CORE (RB48)" in ticket.message
+    assert ticket.color == "#a8232e"
+
+
+def test_new_path_terminology_in_targets_and_fusion_sell_list(app, monkeypatch):
+    app.config.update(cycle=6, completed_rebirth=49)
+    assert app._display_rebirths() == [(6, 50, "NOW"), (1, 1, "NEXT PATH")]
+    app.config.update(cycle=5, completed_rebirth=15)
+    app.sell_list_frame = Mock()
+    app.sell_list_frame.winfo_children.return_value = []
+    app.sell_list_overlay = Mock()
+    for widget in ("Frame", "Button", "Label"):
+        monkeypatch.setattr(app_module.tk, widget, Mock())
+    app.render_sell_list_overlay()
+    labels = [call.kwargs for call in app_module.tk.Label.call_args_list]
+    assert "PATH 5" in labels[0]["text"]
+    assert [label["text"] for label in labels if "B2 HEAVY" in label["text"]] == [
+        "1× B2 HEAVY → ARM-CORE (RB47)"
+    ]
+    assert next(label for label in labels if "B2 HEAVY" in label["text"])["fg"] == app_module.COLORS["amber"]
+    app_module.tk.Label.reset_mock()
+    app.config.update(cycle=4, completed_rebirth=44)
+    app.render_sell_list_overlay()
+    labels = [call.kwargs for call in app_module.tk.Label.call_args_list]
+    assert [(label["text"], label["fg"]) for label in labels if "SCRP-R for" in label["text"]] == [
+        ("SCRP-R for R6 at RB46 · Blue Kyber or higher", app_module.COLORS["mint"]),
+    ]
+    assert not any(label["text"].startswith("SCRP-R  (last") for label in labels)
+
+
+@pytest.mark.parametrize("source", ["card", "blueprint"])
 def test_switching_from_r2_removes_sell_message_before_new_title_is_confirmed(app, source):
     ticket = confirm(app, source=source)
     assert "R2" in ticket.message and "KEEP: NEEDED AT RB48" in ticket.message
@@ -377,15 +429,21 @@ def test_all_cycle_rank_droid_decisions_match_remaining_requirements():
     for cycle, rows in reference['cycles'].items():
         for name in ALL_DROIDS:
             key = canonical(name)
-            coverage = {key} | recipes.get(key, set())
+            coverage = recipes.get(key, set())
             uses = [row['to'] for row in rows if any(
-                canonical(d['droidName']) in coverage or key in recipes.get(canonical(d['droidName']), set())
+                canonical(d['droidName']) == key or key in recipes.get(canonical(d['droidName']), set())
                 for d in row['requiredDroids'])]
+            substitutions = [(row["to"], canonical(d["droidName"]), d["variant"].replace("DEFAULT", "BASE"))
+                             for row in rows for d in row["requiredDroids"] if canonical(d["droidName"]) in coverage]
             for completed in range(51):
                 future = [rank for rank in uses if rank > completed]
+                optional = [item for item in substitutions if item[0] > completed]
                 result = advise(int(cycle), completed, name)
-                assert result.safe_to_sell == (not future), (cycle, completed, name)
+                assert result.safe_to_sell == (not future and not optional), (cycle, completed, name)
                 assert result.next_needed == (min(future) if future else None)
+                assert result.last_needed == (max(uses) if uses else None)
+                assert sorted((u.rank, canonical(u.name), u.quality) for u in result.coverage) == sorted(optional)
+                assert result.coverage_only == (bool(optional) and not future)
 
 
 def test_progress_reader_does_not_invent_nested_names_or_accept_weak_reads():

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scourge fusion checklist | Droid Advisor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eef5ff;background:#070f1b;font:15px/1.45 'Segoe UI',system-ui,sans-serif;color-scheme:dark}
+main{max-width:1080px;margin:auto;padding:26px 22px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.035em;margin:5px 0 9px;line-height:1.15}
+.eyebrow{font-size:12px;color:#55dafa;text-transform:uppercase;font-weight:700;letter-spacing:.13em}
+p,small{color:#afc6db}b,strong{color:white}.notice{border-left:3px solid #f6ba58;background:#24212a;padding:12px 15px;margin:16px 0 6px;color:#e9d9bc;border-radius:0 9px 9px 0}
+.toolbar{position:sticky;z-index:2;top:0;background:#070f1b;padding:12px 0;border-bottom:1px solid #254059;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{display:flex;gap:4px;flex:auto}button,input{font:inherit;color:inherit;border-radius:8px;border:1px solid #2a4864;background:#0d2033;min-height:42px}button{padding:7px 12px;cursor:pointer;font-weight:600;flex:auto}button[aria-pressed=true]{background:#143c52;border-color:#3a9ec3;color:#75e5ff}
+input[type=search]{padding:8px 12px;width:34%}input[type=checkbox]{accent-color:#63e0bc;width:20px;height:20px;min-height:auto;flex-shrink:0;margin:2px 0}
+:focus-visible{outline:2px solid #ffb648;outline-offset:2px}a{color:#70daff}
+#tip{margin:12px 0 9px;font-size:14px}h2{grid-column:1/-1;font-size:15px;margin:10px 0 0;color:#c4d8eb}
+#rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+article,label{border:1px solid #203d56;background:#0c1c2d;border-radius:10px;padding:11px 13px;display:flex;align-items:center;gap:12px}
+label{cursor:pointer}label:has(input:checked){background:#0c2a29;border-color:#216454}
+article div,label div{flex:1;min-width:0}small{display:block;line-height:1.45;margin-top:2px}
+.qty{font-size:19px;font-weight:700;color:#70e8bd;white-space:nowrap}#meter{color:#7ce6c3;font-weight:600;font-size:14px;margin:14px 0 2px}
+footer{margin:24px 0 8px;padding-top:16px;border-top:1px solid #274157;font-size:13px}
+footer button{margin:12px 0;font-size:13px;min-height:36px}#save{padding-left:8px}#empty{grid-column:1/-1;margin:24px 0}
+@media(max-width:860px){#rows{grid-template-columns:repeat(2,minmax(0,1fr))}input[type=search]{width:100%}main{padding:17px 14px}.toolbar{gap:7px}}
+@media(max-width:540px){#rows{grid-template-columns:1fr}nav button{font-size:14px;padding:6px 4px}#save{display:block;padding:0}.toolbar{padding:8px 0}input[type=search]{font-size:16px}}
+</style></head><body>
+<main>
+<div class="eyebrow">Droid Advisor &nbsp; / &nbsp; Scourgedex</div>
+<h1>Scourge fusion checklist</h1>
+<p>Check off the <b>fusions</b> you have made or obtained. The other two lists update as you go.</p>
+<p class="notice"><b>Before selling or fusing,</b> reserve one Scourge copy for every missing index entry. Turning it in consumes it. Keep any copies you still need for rebirths or your base.</p>
+<p id="meter" role="status"></p>
+<div class="toolbar"><nav aria-label="View">
+<button data-mode="keep" aria-pressed="true">Keep</button><button data-mode="free" aria-pressed="false">No recipe use</button><button data-mode="done" aria-pressed="false">Fusions</button>
+</nav><input type="search" id="find" placeholder="Find a droid or recipe" aria-label="Find a droid or recipe"></div>
+<p id="tip"></p><div id="rows"></div>
+<footer><p><b>How to fuse</b> &nbsp; Put one matching Scourge ingredient in the left slot. Use Stellar, Kyber or Scourge for the other two. Confirm the preview says Scourge before you fuse. Turn in the result for index credit.</p>
+<button id="reset">Clear checkmarks</button><small id="save"></small>
+<p>Checked December 24, 2026 &nbsp; · &nbsp; <a href="https://www.dubtrackr.win/droidex/guides/droid-fusion/">Recipes</a> &nbsp; · &nbsp; <a href="https://droidindex.com/guides/scourgedex">Index pages</a> &nbsp; · &nbsp; <a href="https://droid-advisor-rebirth-chart.vercel.app/fusion#shopping">Full shopping list</a></p></footer>
+</main><script id="data" type="application/json">{"book":{"MOUSE":1,"PIT":1,"GONK":1,"ION PROBE":1,"CB":1,"R3":1,"R5":1,"R8":1,"QUAD SENTRY":1,"IMPERIAL PROBE":1,"B1 BATTLE":1,"DRK-1 PROBE":1,"ID10":1,"LFT-3R":1,"BDX EXPLORER":1,"ARG":1,"SENATE HOVERCAM":1,"B-U4D":1,"BAL-CORE":1,"ROLL-R":1,"WHL-EX":1,"EG-58":2,"2BB":2,"A-LT":2,"R4":2,"R9":2,"ZRO-TEC":2,"B1 SECURITY":2,"NAV-EX":2,"VECT-ARM":2,"HOV-R":2,"BTL-R":2,"SA-5":2,"GROUNDMECH":2,"LO":2,"AMP WALKER":2,"SEN-TRI":2,"OPTI-POD":2,"GUNRUNNER":2,"N-UL":2,"EGL":2,"KT":2,"STRD-3":3,"BB":3,"R2":3,"R6":3,"TRAK-R":3,"ORB-WALKER":3,"UTIL-TEC":3,"SCRP-R":3,"MPH":3,"BI-BIT":3,"B1 HEAVY":3,"B2 SUPER":3,"B2 HEAVY":3,"STRIKE-ORB":3,"HAUL-R":3,"LNG-SHOT":3,"ARM-CORE":3,"OPT-AR":3,"LOM":3,"PROTO-ROLLER":3,"MECHA-DROID":3,"MONO-WLKR":4,"RO-TOR":4,"FUS-3":4,"JO9-4MN":4,"PLNK":4,"BB9":4,"R7":4,"QIK-BIT":4,"HV-EE":4,"B2-RP":4,"CYCLO-GRAV":4,"OPTI-STRK":4,"ORB-XL":4,"TOR-Q":4,"PZ":4,"SNOW MOUSE":4,"RIC":4,"LOADLIFTER":4,"LEP":4,"RIC-1200":4,"RIV-3T":4,"LUG-G":5,"LOW-MO":5,"DRFT-R":5,"CYCLENS":5,"MO-TRAK":5,"TRI-TEK":5,"AXI-POD":5,"ECG":5,"MO-TRO":5,"SKM-MR":5,"IG":5,"KX":5,"SRV-O":5,"X-ONK":5,"AX-L":5,"TDA":5,"KL-NK":5},"recipes":{"RIV-3T":["KX","IG","RIC"],"LUG-G":["LOADLIFTER","ID10","R5"],"X-ONK":["KX","KX","GONK"],"SRV-O":["RIC-1200","B1 HEAVY","B1 HEAVY"],"AXI-POD":["RIC","BDX EXPLORER","R7"],"LOW-MO":["A-LT","A-LT","LOADLIFTER"],"RO-TOR":["BB9","PIT","B1 BATTLE"],"FUS-3":["R7","B-U4D","B-U4D"],"ORB-XL":["CB","GUNRUNNER","B2-RP"],"QIK-BIT":["GROUNDMECH","GROUNDMECH","BB9"],"N-UL":["B1 HEAVY","GUNRUNNER","BB"],"SCRP-R":["GONK","GROUNDMECH","R6"],"ARM-CORE":["ARG","ARG","B2 HEAVY"],"OPT-AR":["R2","R2","B2 SUPER"],"WHL-EX":["ARG","MOUSE","MOUSE"],"BTL-R":["R9","BDX EXPLORER","B1 BATTLE"],"ZRO-TEC":["ID10","ID10","2BB"],"AX-L":["IG","IG","MPH"],"BI-BIT":["EGL","R9","R9"],"HV-EE":["JO9-4MN","BB9","BB9"],"MO-TRO":["ECG","A-LT","A-LT"],"KL-NK":["RIC","PZ","PZ"],"SKM-MR":["SNOW MOUSE","A-LT","A-LT"],"TOR-Q":["B2-RP","KT","KT"],"STRD-3":["MPH","SENATE HOVERCAM","SENATE HOVERCAM"],"LFT-3R":["GONK","IMPERIAL PROBE","IMPERIAL PROBE"],"ION PROBE":["MOUSE","MOUSE","ID10"],"QUAD SENTRY":["R5","R5","ID10"]},"rarity":{"LOADLIFTER":"Mythic","LEP":"Mythic","RIC-1200":"Mythic","RIC":"Mythic","SNOW MOUSE":"Mythic","MO-TRAK":"Mythic","TRI-TEK":"Mythic","ECG":"Mythic","DRFT-R":"Mythic","CYCLENS":"Mythic","KX":"Mythic","IG":"Mythic","TDA":"Mythic","MONO-WLKR":"Legendary","PLNK":"Legendary","JO9-4MN":"Legendary","MECHA-DROID":"Legendary","PROTO-ROLLER":"Legendary","R7":"Legendary","BB9":"Legendary","OPTI-STRK":"Legendary","B2-RP":"Legendary","CYCLO-GRAV":"Legendary","PZ":"Legendary","GUNRUNNER":"Epic","AMP WALKER":"Epic","SEN-TRI":"Epic","KT":"Epic","OPTI-POD":"Epic","EGL":"Epic","LO":"Epic","GROUNDMECH":"Epic","MPH":"Epic","R2":"Epic","TRAK-R":"Epic","R6":"Epic","UTIL-TEC":"Epic","ORB-WALKER":"Epic","BB":"Epic","B1 HEAVY":"Epic","STRIKE-ORB":"Epic","LNG-SHOT":"Epic","B2 SUPER":"Epic","B2 HEAVY":"Epic","HAUL-R":"Epic","LOM":"Epic","EG-58":"Rare","B-U4D":"Rare","SENATE HOVERCAM":"Rare","ARG":"Rare","ROLL-R":"Rare","BAL-CORE":"Rare","BDX EXPLORER":"Rare","R9":"Rare","R4":"Rare","A-LT":"Rare","2BB":"Rare","B1 SECURITY":"Rare","HOV-R":"Rare","VECT-ARM":"Rare","NAV-EX":"Rare","SA-5":"Rare","GONK":"Common","MOUSE":"Common","PIT":"Common","R8":"Common","CB":"Common","R3":"Common","R5":"Common","IMPERIAL PROBE":"Common","B1 BATTLE":"Common","ID10":"Common","DRK-1 PROBE":"Common"}}</script>
+<script>
+const {book,recipes,rarity}=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id), key='droidAdvisor.scourge.dec24.fusions', checked=new Set(),regular=Object.keys(rarity).sort(),outputs=Object.keys(book).filter(n=>recipes[n]);
+const aliases={'JO9-4MN':'J09-4MN','B-U4D':'BU-4D','UTIL-TEC':'ULTI-TECH','MONO-WLKR':'MONO-WALKER','OPTI-STRK':'OPTI-STRIKE'};
+let mode='keep';
+function save(){
+ try{localStorage.setItem(key,JSON.stringify([...checked]));$('save').textContent='Checkmarks saved in this browser on this device.'}
+ catch{$('save').textContent='Checkmarks last only while this file is open.'}
+}
+try{for(const n of JSON.parse(localStorage.getItem(key)||'[]'))if(outputs.includes(n))checked.add(n)}catch{}
+save();
+const norm=s=>s.toUpperCase().replace(/[^A-Z0-9]/g,'');
+const match=(...names)=>names.some(n=>norm(n).includes(norm($('find').value))||norm(aliases[n]||'').includes(norm($('find').value)));
+const count=(name,out)=>recipes[out].filter(x=>x===name).length;
+const qty=(n,num)=>n+(num>1?' ×'+num:'');
+const nameTag=n=>n+(n==='JO9-4MN'||n==='B-U4D'?' / '+aliases[n]:'');
+function draw(){
+ const todo=outputs.filter(n=>!checked.has(n));
+ const uses=Object.fromEntries(regular.map(n=>[n,todo.filter(o=>recipes[o].includes(n))]));
+ const total=n=>uses[n].reduce((v,o)=>v+count(n,o),0);
+ const left=regular.filter(n=>total(n)>0);
+ $('meter').textContent=checked.size+' of 28 fusions done   ·   '+todo.length*3+' ingredients left   ·   '+left.length+' droid types';
+ $('tip').textContent={
+ keep:'Counts include all eligible variants for the remaining recipes. Add a separate Scourge copy if the ingredient itself still needs a hand-in.',
+ free:'Extras of these regular droids have no remaining named recipe use. All 28 finished fusions also have no further recipe use. Submit missing entries first.',
+ done:'Check a fusion when you no longer need to craft it. Pages follow the in-game Scourgedex. Ingredient order is flexible, with Scourge on the left.'
+ }[mode];
+ let html='';
+ function group(title,items,render){if(items.length)html+='<h2>'+title+'</h2>'+items.map(render).join('')}
+ if(mode==='keep'){
+ for(const k of [6,5,4,3,2,1])group(k===1?'1 copy':k+' copies each',left.filter(n=>total(n)===k&&match(n,...uses[n])),n=>'<article><div><b>'+nameTag(n)+'</b><small>'+uses[n].map(o=>count(n,o)+' for '+o).join(' · ')+'</small></div><span class="qty">×'+total(n)+'</span></article>');
+ }else if(mode==='free'){
+ for(const r of ['Common','Rare','Epic','Legendary','Mythic'])group(r,regular.filter(n=>rarity[n]===r&&!total(n)&&match(n)),n=>'<article><div><b>'+nameTag(n)+'</b><small>Index page '+book[n]+'</small></div></article>');
+ }else{
+ for(let p=1;p<=5;p++)group('Page '+p,outputs.filter(n=>book[n]===p&&match(n,...recipes[n])),n=>'<label><input type="checkbox" value="'+n+'" '+(checked.has(n)?'checked':'')+'><div><b>'+n+'</b><small>'+[...new Set(recipes[n])].map(i=>qty(i,count(i,n))).join(' + ')+'</small></div></label>');
+ }
+ $('rows').innerHTML=html||'<p id="empty">'+(mode==='keep'&&!todo.length?'All 28 fusions are covered. Check your remaining turn-ins before selling.':'No matching droids in this list.')+'</p>';
+}
+$('rows').addEventListener('change',e=>{
+ const box=e.target;
+ if(box.checked)checked.add(box.value);else checked.delete(box.value);
+ save();$('meter').textContent=checked.size+' of 28 fusions done   ·   '+(28-checked.size)*3+' ingredients left   ·   '+new Set(outputs.filter(n=>!checked.has(n)).flatMap(n=>recipes[n])).size+' droid types';
+});
+const buttons=document.querySelectorAll('nav button');
+function toList(){const bar=document.querySelector('.toolbar');if(bar.getBoundingClientRect().top<1)bar.scrollIntoView()}
+for(const b of buttons)b.onclick=()=>{mode=b.dataset.mode;for(const other of buttons)other.setAttribute('aria-pressed',String(b===other));$('find').value='';draw();toList()};
+$('find').oninput=()=>{draw();toList()};
+$('reset').onclick=()=>{if(!checked.size||!confirm('Clear all fusion checkmarks for a fresh index?'))return;checked.clear();save();$('find').value='';draw();window.scrollTo(0,0)};
+draw();
+</script></body></html>

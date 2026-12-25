@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Scourgedex checklist • Droid Advisor</title>
+<style><!--STYLE--></style></head>
+<body><main>
+<header>
+  <div><div class="brand">Droid Advisor <i></i> Collection</div>
+  <h1>Scourgedex checklist</h1></div>
+  <div class="progress"><div class="split"><strong id="have-total"></strong><span id="need-total"></span></div>
+  <progress id="progress" max="101" value="0" aria-label="Droids covered"></progress></div>
+</header>
+<nav aria-label="Checklist views">
+  <button data-view="index" aria-pressed="true">Checklist <span id="nav-index"></span></button>
+  <button data-view="blueprints" aria-pressed="false">Blueprints <span id="total-blueprints"></span></button>
+  <button data-view="extras" aria-pressed="false">Extras <span id="extra-total"></span></button>
+</nav>
+<div id="undo-line" hidden role="status"><span id="action"></span><button id="undo">Undo</button></div>
+<section id="index">
+  <div class="summary">
+    <div><h2>Which Scourge droids do you have?</h2>
+    <p>Check each one you’ve submitted or set aside for its own entry. If you only need a few, mark all as Have and uncheck what’s missing.</p></div>
+    <div class="actions"><button id="all-have" class="accent">Mark all Have</button><button id="all-need">Mark all Need</button></div>
+  </div>
+  <div class="toolbar">
+    <input id="search-index" type="search" placeholder="Find a droid" aria-label="Search the checklist">
+    <select id="status" aria-label="Filter by progress"><option value="all">Have + Need</option><option value="need">Need only</option><option value="have">Have only</option></select>
+    <select id="type" aria-label="Filter droid type"><option value="all">All types</option><option value="fusion">Fusions</option><option value="regular">Non-fusions</option><option value="protocol">Protocol</option></select>
+    <button id="expand" class="quiet">Expand all</button>
+  </div>
+  <div id="pages"></div>
+  <div id="index-empty" class="empty" hidden>No matches. Try changing the filters.</div>
+</section>
+<section id="blueprints" hidden>
+  <div class="summary">
+    <div><h2 id="purchase-title"></h2>
+      <p>Each missing regular entry takes one Scourge. Each fusion uses a Scourge on the left and two matching <b>flexible</b> ingredients, which can be Stellar, Kyber or Scourge.</p></div>
+    <div class="actions"><button class="accent" id="copy-list">Copy list</button><button id="print">Print</button></div>
+  </div>
+  <details class="guide" id="plan"><summary><span>Choose the Scourge ingredient</span><small id="plan-count"></small></summary>
+    <p>Each recipe below suggests one way to make it. Pick a different left slot to use a Scourge you already own. Check the machine preview before fusing.</p>
+    <div id="plan-rows"></div>
+  </details>
+  <div class="toolbar">
+    <input type="search" id="search-blueprints" placeholder="Droid or recipe" aria-label="Search blueprints by droid or recipe">
+    <select id="scope" aria-label="Blueprint purpose"><option value="all">Full index</option><option value="fusion">Fusions only</option><option value="direct">Direct entries</option></select>
+    <select id="source" aria-label="Blueprint source"><option value="all">All sources</option><option value="belt">Conveyor</option><option value="crate">Protocol crates</option></select>
+    <select id="sort" aria-label="Sort blueprints"><option value="qty">Most needed</option><option value="name">Name A–Z</option><option value="rarity">Rarity</option></select>
+  </div>
+  <p id="breakdown"></p>
+  <p class="hint">Open a row to check off copies you already have. Each check reserves one blueprint or built droid for the purpose shown.</p>
+  <div id="shopping"></div>
+  <details id="gathered" class="guide"><summary id="gather-label"></summary><div id="acquired"></div></details>
+  <div class="hint">Look for Scourge on the Sandcrawler conveyor during Return of the Scourge. SA-5, LOM, PZ and TDA come from World Mission rewards or Scourge crates.</div>
+</section>
+<section id="extras" hidden>
+  <div class="summary"><div><h2>Extras you can sell for this index</h2><p>These droids are marked Have and no missing fusion needs them. Keep any copy waiting for its own turn-in. Check your rebirth and base needs before selling extras.</p></div></div>
+  <div class="toolbar"><input type="search" id="search-extras" placeholder="Check a droid" aria-label="Search for extras"></div>
+  <div id="sell-list"></div>
+</section>
+<footer>
+ <div class="split"><span id="save" role="status"></span><span>December 24, 2026</span></div>
+ <div class="split"><span><a href="https://droidindex.com/guides/scourgedex">Scourgedex pages</a> · <a href="https://www.dubtrackr.win/droidex/guides/droid-fusion/">Fusion recipes</a> · <a href="https://www.dubtrackr.win/droidex/guides/droid-tycoon-sandcrawler-belt/">Conveyor</a></span>
+ <span><button class="link" id="export">Save backup</button> · <button class="link" id="import">Load backup</button><input hidden type="file" id="backup" accept=".json,application/json"></span></div>
+</footer>
+<dialog id="copy-box"><h2>Blueprint list</h2><textarea rows="11" id="copy-text" readonly aria-label="Blueprint shopping list"></textarea><form method="dialog"><button>Close</button></form></dialog>
+<div role="status" id="notification" hidden></div>
+<noscript>Enable JavaScript to use the checklist.</noscript>
+</main><script id="roster" type="application/json"><!--DATA--></script>
+<script><!--LOGIC--></script></body></html>

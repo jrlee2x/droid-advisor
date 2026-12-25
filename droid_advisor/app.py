@@ -31,7 +31,9 @@ from .config import APP_DIR, CUSTOM_SOUND_PATH, load_config, save_config
 from .cycles import CYCLES, MAX_REBIRTH, active_rebirth, next_cycle
 from .diagnostics import DiagnosticBuffer, copy_text_to_clipboard
 from .droid_catalog import droid_metadata, income_per_second
-from .engine import ALL_DROIDS, canonical, advise, detect_rebirth_progress, safe_to_sell_droids
+from .engine import (
+    ALL_DROIDS, advise, canonical, coverage_candidates, detect_rebirth_progress, fusion_candidates, safe_to_sell_droids,
+)
 from .inventory import InventoryLedger
 from .inventory_map import InventoryMapWindow
 from .notifications import (
@@ -86,6 +88,8 @@ COLORS = {
     "border": "#277fd0",
     "cyan": "#32b7ff",
     "green": "#72f2a0",
+    "amber": "#ffc361",
+    "mint": "#72e7ce",
     "text": "#f4f8fb",
     "muted": "#91acd0",
     "danger": "#e21d43",
@@ -266,7 +270,7 @@ class DroidAdvisorApp:
             font=("Segoe UI Semibold", 10), padx=16, pady=11,
         ).grid(row=0, column=0, columnspan=4, sticky="w")
         tk.Label(
-            controls, text="Rebirth cycle", bg=COLORS["panel"], fg=COLORS["muted"],
+            controls, text="Rebirth path", bg=COLORS["panel"], fg=COLORS["muted"],
             font=("Segoe UI", 10),
         ).grid(row=1, column=0, sticky="w", padx=(16, 10), pady=(0, 15))
         self.cycle_var = tk.IntVar(value=int(self.config["cycle"]))
@@ -398,7 +402,7 @@ class DroidAdvisorApp:
             int(self.config["cycle"]), int(self.config["completed_rebirth"])
         )
         self.status_var = tk.StringVar(
-            value=f"{initial_state.upper()}  •  RBC{active_cycle}  •  "
+            value=f"{initial_state.upper()}  •  PATH {active_cycle}  •  "
                   f"WORKING ON RB{active_rank}"
         )
         tk.Label(
@@ -407,7 +411,7 @@ class DroidAdvisorApp:
         ).pack(fill="x", pady=(10, 8))
         tk.Label(
             frame,
-            text="Ctrl+Shift+D  Pause     Ctrl+Shift+R  Targets     Ctrl+Shift+Z  Safe to sell\n"
+            text="Ctrl+Shift+D  Pause     Ctrl+Shift+R  Targets     Ctrl+Shift+Z  Fusion / sell\n"
                  "Ctrl+Shift+C  Chip costs     Ctrl+Shift+I  Base inventory     Ctrl+Shift+L  Diagnostics",
             bg=COLORS["window"], fg=COLORS["muted"], justify="left", font=("Segoe UI", 9),
         ).pack(anchor="w", pady=(3, 0))
@@ -600,32 +604,61 @@ class DroidAdvisorApp:
         cycle = int(self.config["cycle"])
         completed = int(self.config["completed_rebirth"])
         results = safe_to_sell_droids(cycle, completed)
+        options = fusion_candidates(cycle, completed)
+        substitutes = coverage_candidates(cycle, completed)
         header = tk.Frame(self.sell_list_frame, bg="#111820")
-        header.grid(row=0, column=0, columnspan=3, sticky="ew")
+        header.pack(fill="x")
         tk.Label(
-            header, text=f"REBIRTH USE COMPLETE  |  RBC{cycle}  |  {completed} COMPLETE",
-            bg="#111820", fg="#72f2a0", font=("Segoe UI", 13, "bold"), padx=14, pady=10,
+            header, text=f"FUSION / SELL  |  PATH {cycle}  |  {completed} COMPLETE",
+            bg="#111820", fg=COLORS["text"], font=("Segoe UI", 13, "bold"), padx=14, pady=10,
         ).pack(side="left")
         tk.Button(
             header, text="X", command=self.sell_list_overlay.withdraw,
             bg="#a8232e", fg="white", activebackground="#c92b39", relief="flat",
             font=("Segoe UI", 10, "bold"), padx=10,
         ).pack(side="right", padx=8, pady=7)
-        per_column = max(1, (len(results) + 2) // 3)
-        for index, result in enumerate(results):
-            column = index // per_column
-            row = index % per_column + 1
-            detail = f"last RB{result.last_needed}"
+        if options:
+            self._sell_list_section(
+                "FUSION OPTIONS  •  Save these only if you still need to craft the result. Check the preview.",
+                [use.label(name) for name, use in options], COLORS["amber"], 2,
+            )
+        if substitutes:
+            self._sell_list_section(
+                "OPTIONAL SUBSTITUTES  •  An owned fusion can cover the named droid if its variant qualifies.",
+                [f"{name} for {use.label()}" for name, use in substitutes], COLORS["mint"], 1,
+            )
+        if results:
+            self._sell_list_section(
+                "SAFE TO SELL  •  No remaining rebirth, recipe or substitute uses on this path",
+                [f"{result.droid}  (last RB{result.last_needed})" for result in results], COLORS["green"], 4,
+            )
+        if not options and not substitutes and not results:
             tk.Label(
-                self.sell_list_frame, text=f"{result.droid}  ({detail})",
-                bg="#19232d" if row % 2 else "#141c24", fg="white",
-                anchor="w", width=28, padx=9, pady=3, font=("Segoe UI", 9),
-            ).grid(row=row, column=column, sticky="ew", padx=2, pady=1)
+                self.sell_list_frame, text="No droids have finished their rebirth uses yet.",
+                bg="#111820", fg=COLORS["text"], pady=10,
+            ).pack(fill="x")
         tk.Label(
             self.sell_list_frame,
-            text="Rebirth reference only. Check Scourgedex / fusion before selling Scourge.  |  Ctrl+Shift+Z or X to close",
+            text="Check Scourgedex and fusion plans before selling Scourge.  |  Ctrl+Shift+Z or X to close",
             bg="#111820", fg="#aebdca", font=("Segoe UI", 8), padx=12, pady=8,
-        ).grid(row=per_column + 1, column=0, columnspan=3, sticky="ew")
+        ).pack(fill="x")
+
+    def _sell_list_section(self, heading: str, rows: list[str], color: str, columns: int) -> None:
+        tk.Label(
+            self.sell_list_frame, text=heading, anchor="w", bg="#111820", fg=color,
+            font=("Segoe UI Semibold", 10), padx=10, pady=5,
+        ).pack(fill="x")
+        table = tk.Frame(self.sell_list_frame, bg="#111820")
+        table.pack(fill="x")
+        per_column = (len(rows) + columns - 1) // columns
+        for index, label in enumerate(rows):
+            column, row = divmod(index, per_column)
+            if row == 0:
+                table.columnconfigure(column, weight=1)
+            tk.Label(
+                table, text=label, bg="#19232d" if row % 2 == 0 else "#141c24", fg=color,
+                anchor="w", padx=9, pady=2, font=("Segoe UI", 9),
+            ).grid(row=row, column=column, sticky="ew", padx=2, pady=1)
 
     def toggle_sell_list_overlay(self) -> None:
         if self.sell_list_overlay.state() != "withdrawn":
@@ -816,7 +849,7 @@ class DroidAdvisorApp:
         active_cycle, active_rank = active_rebirth(cycle, completed)
         if active_rank < MAX_REBIRTH:
             return [(active_cycle, active_rank, "NOW"), (active_cycle, active_rank + 1, "NEXT")]
-        return [(active_cycle, MAX_REBIRTH, "NOW"), (next_cycle(active_cycle), 1, "NEXT CYCLE")]
+        return [(active_cycle, MAX_REBIRTH, "NOW"), (next_cycle(active_cycle), 1, "NEXT PATH")]
 
     def render_requirements_overlay(self) -> None:
         for child in self.requirements_frame.winfo_children():
@@ -828,7 +861,7 @@ class DroidAdvisorApp:
         header.grid(row=0, column=0, sticky="ew")
         tk.Label(
             header,
-            text=f"REBIRTH TARGETS  •  RBC{cycle}  •  {completed} COMPLETE",
+            text=f"REBIRTH TARGETS  •  PATH {cycle}  •  {completed} COMPLETE",
             bg=COLORS["panel"], fg=COLORS["green"],
             font=("Segoe UI Semibold", 10), padx=10, pady=8,
         ).pack(side="left", fill="x", expand=True)
@@ -842,7 +875,7 @@ class DroidAdvisorApp:
             section = tk.Frame(self.requirements_frame, bg=COLORS["window"])
             section.grid(row=row_index, column=0, sticky="ew", padx=5, pady=(5, 2))
             tk.Label(
-                section, text=f"{row_label}  •  RBC{row_cycle}  •  RB{rank}",
+                section, text=f"{row_label}  •  PATH {row_cycle}  •  RB{rank}",
                 bg=COLORS["panel_alt"], fg=COLORS["text"], anchor="w",
                 font=("Segoe UI Semibold", 9), padx=10, pady=5,
             ).pack(fill="x")
@@ -873,6 +906,19 @@ class DroidAdvisorApp:
                 bg=COLORS["panel"], fg=COLORS["text"], anchor="w",
                 font=("Segoe UI Semibold", 9),
             ).pack(fill="x", pady=1)
+            decision = advise(cycle, rank, name)
+            for use in decision.fusions:
+                tk.Label(
+                    entries, text=f"Fusion option: {use.label(name)}",
+                    bg=COLORS["panel"], fg=COLORS["amber"], anchor="w",
+                    font=("Segoe UI", 9),
+                ).pack(fill="x")
+            for use in decision.coverage:
+                tk.Label(
+                    entries, text=f"Optional substitute for {use.label()}",
+                    bg=COLORS["panel"], fg=COLORS["mint"], anchor="w",
+                    font=("Segoe UI", 9),
+                ).pack(fill="x")
 
     def toggle_requirements_overlay(self) -> None:
         visible = not bool(self.config["requirements_overlay_visible"])
@@ -905,7 +951,7 @@ class DroidAdvisorApp:
             pystray.MenuItem("Pause / Resume", lambda: self.toggle_pause()),
             pystray.MenuItem("Open base inventory", lambda: self.events.put(("inventory_show", None))),
             pystray.MenuItem("Show / Hide rebirth targets", lambda: self.events.put(("requirements_toggle", None))),
-            pystray.MenuItem("Show / Hide safe-to-sell list", lambda: self.events.put(("sell_list_toggle", None))),
+            pystray.MenuItem("Show / Hide fusion and sell list", lambda: self.events.put(("sell_list_toggle", None))),
             pystray.MenuItem("Show / Hide upgrade chip costs", lambda: self.events.put(("chip_cost_toggle", None))),
             pystray.MenuItem("Reset overlay positions", lambda: self.events.put(("overlay_reset", None))),
             pystray.MenuItem("Copy diagnostic report", lambda: self.events.put(("diagnostics_copy", None))),
@@ -935,7 +981,7 @@ class DroidAdvisorApp:
                 self.config["cycle"], self.config["completed_rebirth"]
             )
             self.status_var.set(
-                f"{state.upper()}  •  RBC{active_cycle}  •  "
+                f"{state.upper()}  •  PATH {active_cycle}  •  "
                 f"WORKING ON RB{active_rank}"
             )
             self.render_requirements_overlay()
@@ -963,11 +1009,15 @@ class DroidAdvisorApp:
     def show_overlay(self, message: str, color: str, duration_ms: int = 3500, y_ratio: float = 0.365, *, avoid_rects=()) -> None:
         self.overlay_source = None
         self.displayed_advice = None
-        self.overlay_label.configure(text=message, bg=color)
+        game_rect = game_window_rect()
+        available_width = game_rect[2] if game_rect else self.overlay.winfo_screenwidth()
+        self.overlay_label.configure(
+            text=message, bg=color, fg=COLORS["window"] if color in (COLORS["amber"], COLORS["mint"]) else "white",
+            wraplength=max(240, available_width - 80),
+        )
         self.overlay.update_idletasks()
         width = self.overlay.winfo_reqwidth()
         height = self.overlay.winfo_reqheight()
-        game_rect = game_window_rect()
         if game_rect:
             left, top, game_width, game_height = game_rect
             x = left + (game_width - width) // 2
@@ -1099,8 +1149,12 @@ class DroidAdvisorApp:
         message = decision.message
         if decision.safe_to_sell and finish is None:
             message = "NO MORE REBIRTH USE: CHECK VARIANT / SCOURGEDEX BEFORE SELLING"
-        ticket = AdviceTicket(evidence, source, f"{title}: {message}",
-                              "#137a43" if decision.safe_to_sell and finish else "#a8232e")
+        color = "#137a43" if decision.safe_to_sell and finish else "#a8232e"
+        if decision.fusion_only:
+            color = COLORS["amber"]
+        elif decision.coverage_only:
+            color = COLORS["mint"]
+        ticket = AdviceTicket(evidence, source, f"{title}: {message}", color)
         self.events.put(("advice", ticket))
         self.diagnostics.set(advice_status="verified advice queued", advice_message=ticket.message)
         if self.pending_inventory_count >= 2 and self._evidence_is_current(evidence):
@@ -1302,7 +1356,7 @@ class DroidAdvisorApp:
                                     self.config.update(cycle=cycle, completed_rebirth=completed)
                                     save_config(self.config)
                                     self.events.put(("cycle", (cycle, completed)))
-                                    self.events.put(("overlay", (f"AUTO-DETECTED RBC{cycle}: WORKING ON RB{rank}", "#235ea8", 8000)))
+                                    self.events.put(("overlay", (f"AUTO-DETECTED PATH {cycle}: WORKING ON RB{rank}", "#235ea8", 8000)))
                             self.stop_event.wait(0.20)
                             continue
 
@@ -1542,7 +1596,7 @@ class DroidAdvisorApp:
                     self.cycle_var.set(cycle)
                     self.rb_var.set(completed)
                     active_cycle, active_rank = active_rebirth(cycle, completed)
-                    self.status_var.set(f"Monitoring | RBC{active_cycle}, working on RB{active_rank}")
+                    self.status_var.set(f"Monitoring | Path {active_cycle}, working on RB{active_rank}")
                     self.render_requirements_overlay()
                     if self.sell_list_overlay.state() != "withdrawn":
                         self.render_sell_list_overlay()

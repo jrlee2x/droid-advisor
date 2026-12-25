@@ -4,6 +4,8 @@ Values are community-maintained base rates before workstation, Droidex,
 rebirth, event, or other multipliers.  Standard and Iconic data was
 cross-checked against the public Droidex value list and its source data on
 2026-08-28. All fixed rates refreshed from Droid Archives on 2026-11-01.
+Iconic roles, rates and effects reviewed 2026-12-23 against the v1.43
+FOAD release notes, Droid Archives and the Droidex companion guide.
 Scourge values exclude Hive Mind. Fusion data lives in :mod:`fusion_recipes`.
 """
 
@@ -105,21 +107,18 @@ STANDARD_DROIDS = (
 
 
 ICONIC_DROIDS = (
-    {"name": "Scourge Prime", "role": "PROTOCOL", "rarity": "ICONIC", "kind": "ICONIC", "income": "Protocol / Hive Mind", "perk": "Hive Mind Master; +5 Hive Mind count while working; Default only"},
-    {"name": "WG-22", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2x Flawless Chance"},
-    {"name": "C-3PO", "role": "WORKER", "rarity": "ICONIC", "kind": "ICONIC", "income": "+25%/s", "perk": "2x Droid Sell Value"},
+    {"name": "Scourge Prime", "role": "PROTOCOL", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "Extends Hive Mind to non-Iconics in its bay in the Credits Protocol slot"},
+    {"name": "WG-22", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Flawless Chance"},
+    {"name": "C-3PO", "role": "PROTOCOL", "rarity": "ICONIC", "kind": "ICONIC", "income": "+25%/s", "perk": "2× Droid Sell Value"},
     {"name": "D-O", "role": "WORKER", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "Half Fusion Time"},
-    {"name": "DJ R-3X", "role": "WORKER", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "×2 World Quest Rewards"},
-    {"name": "BB-8", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "100% Upgrade Chips"},
+    {"name": "DJ R-3X", "role": "WORKER", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× World Mission progress and rolled rewards from World Mission crates and Super Crates"},
+    {"name": "BB-8", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Upgrade Chips"},
+    {"name": "Boss B9", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Syndicate Tokens from contracts"},
     {"name": "CB-23", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "Secret Astromech Mission"},
-    {"name": "Chopper", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "+50% Crit Chance & Damage"},
-    {"name": "R2-D2", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+25%/s", "perk": "2x Assigned Astromech Mission Reward"},
-    {"name": "IG-11 Marshal", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "Blueprint Shield"},
-    {"name": "Mister Bones", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "×2 Damage"},
-)
-
-# Winter event catalog, checked 2026-12-06.
-ICONIC_DROIDS += (
-    {'name': 'B2EMO', 'role': 'WORKER', 'rarity': 'ICONIC', 'kind': 'ICONIC', 'income': '+15%/s', 'perk': '2x Scrap Credits (Companion); B2EMO Winter Event reward'},
-    {'name': 'B1 MERCENARY', 'role': 'BATTLE', 'rarity': 'ICONIC', 'kind': 'ICONIC', 'income': '+15%/s', 'perk': '2x Cantina Rewards (Companion); Winter Calendar day 20'},
+    {"name": "Chopper", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "+50% Critical Chance and Critical Amount"},
+    {"name": "R2-D2", "role": "ASTRO", "rarity": "ICONIC", "kind": "ICONIC", "income": "+25%/s", "perk": "Two crates from R2-D2’s Astromech Mission"},
+    {"name": "IG-11 Marshal", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "Blueprint Shield while carrying a blueprint"},
+    {"name": "Mister Bones", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Damage"},
+    {"name": "B2EMO", "role": "WORKER", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Scrap Credits · B2EMO Winter Event reward"},
+    {"name": "B1 MERCENARY", "role": "BATTLE", "rarity": "ICONIC", "kind": "ICONIC", "income": "+15%/s", "perk": "2× Kyber Crystals · Winter Calendar day 20"},
 )

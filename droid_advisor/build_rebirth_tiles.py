@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from .cycles import CYCLES, MAX_REBIRTH
-from .engine import rebirth_uses
+from .engine import coverage_uses, fusion_uses, rebirth_uses
 from .qualities import quality_table
 from .rebirth_metadata import CREDIT_COSTS, REGULAR_REBIRTH_NOVA, SUPER_REBIRTH_REWARDS, rarity_for
 
@@ -58,10 +58,23 @@ FONT_SMALL = font("arialbd.ttf", 8)
 FONT_COST = font("arialbd.ttf", 15)
 FONT_BADGE = font("arialbd.ttf", 9)
 FONT_REWARD = font("arialbd.ttf", 17)
+FUSION_AMBER = "#ffc361"
+COVERAGE_MINT = "#72e7ce"
+
+
+def short_finish(quality: str) -> str:
+    return {"KYBER_BLUE": "Blue+", "KYBER_PURPLE": "Purple+", "KYBER_YELLOW": "Yellow"}.get(
+        quality, quality.title()
+    )
 
 
 def next_use(cycle: int, rank: int, droid: str) -> int | None:
     return min((rb for rb, _, _ in rebirth_uses(cycle, droid) if rb > rank), default=None)
+
+
+def next_rebirth(cycle: int, rank: int, droid: str) -> int | None:
+    """The next rank naming this exact droid, excluding optional substitutions."""
+    return next((rb for rb, _, _ in rebirth_uses(cycle, droid, False) if rb > rank), None)
 
 
 def stellar_icon(size: int, seed: int) -> Image.Image:
@@ -175,12 +188,39 @@ def render_card(cycle: int, rank: int) -> Image.Image:
         quality_width = draw.textlength(quality, font=FONT_SMALL)
         draw.text((141 + quality_width, top + 17), rarity, font=FONT_SMALL, fill=RARITY_COLORS[rarity])
 
-        draw.rounded_rectangle((354, top, 427, top + 33), radius=16, fill="#020407", outline=accent, width=3)
-        future = next_use(cycle, rank, droid)
-        label = "SELL" if future is None else f"RB{future}"
-        label_box = draw.textbbox((0, 0), label, font=FONT_BADGE)
-        label_x = 390 - (label_box[2] - label_box[0]) / 2
-        draw.text((label_x, top + 11), label, font=FONT_BADGE, fill="white")
+        direct = next_rebirth(cycle, rank, droid)
+        recipes = [use for use in fusion_uses(cycle, droid) if use.rank > rank]
+        coverage = [use for use in coverage_uses(cycle, droid) if use.rank > rank]
+        draw.rounded_rectangle((354, top, 427, top + 33), radius=13,
+                               fill="#392810" if recipes else "#09342f" if coverage else "#020407",
+                               outline=accent, width=3)
+        if recipes:
+            title = f"RB{direct}" if direct else "FUSION"
+            ranks = list(dict.fromkeys(use.rank for use in recipes))
+            detail = ", ".join(f"RB{rb}" for rb in ranks)
+            if direct:
+                detail = "FUSE " + (detail if len(ranks) == 1 else ", ".join(map(str, ranks)))
+            if FONT_BADGE.getlength(detail) > 60:
+                detail = f"F{ranks[0]} + more"
+            draw.text((391, top + 11), title, anchor="mm", font=FONT_BADGE, fill="white")
+            draw.text((391, top + 22), detail, anchor="mm", font=FONT_BADGE, fill=FUSION_AMBER)
+        elif coverage and not direct:
+            draw.text((391, top + 11), "OPTIONAL", anchor="mm", font=FONT_BADGE, fill="white")
+            draw.text((391, top + 22), "SUBSTITUTE", anchor="mm", font=FONT_BADGE, fill=COVERAGE_MINT)
+            if len(coverage) == 1:
+                use = coverage[0]
+                prefix = "Kyber " if use.quality.startswith("KYBER_") else ""
+                lines = [f"RB{use.rank} · {use.name}", prefix + short_finish(use.quality)]
+            else:
+                lines = [f"RB{use.rank} · {use.name} · {short_finish(use.quality)}" for use in coverage]
+            for index, line in enumerate(lines):
+                left_end = (141 + quality_width + draw.textlength(rarity, font=FONT_SMALL)
+                            if index else 136 + draw.textlength(droid, font=FONT_NAME))
+                font_obj = FONT_BADGE if left_end + 6 + FONT_BADGE.getlength(line) <= 338 else FONT_SMALL
+                draw.text((338, top + 11 + 11 * index), line, anchor="rm", font=font_obj, fill=COVERAGE_MINT)
+        else:
+            draw.text((391, top + 17), f"RB{direct}" if direct else "SELL",
+                      anchor="mm", font=FONT_BADGE, fill="white")
 
     if rewards:
         crystals, credit_percent, xp_percent = rewards

@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Scourgedex checklist • Droid Advisor</title>
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="Track all 101 Scourgedex entries. See the blueprints for missing droids, plan your Scourge fusions and check which extras you can sell.">
+<link rel="icon" href="/assets/droid-advisor-logo.png">
+<link rel="stylesheet" href="/styles.css?v=v142-20261206">
+<link rel="stylesheet" href="/chart-ui.css?v=fold-20261224">
+<link rel="stylesheet" href="/scourge.css?v=fold-20261224"></head>
+<body><main>
+      <header class="site-bar">
+        <a class="brand" href="/" aria-label="Droid Advisor home">
+          <img src="/assets/droid-advisor-logo.png" width="50" height="50" alt="" />
+          <span>Droid Advisor</span>
+        </a>
+        <nav aria-label="Droid Advisor">
+          <a href="/" aria-label="Rebirth charts">Rebirth<span> charts</span></a>
+          <a href="/fusion" aria-label="Fusion recipes">Fusion<span> recipes</span></a>
+          <a href="/droids" aria-label="Droid income"><span>Droid </span>income</a>
+          <a href="/scourge" aria-current="page" aria-label="Scourge checklist">Scourge<span> checklist</span></a>
+        </nav>
+        <button id="import" class="download" type="button" title="Load your saved Scourgedex JSON file">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>
+          Load backup
+        </button>
+      </header>
+<div id="tracker">
+<header>
+  <div><div class="planner-tag">Droid Tycoon <i></i> 101 droids</div>
+  <h1>Scourgedex checklist</h1></div>
+  <div class="progress"><div class="split"><strong id="have-total"></strong><span id="need-total"></span></div>
+  <progress id="progress" max="101" value="0" aria-label="Droids covered"></progress></div>
+</header>
+<nav class="planner-tabs" aria-label="Checklist views">
+  <button data-view="index" aria-pressed="true">Checklist <span id="nav-index"></span></button>
+  <button data-view="blueprints" aria-pressed="false">Blueprints <span id="total-blueprints"></span></button>
+  <button data-view="extras" aria-pressed="false">Extras <span id="extra-total"></span></button>
+</nav>
+<div id="undo-line" hidden role="status"><span id="action"></span><button id="undo">Undo</button></div>
+<section id="index">
+  <div class="summary">
+    <div><h2>Which Scourge droids do you have?</h2>
+    <p>Check each one you’ve submitted or set aside for its own entry. If you only need a few, mark all as Have and uncheck what’s missing.</p></div>
+    <div class="actions"><button id="all-have" class="accent">Mark all Have</button><button id="all-need">Mark all Need</button></div>
+  </div>
+  <div class="toolbar">
+    <input id="search-index" type="search" placeholder="Find a droid" aria-label="Search the checklist">
+    <select id="status" aria-label="Filter by progress"><option value="all">Have + Need</option><option value="need">Need only</option><option value="have">Have only</option></select>
+    <select id="type" aria-label="Filter droid type"><option value="all">All types</option><option value="fusion">Fusions</option><option value="regular">Non-fusions</option><option value="protocol">Protocol</option></select>
+    <button id="expand" type="button" class="quiet" aria-controls="pages">Expand all</button>
+  </div>
+  <div id="pages"></div>
+  <div id="index-empty" class="empty" hidden>No matches. Try changing the filters.</div>
+</section>
+<section id="blueprints" hidden>
+  <div class="summary">
+    <div><h2 id="purchase-title"></h2>
+      <p>Each missing regular entry takes one Scourge. Each fusion uses a Scourge on the left and two matching <b>flexible</b> ingredients, which can be Stellar, Kyber or Scourge.</p></div>
+    <div class="actions"><button class="accent" id="copy-list">Copy list</button><button id="print">Print</button></div>
+  </div>
+  <div class="toolbar">
+    <input type="search" id="search-blueprints" placeholder="Droid or recipe" aria-label="Search blueprints by droid or recipe">
+    <select id="scope" aria-label="Blueprint purpose"><option value="all">Full index</option><option value="fusion">Fusions only</option><option value="direct">Direct entries</option></select>
+    <select id="source" aria-label="Blueprint source"><option value="all">All sources</option><option value="belt">Conveyor</option><option value="crate">Protocol crates</option></select>
+    <select id="sort" aria-label="Sort blueprints"><option value="qty">Most needed</option><option value="name">Name A–Z</option><option value="rarity">Rarity</option></select>
+    <button id="expand-blueprints" type="button" class="quiet" aria-controls="plan outstanding gathered">Expand all</button>
+  </div>
+  <p id="breakdown" role="status"></p>
+  <details class="planner-guide" id="plan"><summary><span>Choose the Scourge ingredient</span><small id="plan-count"></small></summary>
+    <p>Each recipe below suggests one way to make it. Pick a different left slot to use a Scourge you already own. Check the machine preview before fusing.</p>
+    <div id="plan-rows"></div>
+  </details>
+  <details class="planner-guide" id="outstanding" open>
+    <summary><span>Still needed</span><small id="outstanding-count"></small></summary>
+    <p class="hint">Open a row to reserve a blueprint or built droid for each use.</p>
+    <div id="shopping"></div>
+  </details>
+  <div id="shopping-empty" class="empty" hidden></div>
+  <details id="gathered" class="planner-guide"><summary id="gather-label"></summary><div id="acquired"></div></details>
+  <div class="hint">Look for Scourge on the Sandcrawler conveyor during Return of the Scourge. SA-5, LOM, PZ and TDA come from World Mission rewards or Scourge crates.</div>
+</section>
+<section id="extras" hidden>
+  <div class="summary"><div><h2>Extras you can sell for this index</h2><p>These droids are marked Have and no missing fusion needs them. Keep any copy waiting for its own turn-in. Check your rebirth and base needs before selling extras.</p></div></div>
+  <div class="toolbar">
+    <input type="search" id="search-extras" placeholder="Check a droid" aria-label="Search for extras">
+    <button id="expand-extras" type="button" class="quiet" aria-controls="sell-list">Expand all</button>
+  </div>
+  <div id="sell-list"></div>
+  <div id="extras-empty" class="empty" hidden></div>
+</section>
+<footer>
+ <p>Moving from the offline checklist or another device? Choose <b>Save backup</b> there, then <b>Load backup</b> here. Your progress stays in this browser.</p>
+ <div class="split"><span id="save" role="status"></span><span>December 24, 2026</span></div>
+ <div class="split"><span><a href="https://droidindex.com/guides/scourgedex">Scourgedex pages</a> · <a href="https://www.dubtrackr.win/droidex/guides/droid-fusion/">Fusion recipes</a> · <a href="https://www.dubtrackr.win/droidex/guides/droid-tycoon-sandcrawler-belt/">Conveyor</a></span>
+ <span><button class="link" id="export">Save backup</button><input hidden type="file" id="backup" accept=".json,application/json"></span></div>
+</footer>
+<dialog id="copy-box"><h2>Blueprint list</h2><textarea rows="11" id="copy-text" readonly aria-label="Blueprint shopping list"></textarea><form method="dialog"><button>Close</button></form></dialog>
+<div role="status" id="notification" hidden></div>
+<noscript>Enable JavaScript to use the checklist.</noscript>
+</div></main><script id="roster" type="application/json">{
+  "book": {
+    "MOUSE": 1,
+    "PIT": 1,
+    "GONK": 1,
+    "ION PROBE": 1,
+    "CB": 1,
+    "R3": 1,
+    "R5": 1,
+    "R8": 1,
+    "QUAD SENTRY": 1,
+    "IMPERIAL PROBE": 1,
+    "B1 BATTLE": 1,
+    "DRK-1 PROBE": 1,
+    "ID10": 1,
+    "LFT-3R": 1,
+    "BDX EXPLORER": 1,
+    "ARG": 1,
+    "SENATE HOVERCAM": 1,
+    "B-U4D": 1,
+    "BAL-CORE": 1,
+    "ROLL-R": 1,
+    "WHL-EX": 1,
+    "EG-58": 2,
+    "2BB": 2,
+    "A-LT": 2,
+    "R4": 2,
+    "R9": 2,
+    "ZRO-TEC": 2,
+    "B1 SECURITY": 2,
+    "NAV-EX": 2,
+    "VECT-ARM": 2,
+    "HOV-R": 2,
+    "BTL-R": 2,
+    "SA-5": 2,
+    "GROUNDMECH": 2,
+    "LO": 2,
+    "AMP WALKER": 2,
+    "SEN-TRI": 2,
+    "OPTI-POD": 2,
+    "GUNRUNNER": 2,
+    "N-UL": 2,
+    "EGL": 2,
+    "KT": 2,
+    "STRD-3": 3,
+    "BB": 3,
+    "R2": 3,
+    "R6": 3,
+    "TRAK-R": 3,
+    "ORB-WALKER": 3,
+    "UTIL-TEC": 3,
+    "SCRP-R": 3,
+    "MPH": 3,
+    "BI-BIT": 3,
+    "B1 HEAVY": 3,
+    "B2 SUPER": 3,
+    "B2 HEAVY": 3,
+    "STRIKE-ORB": 3,
+    "HAUL-R": 3,
+    "LNG-SHOT": 3,
+    "ARM-CORE": 3,
+    "OPT-AR": 3,
+    "LOM": 3,
+    "PROTO-ROLLER": 3,
+    "MECHA-DROID": 3,
+    "MONO-WLKR": 4,
+    "RO-TOR": 4,
+    "FUS-3": 4,
+    "JO9-4MN": 4,
+    "PLNK": 4,
+    "BB9": 4,
+    "R7": 4,
+    "QIK-BIT": 4,
+    "HV-EE": 4,
+    "B2-RP": 4,
+    "CYCLO-GRAV": 4,
+    "OPTI-STRK": 4,
+    "ORB-XL": 4,
+    "TOR-Q": 4,
+    "PZ": 4,
+    "SNOW MOUSE": 4,
+    "RIC": 4,
+    "LOADLIFTER": 4,
+    "LEP": 4,
+    "RIC-1200": 4,
+    "RIV-3T": 4,
+    "LUG-G": 5,
+    "LOW-MO": 5,
+    "DRFT-R": 5,
+    "CYCLENS": 5,
+    "MO-TRAK": 5,
+    "TRI-TEK": 5,
+    "AXI-POD": 5,
+    "ECG": 5,
+    "MO-TRO": 5,
+    "SKM-MR": 5,
+    "IG": 5,
+    "KX": 5,
+    "SRV-O": 5,
+    "X-ONK": 5,
+    "AX-L": 5,
+    "TDA": 5,
+    "KL-NK": 5
+  },
+  "recipes": {
+    "RIV-3T": [
+      "KX",
+      "IG",
+      "RIC"
+    ],
+    "LUG-G": [
+      "LOADLIFTER",
+      "ID10",
+      "R5"
+    ],
+    "X-ONK": [
+      "KX",
+      "KX",
+      "GONK"
+    ],
+    "SRV-O": [
+      "RIC-1200",
+      "B1 HEAVY",
+      "B1 HEAVY"
+    ],
+    "AXI-POD": [
+      "RIC",
+      "BDX EXPLORER",
+      "R7"
+    ],
+    "LOW-MO": [
+      "A-LT",
+      "A-LT",
+      "LOADLIFTER"
+    ],
+    "RO-TOR": [
+      "BB9",
+      "PIT",
+      "B1 BATTLE"
+    ],
+    "FUS-3": [
+      "R7",
+      "B-U4D",
+      "B-U4D"
+    ],
+    "ORB-XL": [
+      "CB",
+      "GUNRUNNER",
+      "B2-RP"
+    ],
+    "QIK-BIT": [
+      "GROUNDMECH",
+      "GROUNDMECH",
+      "BB9"
+    ],
+    "N-UL": [
+      "B1 HEAVY",
+      "GUNRUNNER",
+      "BB"
+    ],
+    "SCRP-R": [
+      "GONK",
+      "GROUNDMECH",
+      "R6"
+    ],
+    "ARM-CORE": [
+      "ARG",
+      "ARG",
+      "B2 HEAVY"
+    ],
+    "OPT-AR": [
+      "R2",
+      "R2",
+      "B2 SUPER"
+    ],
+    "WHL-EX": [
+      "ARG",
+      "MOUSE",
+      "MOUSE"
+    ],
+    "BTL-R": [
+      "R9",
+      "BDX EXPLORER",
+      "B1 BATTLE"
+    ],
+    "ZRO-TEC": [
+      "ID10",
+      "ID10",
+      "2BB"
+    ],
+    "AX-L": [
+      "IG",
+      "IG",
+      "MPH"
+    ],
+    "BI-BIT": [
+      "EGL",
+      "R9",
+      "R9"
+    ],
+    "HV-EE": [
+      "JO9-4MN",
+      "BB9",
+      "BB9"
+    ],
+    "MO-TRO": [
+      "ECG",
+      "A-LT",
+      "A-LT"
+    ],
+    "KL-NK": [
+      "RIC",
+      "PZ",
+      "PZ"
+    ],
+    "SKM-MR": [
+      "SNOW MOUSE",
+      "A-LT",
+      "A-LT"
+    ],
+    "TOR-Q": [
+      "B2-RP",
+      "KT",
+      "KT"
+    ],
+    "STRD-3": [
+      "MPH",
+      "SENATE HOVERCAM",
+      "SENATE HOVERCAM"
+    ],
+    "LFT-3R": [
+      "GONK",
+      "IMPERIAL PROBE",
+      "IMPERIAL PROBE"
+    ],
+    "ION PROBE": [
+      "MOUSE",
+      "MOUSE",
+      "ID10"
+    ],
+    "QUAD SENTRY": [
+      "R5",
+      "R5",
+      "ID10"
+    ]
+  },
+  "rarity": {
+    "LOADLIFTER": "Mythic",
+    "LEP": "Mythic",
+    "RIC-1200": "Mythic",
+    "RIC": "Mythic",
+    "SNOW MOUSE": "Mythic",
+    "MO-TRAK": "Mythic",
+    "TRI-TEK": "Mythic",
+    "ECG": "Mythic",
+    "DRFT-R": "Mythic",
+    "CYCLENS": "Mythic",
+    "KX": "Mythic",
+    "IG": "Mythic",
+    "TDA": "Mythic",
+    "MONO-WLKR": "Legendary",
+    "PLNK": "Legendary",
+    "JO9-4MN": "Legendary",
+    "MECHA-DROID": "Legendary",
+    "PROTO-ROLLER": "Legendary",
+    "R7": "Legendary",
+    "BB9": "Legendary",
+    "OPTI-STRK": "Legendary",
+    "B2-RP": "Legendary",
+    "CYCLO-GRAV": "Legendary",
+    "PZ": "Legendary",
+    "GUNRUNNER": "Epic",
+    "AMP WALKER": "Epic",
+    "SEN-TRI": "Epic",
+    "KT": "Epic",
+    "OPTI-POD": "Epic",
+    "EGL": "Epic",
+    "LO": "Epic",
+    "GROUNDMECH": "Epic",
+    "MPH": "Epic",
+    "R2": "Epic",
+    "TRAK-R": "Epic",
+    "R6": "Epic",
+    "UTIL-TEC": "Epic",
+    "ORB-WALKER": "Epic",
+    "BB": "Epic",
+    "B1 HEAVY": "Epic",
+    "STRIKE-ORB": "Epic",
+    "LNG-SHOT": "Epic",
+    "B2 SUPER": "Epic",
+    "B2 HEAVY": "Epic",
+    "HAUL-R": "Epic",
+    "LOM": "Epic",
+    "EG-58": "Rare",
+    "B-U4D": "Rare",
+    "SENATE HOVERCAM": "Rare",
+    "ARG": "Rare",
+    "ROLL-R": "Rare",
+    "BAL-CORE": "Rare",
+    "BDX EXPLORER": "Rare",
+    "R9": "Rare",
+    "R4": "Rare",
+    "A-LT": "Rare",
+    "2BB": "Rare",
+    "B1 SECURITY": "Rare",
+    "HOV-R": "Rare",
+    "VECT-ARM": "Rare",
+    "NAV-EX": "Rare",
+    "SA-5": "Rare",
+    "GONK": "Common",
+    "MOUSE": "Common",
+    "PIT": "Common",
+    "R8": "Common",
+    "CB": "Common",
+    "R3": "Common",
+    "R5": "Common",
+    "IMPERIAL PROBE": "Common",
+    "B1 BATTLE": "Common",
+    "ID10": "Common",
+    "DRK-1 PROBE": "Common"
+  },
+  "fusionRarity": {
+    "RIV-3T": "Mythic",
+    "LUG-G": "Mythic",
+    "X-ONK": "Mythic",
+    "SRV-O": "Mythic",
+    "AXI-POD": "Mythic",
+    "LOW-MO": "Mythic",
+    "RO-TOR": "Legendary",
+    "FUS-3": "Legendary",
+    "ORB-XL": "Legendary",
+    "QIK-BIT": "Legendary",
+    "N-UL": "Epic",
+    "SCRP-R": "Epic",
+    "ARM-CORE": "Epic",
+    "OPT-AR": "Epic",
+    "WHL-EX": "Rare",
+    "BTL-R": "Rare",
+    "ZRO-TEC": "Rare",
+    "AX-L": "Mythic",
+    "BI-BIT": "Epic",
+    "HV-EE": "Legendary",
+    "MO-TRO": "Mythic",
+    "KL-NK": "Mythic",
+    "SKM-MR": "Mythic",
+    "TOR-Q": "Legendary",
+    "STRD-3": "Epic",
+    "LFT-3R": "Common",
+    "ION PROBE": "Common",
+    "QUAD SENTRY": "Common"
+  }
+}</script>
+<script src="/scourge.js?v=fold-20261224"></script></body></html>

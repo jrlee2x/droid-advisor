@@ -1,0 +1,60 @@
+{
+  "report": [
+    {
+      "width": 320,
+      "overflow": 0,
+      "all": 115,
+      "iconics": 14,
+      "protocol": 2,
+      "astromech": 5,
+      "bossB9": true,
+      "b1Mercenary": true,
+      "guideLinks": 2
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "all": 115,
+      "iconics": 14,
+      "protocol": 2,
+      "astromech": 5,
+      "bossB9": true,
+      "b1Mercenary": true,
+      "guideLinks": 2
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "all": 115,
+      "iconics": 14,
+      "protocol": 2,
+      "astromech": 5,
+      "bossB9": true,
+      "b1Mercenary": true,
+      "guideLinks": 2
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "all": 115,
+      "iconics": 14,
+      "protocol": 2,
+      "astromech": 5,
+      "bossB9": true,
+      "b1Mercenary": true,
+      "guideLinks": 2
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "all": 115,
+      "iconics": 14,
+      "protocol": 2,
+      "astromech": 5,
+      "bossB9": true,
+      "b1Mercenary": true,
+      "guideLinks": 2
+    }
+  ],
+  "errors": []
+}

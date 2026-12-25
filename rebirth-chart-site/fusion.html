@@ -18,7 +18,9 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/droid-advisor-logo.png" />
     <link rel="stylesheet" href="/styles.css?v=fusion-20261220" />
-    <link rel="stylesheet" href="/fusion.css?v=fusion-20261220" />
+    <link rel="stylesheet" href="/chart-ui.css?v=scourge-20261224" />
+    <link rel="stylesheet" href="/fusion.css?v=fold-20261224" />
+    <link rel="stylesheet" href="/folds.css?v=fold-20261224" />
   </head>
   <body>
     <main>
@@ -28,9 +30,10 @@
           <span>Droid Advisor</span>
         </a>
         <nav aria-label="Droid Advisor">
-          <a href="/">Rebirth charts</a>
-          <a href="/fusion" aria-current="page">Fusion recipes</a>
-          <a href="/droids">Droid income</a>
+          <a href="/" aria-label="Rebirth charts">Rebirth<span> charts</span></a>
+          <a href="/fusion" aria-current="page" aria-label="Fusion recipes">Fusion<span> recipes</span></a>
+          <a href="/droids" aria-label="Droid income"><span>Droid </span>income</a>
+          <a href="/scourge" aria-label="Scourge checklist">Scourge<span> checklist</span></a>
         </nav>
         <a class="download" href="/assets/droid-advisor-fusion-chart.png?v=fusion-20261220" download>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
@@ -68,9 +71,15 @@
           </div>
         </div>
         <div class="chart-notes">
-          <span id="result-count" aria-live="polite"></span>
-          <span class="preview-tip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg><span><span class="hover-hint">Hover or </span>tap a portrait to enlarge</span></span>
+          <span class="preview-tip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg><span><span class="hover-hint">Hover or </span>tap a portrait inside a recipe to enlarge it</span></span>
           <span class="red-note"><strong>* Red preview</strong> · 4.8× projected for Dec 26</span>
+        </div>
+        <div class="fusion-toolbar">
+          <span id="result-count" aria-live="polite">Loading recipes…</span>
+          <div class="fold-tools" role="group" aria-label="Recipe and reference sections">
+            <button type="button" id="fusion-expand" aria-controls="fusion-groups fusion-references">Expand all</button>
+            <button type="button" id="fusion-collapse" aria-controls="fusion-groups fusion-references" disabled>Collapse all</button>
+          </div>
         </div>
         <div class="fusion-groups" id="fusion-groups">Loading recipes…</div>
         <div id="empty-results" hidden>
@@ -80,131 +89,109 @@
         </div>
       </section>
 
-      <nav class="guide-links" aria-label="More fusion references">
-        <a href="#shopping">Shopping list</a>
-        <a href="#scourge-fusion">Fusion rules</a>
-        <a href="#fusion-income">All variants</a>
-        <a href="#fusion-impact">Gain or loss</a>
-        <a href="#upgrade-chip-costs">Chip costs</a>
-        <a href="#recipes">Back to recipes ↑</a>
-      </nav>
-
-      <section class="scourge-guide" id="scourge-fusion" aria-labelledby="scourge-fusion-heading">
-        <p class="eyebrow">Fusion rules</p>
-        <h2 id="scourge-fusion-heading">Which finish will you get?</h2>
-        <p><strong>Kyber.</strong> For a named recipe with three Kyber inputs, average the three color ranks and round down. Count Inactive as 0, Green as 1, Blue as 2, Purple as 3 and Yellow as 4. For example, Green + Blue + Yellow gives Blue. The chart shows unboosted income. Red is a projection for December 26, 2026.</p>
-        <p><strong>Scourge.</strong> Put a Scourge ingredient in the leftmost slot and use Stellar, Kyber or Scourge for the other two. For example, Scourge IG on the left with Stellar KX and Kyber RIC makes a Scourge RIV-3T. Three Kybers cannot make Scourge.</p>
-        <p><strong>Before you fuse.</strong> Check the machine preview. Fusion consumes all three inputs. The result counts for its components in rebirths at its current variant. Save any copies you still need for other fusions or the Scourgedex.</p>
-        <p class="source-line">See the <a href="https://www.dubtrackr.win/droidex/guides/droid-fusion/">fusion rules</a>, <a href="https://www.dubtrackr.win/droidex/updates/droid-tycoon-v1-43/">Red Kyber schedule</a> and <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1xgtp8d/scourge_mythic_what_to_do_with_it_fusion/">community Scourge example</a>.</p>
-      </section>
-
-
-      <section class="fusion-income-section" id="fusion-income">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">BASE EARNINGS REFERENCE</p>
-            <h2>Fusion droid income per second</h2>
+      <div id="fusion-references">
+        <div class="reference-heading"><p class="eyebrow">Fusion references</p><a href="#recipes">Back to recipes ↑</a></div>
+        <details class="reference" id="shopping">
+          <summary><h2>Shopping list <span>84 copies · 38 droids</span></h2></summary>
+          <div class="shopping-section">
+            <button class="copy-button" id="copy-shopping" type="button">Copy shopping list</button>
+            <p class="shopping-note">You need 84 copies of 38 different droids to make all 28 recipes once. This list includes every recipe, regardless of your filters. Use the <a href="/scourge">Scourge checklist</a> to see the blueprints for your missing droids.</p>
+            <div class="shopping-grid" id="shopping-grid">Loading shopping list…</div>
           </div>
-        </div>
-        <p class="fusion-income-note">
-          Base credits before slot, Droidex, rebirth, event, and other multipliers. The smaller secondary value
-          is the calculated income per hour. Scourge excludes Hive Mind. The Kyber column uses inactive income. <a href="#recipes">Compare Kyber colors above</a>.
-        </p>
-        <div class="fusion-income-table-wrap">
-          <table class="fusion-income-table" id="fusion-income-table">
-            <caption>Loading fusion droid income...</caption>
-          </table>
-        </div>
-        <p class="fusion-income-sources">
-          Base earnings come from <a href="https://droidarchives.co.uk/data/droids.json">Droid Archives</a>.
-          Kyber colors were checked against <a href="https://www.dubtrackr.win/droidex/droids/riv-3t/">Droidex</a> on December 20, 2026.
-        </p>
-      </section>
-
-      <section class="fusion-impact-section" id="fusion-impact">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">FUSE OR KEEP?</p>
-            <h2>Fusion income gain or loss</h2>
+        </details>
+        <details class="reference" id="scourge-fusion">
+          <summary><h2 id="scourge-fusion-heading">Fusion rules <span>Kyber and Scourge</span></h2></summary>
+          <div class="scourge-guide">
+            <p><strong>Kyber.</strong> For a named recipe with three Kyber inputs, average the three color ranks and round down. Count Inactive as 0, Green as 1, Blue as 2, Purple as 3 and Yellow as 4. For example, Green + Blue + Yellow gives Blue. The chart shows unboosted income. Red is a projection for December 26, 2026.</p>
+            <p><strong>Scourge.</strong> Put a Scourge ingredient in the leftmost slot and use Stellar, Kyber or Scourge for the other two. For example, Scourge IG on the left with Stellar KX and Kyber RIC makes a Scourge RIV-3T. Three Kybers cannot make Scourge.</p>
+            <p><strong>Before you fuse.</strong> Check the machine preview. Fusion consumes all three inputs. The result counts for its components in rebirths at its current variant. Save any copies you still need for other fusions or the Scourgedex.</p>
+            <p class="source-line">See the <a href="https://www.dubtrackr.win/droidex/guides/droid-fusion/">fusion rules</a>, <a href="https://www.dubtrackr.win/droidex/updates/droid-tycoon-v1-43/">Red Kyber schedule</a> and <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1xgtp8d/scourge_mythic_what_to_do_with_it_fusion/">community Scourge example</a>.</p>
           </div>
-          <div class="impact-controls">
-            <select id="impact-colors" aria-label="Compare changes by variant or Kyber color">
-              <option value="variants">All variants</option>
-              <option value="colors">Kyber colors</option>
-            </select>
-            <a class="download" href="/assets/droid-advisor-fusion-income-impact.png?v=fusion-20261220" download>
-              Download variant chart
+        </details>
+        <details class="reference" id="fusion-income">
+          <summary><h2>Fusion income <span>9 variants</span></h2></summary>
+          <div class="fusion-income-section">
+            <p class="fusion-income-note">
+              Base credits before slot, Droidex, rebirth, event, and other multipliers. The smaller secondary value
+              is the calculated income per hour. Scourge excludes Hive Mind. The Kyber column uses inactive income. <a href="#recipes">Compare Kyber colors above</a>.
+            </p>
+            <div class="fusion-income-table-wrap">
+              <table class="fusion-income-table" id="fusion-income-table">
+                <caption>Loading fusion droid income...</caption>
+              </table>
+            </div>
+            <p class="fusion-income-sources">
+              Base earnings come from <a href="https://droidarchives.co.uk/data/droids.json">Droid Archives</a>.
+              Kyber colors were checked against <a href="https://www.dubtrackr.win/droidex/droids/riv-3t/">Droidex</a> on December 20, 2026.
+            </p>
+          </div>
+        </details>
+        <details class="reference" id="fusion-impact">
+          <summary><h2>Gain or loss <span>Compare earnings</span></h2></summary>
+          <div class="fusion-impact-section">
+            <div class="impact-controls">
+              <select id="impact-colors" aria-label="Compare changes by variant or Kyber color">
+                <option value="variants">All variants</option>
+                <option value="colors">Kyber colors</option>
+              </select>
+              <a class="download" href="/assets/droid-advisor-fusion-income-impact.png?v=fusion-20261220" download>
+                Download variant chart
+              </a>
+            </div>
+            <p class="fusion-impact-note">
+              Each result compares one fusion output against the combined income of all three consumed ingredients at
+              the same variant or Kyber color. Positive numbers show a gain. Negative numbers show a loss. This excludes regional Protocol effects, Hive Mind and mixed inputs. Red Kyber values are projected.
+            </p>
+            <div class="fusion-impact-summary" id="fusion-impact-summary" aria-live="polite">Loading comparison summary...</div>
+            <div class="fusion-impact-chart-frame">
+              <img
+                id="fusion-impact-image" loading="lazy"
+                src="/assets/droid-advisor-fusion-income-impact-web.webp?v=fusion-20261220"
+                data-full-src="/assets/droid-advisor-fusion-income-impact.png?v=fusion-20261220"
+                alt="Droid Advisor chart showing the direct income gain or loss for every Droid Tycoon fusion recipe and variant"
+                tabindex="0"
+                role="button"
+                aria-label="Open the fusion income-impact chart in the zoom viewer"
+              />
+              <button class="open-chart-viewer" id="open-impact-viewer" type="button">Open zoom viewer</button>
+            </div>
+            <div class="fusion-impact-table-wrap">
+              <table class="fusion-impact-table" id="fusion-impact-table">
+                <caption>Loading fusion income comparisons...</caption>
+              </table>
+            </div>
+            <p class="fusion-impact-context">
+              This is the immediate one-for-three comparison only. Fusion also frees two droid slots, so replacement
+              droids can offset a direct loss. Mixed inputs can change the result. Check the machine preview before fusing.
+            </p>
+          </div>
+        </details>
+        <details class="reference" id="upgrade-chip-costs">
+          <summary><h2>Upgrade chip costs <span>Epic to Mythic</span></h2></summary>
+          <div class="chip-cost-section">
+            <a class="download" href="/assets/droid-advisor-upgrade-chip-costs.png?v=fusion-20261220" download>
+              Download chip-cost chart
             </a>
+            <p class="chip-cost-note">
+              Cost to upgrade one Epic, Legendary, or Mythic droid to each available variant, through Kyber.
+            </p>
+            <div class="chip-chart-frame">
+              <img
+                loading="lazy" src="/assets/droid-advisor-upgrade-chip-costs-web.webp?v=fusion-20261220"
+                alt="Droid Tycoon upgrade-chip costs for Epic, Legendary, and Mythic droids through Kyber"
+              />
+            </div>
+            <div class="chip-table-wrap">
+              <table class="chip-cost-table" id="chip-cost-table">
+                <caption>Loading upgrade-chip costs...</caption>
+              </table>
+            </div>
+            <p class="chip-cost-legend">
+              Each value is the cost to reach the listed variant. Scourge cannot be reached with Upgrade Chips.
+            </p>
           </div>
-        </div>
-        <p class="fusion-impact-note">
-          Each result compares one fusion output against the combined income of all three consumed ingredients at
-          the same variant or Kyber color. Positive numbers show a gain. Negative numbers show a loss. This excludes regional Protocol effects, Hive Mind and mixed inputs. Red Kyber values are projected.
-        </p>
-        <div class="fusion-impact-summary" id="fusion-impact-summary" aria-live="polite">Loading comparison summary...</div>
-        <div class="fusion-impact-chart-frame">
-          <img
-            id="fusion-impact-image"
-            src="/assets/droid-advisor-fusion-income-impact-web.webp?v=fusion-20261220"
-            data-full-src="/assets/droid-advisor-fusion-income-impact.png?v=fusion-20261220"
-            alt="Droid Advisor chart showing the direct income gain or loss for every Droid Tycoon fusion recipe and variant"
-            tabindex="0"
-            role="button"
-            aria-label="Open the fusion income-impact chart in the zoom viewer"
-          />
-          <button class="open-chart-viewer" id="open-impact-viewer" type="button">Open zoom viewer</button>
-        </div>
-        <div class="fusion-impact-table-wrap">
-          <table class="fusion-impact-table" id="fusion-impact-table">
-            <caption>Loading fusion income comparisons...</caption>
-          </table>
-        </div>
-        <p class="fusion-impact-context">
-          This is the immediate one-for-three comparison only. Fusion also frees two droid slots, so replacement
-          droids can offset a direct loss. Mixed inputs can change the result. Check the machine preview before fusing.
-        </p>
-      </section>
-
-      <section class="shopping-section" id="shopping">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">SHOPPING LIST</p>
-            <h2>Droids to buy</h2>
-          </div>
-          <button class="copy-button" id="copy-shopping" type="button">Copy shopping list</button>
-        </div>
-        <p class="shopping-note">You need 84 copies of 38 different droids to make all 28 recipes once. This list includes every recipe, regardless of your filters.</p>
-        <div class="shopping-grid" id="shopping-grid">Loading shopping list…</div>
-      </section>
-
-      <section class="chip-cost-section" id="upgrade-chip-costs">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">UPGRADE REFERENCE</p>
-            <h2>Upgrade chip costs</h2>
-          </div>
-          <a class="download" href="/assets/droid-advisor-upgrade-chip-costs.png?v=fusion-20261220" download>
-            Download chip-cost chart
-          </a>
-        </div>
-        <p class="chip-cost-note">
-          Cost to upgrade one Epic, Legendary, or Mythic droid to each available variant, through Kyber.
-        </p>
-        <div class="chip-chart-frame">
-          <img
-            src="/assets/droid-advisor-upgrade-chip-costs-web.webp?v=fusion-20261220"
-            alt="Droid Tycoon upgrade-chip costs for Epic, Legendary, and Mythic droids through Kyber"
-          />
-        </div>
-        <div class="chip-table-wrap">
-          <table class="chip-cost-table" id="chip-cost-table">
-            <caption>Loading upgrade-chip costs...</caption>
-          </table>
-        </div>
-        <p class="chip-cost-legend">
-          Each value is the cost to reach the listed variant. Scourge cannot be reached with Upgrade Chips.
-        </p>
-      </section>
+        </details>
+      </div>
 
       <footer>
         <img src="/assets/droid-advisor-logo.png" alt="" />
@@ -249,6 +236,7 @@
         <p class="chart-lightbox-help">Use the controls, the + and − keys, or Ctrl plus the mouse wheel to zoom.</p>
       </div>
     </dialog>
-    <script src="/fusion.js?v=fusion-20261220"></script>
+    <script src="/portraits.js?v=traits-20261223"></script>
+    <script src="/fusion.js?v=fold-20261224"></script>
   </body>
 </html>

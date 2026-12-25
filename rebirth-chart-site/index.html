@@ -4,226 +4,394 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#07111f" />
-    <title>Droid Advisor Rebirth Cycle Chart</title>
+    <title>Droid Advisor Rebirth Path Chart</title>
     <meta
       name="description"
-      content="Droid Advisor's complete Update 1.42 rebirth chart for Cycles 1 through 6 and RB1 through RB50, including horizontal keep and sell quick lists."
+      content="Droid Tycoon rebirth charts for all six paths through RB50, keep and sell quick lists, and a trait guide with all 14 Iconic droids."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Droid Advisor Complete Rebirth Cycle Chart" />
+    <meta property="og:title" content="Droid Advisor Complete Rebirth Path Chart" />
     <meta
       property="og:description"
-      content="All six rebirth cycles, RB1 through RB50, with droids, variants, rarities, costs, rewards, next-use guidance, and keep/sell quick lists."
+      content="All six rebirth paths, RB1 through RB50, with droids, variants, rarities, costs, rewards, next-use guidance, and keep/sell quick lists."
     />
-    <meta property="og:image" content="/assets/droid-advisor-rebirth-chart-preview.jpg?v=v142-20261206" />
+    <meta property="og:image" content="/assets/droid-advisor-rebirth-chart-preview.jpg?v=direct-20261222" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/assets/droid-advisor-logo.png" />
     <link rel="stylesheet" href="/styles.css?v=v142-20261206" />
+    <link rel="stylesheet" href="/chart-ui.css?v=scourge-20261224" />
+    <link rel="stylesheet" href="/rebirth.css?v=fold-20261224" />
+    <link rel="stylesheet" href="/traits.css?v=traits-20261223" />
+    <link rel="stylesheet" href="/protocol.css?v=protocol-20261223" />
   </head>
   <body>
     <div class="glow glow-one"></div>
     <div class="glow glow-two"></div>
     <main>
-      <header class="hero">
-        <img class="logo" src="/assets/droid-advisor-logo.png" alt="Droid Advisor logo" />
-        <div>
-          <p class="eyebrow">DROID ADVISOR • UPDATE 1.42</p>
-          <h1>Complete rebirth cycle chart</h1>
-          <p class="lede">Every droid target for Cycles 1 through 6, from RB1 through RB50.</p>
-          <p class="hero-link-row chart-actions">
-            <a class="download" href="/droids">Open all-droid income</a>
-            <a class="download" href="/fusion">Open fusion recipes</a>
-            <a class="download" href="/fusion#upgrade-chip-costs">Open chip costs</a>
-          </p>
-        </div>
+      <header class="site-bar">
+        <a class="brand" href="/" aria-label="Droid Advisor home">
+          <img src="/assets/droid-advisor-logo.png" width="50" height="50" alt="" />
+          <span>Droid Advisor</span>
+        </a>
+        <nav aria-label="Droid Advisor">
+          <a href="/" aria-current="page" aria-label="Rebirth charts">Rebirth<span> charts</span></a>
+          <a href="/fusion" aria-label="Fusion recipes">Fusion<span> recipes</span></a>
+          <a href="/droids" aria-label="Droid income"><span>Droid </span>income</a>
+          <a href="/scourge" aria-label="Scourge checklist">Scourge<span> checklist</span></a>
+        </nav>
+        <a class="download" href="/assets/droid-advisor-all-rebirth-cycles.png?v=direct-20261222" download="droid-advisor-all-rebirth-paths.png">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          Download<span> chart</span>
+        </a>
       </header>
 
-      <section class="stats" aria-label="Chart coverage">
-        <div><strong>6</strong><span>cycles</span></div>
-        <div><strong>50</strong><span>rebirths each</span></div>
-        <div><strong>300</strong><span>target cards</span></div>
-        <div><strong>1.42</strong><span>game update</span></div>
-      </section>
-
-      <section class="app-release" aria-labelledby="app-release-heading">
-        <div>
-          <p class="eyebrow">WINDOWS COMPANION · VERSION 1.4.0</p>
-          <h2 id="app-release-heading">Get advice while you play</h2>
-          <p>Scourge recognition, spawn alerts and inventory support, automatic rebirth detection, and keep or sell advice while the card is open. Your settings and inventory carry over when you update.</p>
-          <p class="release-note">Already installed? Restart Droid Advisor and accept the update prompt, or choose Check Now in settings.</p>
+      <section id="targets" aria-labelledby="chart-title">
+        <div class="chart-intro">
+          <div>
+            <p class="eyebrow">Droid Tycoon <span> / </span> 6 paths <span> / </span> 50 ranks</p>
+            <h1 id="chart-title">Rebirth chart</h1>
+            <nav class="quick-jumps" aria-label="Jump to a rebirth reference">
+              <a href="#quick-lists">Keep or sell</a>
+              <a href="#iconic-traits"><span>Iconic </span>traits</a>
+              <a href="#protocol-stations">Protocol<span> stations</span></a>
+              <a href="#nova-heading">Nova<span> rewards</span></a>
+              <a href="#scourge-heading">Kyber<span> rules</span></a>
+              <a href="#app-release-heading">Windows<span> app</span></a>
+            </nav>
+          </div>
+          <label class="recipe-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+            <input type="search" id="rank-search" aria-label="Search by droid or rank" placeholder="Search droids or rank (e.g. RB38)" autocomplete="off" />
+          </label>
         </div>
-        <div class="chart-actions">
-          <a class="download" href="https://github.com/jrlee2x/droid-advisor/releases/download/v1.4.0/DroidAdvisor-Setup-1.4.0.exe">Download for Windows</a>
-          <a class="download" href="https://github.com/jrlee2x/droid-advisor/releases/tag/v1.4.0">Release notes</a>
-        </div>
-      </section>
 
-      <section class="scourge-guide" aria-labelledby="scourge-heading">
-        <p class="eyebrow">KYBER &amp; FUSION | CHECKED DECEMBER 6, 2026</p>
-        <h2 id="scourge-heading">Match the required Kyber color</h2>
-        <p>All six paths now run RB1-50. RB41-50 adds fusion and Protocol droids, plus specific Kyber colors. <strong>Blue+, Purple+ and Yellow requirements need that color or higher. Scourge does not satisfy a Kyber color requirement.</strong> Scourge still covers ordinary variant requirements, including a plain Kyber requirement.</p>
-        <p>Fusion droids also count as their recipe components at the fusion droid's current variant. Keep ingredients for future required fusions. After a droid's last rebirth use, check your Scourgedex and fusion plans before selling. Scourgedex hand-ins consume the droid. Upgrade Chips cannot turn a droid into Scourge.</p>
-        <p>For a named fusion recipe, put a Scourge ingredient in the <strong>left-most machine slot</strong> and use Stellar, Kyber or Scourge for the other two. Always check the output preview. <a href="/fusion#scourge-fusion">See Scourge fusion rules</a> | <a href="/droids">Compare raw Scourge income</a>.</p>
-        <p class="scourge-sources">Sources: <a href="https://droidarchives.co.uk/">Droid Archives</a> and <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1xfd0kr/psa_if_you_are_fusing_3_scourge_droids_youre/">community fusion tests</a>. Rebirth usefulness and income strength are separate: Scourge income depends on Hive Mind.</p>
-      </section>
-
-      <section class="nova-rewards" aria-labelledby="nova-heading">
-        <p class="eyebrow">NOVA CRYSTALS</p>
-        <h2 id="nova-heading">Rebirth and Super Rebirth pay separately</h2>
-        <p>Reaching RB35 through RB40 gives <strong>300 Nova per regular rebirth</strong>. A Super Rebirth pays a separate amount based on the rank you have already completed. RB41-44 pays 350 per regular rebirth, RB45-48 pays 400, RB49 pays 450 and RB50 pays 500. A Super Rebirth after completing RB50 pays <strong>904 Nova</strong>.</p>
-        <p>The green strip on each card shows the normal rebirth award. The orange strip shows the Super Rebirth payout after completing that rank. If your menu is asking for Rank 40 and you are still at RB39, your current Super Rebirth payout is 497, not 529.</p>
-        <details>
-          <summary>Nova rewards for every completed rank, RB12 to RB50</summary>
-          <div class="nova-table-wrap">
-            <table>
-              <thead><tr><th scope="col">Completed rank</th><th scope="col">Normal rebirth Nova</th><th scope="col">Separate Super Rebirth Nova</th></tr></thead>
-              <tbody>
-              <tr><th scope="row">RB12</th><td>0</td><td>11</td></tr>
-              <tr><th scope="row">RB13</th><td>0</td><td>16</td></tr>
-              <tr><th scope="row">RB14</th><td>0</td><td>22</td></tr>
-              <tr><th scope="row">RB15</th><td>0</td><td>29</td></tr>
-              <tr><th scope="row">RB16</th><td>0</td><td>37</td></tr>
-              <tr><th scope="row">RB17</th><td>0</td><td>46</td></tr>
-              <tr><th scope="row">RB18</th><td>0</td><td>56</td></tr>
-              <tr><th scope="row">RB19</th><td>0</td><td>67</td></tr>
-              <tr><th scope="row">RB20</th><td>5</td><td>79</td></tr>
-              <tr><th scope="row">RB21</th><td>10</td><td>92</td></tr>
-              <tr><th scope="row">RB22</th><td>15</td><td>106</td></tr>
-              <tr><th scope="row">RB23</th><td>20</td><td>121</td></tr>
-              <tr><th scope="row">RB24</th><td>25</td><td>137</td></tr>
-              <tr><th scope="row">RB25</th><td>40</td><td>154</td></tr>
-              <tr><th scope="row">RB26</th><td>50</td><td>172</td></tr>
-              <tr><th scope="row">RB27</th><td>60</td><td>191</td></tr>
-              <tr><th scope="row">RB28</th><td>70</td><td>211</td></tr>
-              <tr><th scope="row">RB29</th><td>80</td><td>232</td></tr>
-              <tr><th scope="row">RB30</th><td>120</td><td>254</td></tr>
-              <tr><th scope="row">RB31</th><td>140</td><td>277</td></tr>
-              <tr><th scope="row">RB32</th><td>160</td><td>301</td></tr>
-              <tr><th scope="row">RB33</th><td>180</td><td>326</td></tr>
-              <tr><th scope="row">RB34</th><td>200</td><td>352</td></tr>
-              <tr><th scope="row">RB35</th><td>300</td><td>379</td></tr>
-              <tr><th scope="row">RB36</th><td>300</td><td>407</td></tr>
-              <tr><th scope="row">RB37</th><td>300</td><td>436</td></tr>
-              <tr><th scope="row">RB38</th><td>300</td><td>466</td></tr>
-              <tr><th scope="row">RB39</th><td>300</td><td>497</td></tr>
-              <tr><th scope="row">RB40</th><td>300</td><td>529</td></tr>
-              <tr><th scope="row">RB41</th><td>350</td><td>562</td></tr>
-              <tr><th scope="row">RB42</th><td>350</td><td>596</td></tr>
-              <tr><th scope="row">RB43</th><td>350</td><td>631</td></tr>
-              <tr><th scope="row">RB44</th><td>350</td><td>667</td></tr>
-              <tr><th scope="row">RB45</th><td>400</td><td>704</td></tr>
-              <tr><th scope="row">RB46</th><td>400</td><td>742</td></tr>
-              <tr><th scope="row">RB47</th><td>400</td><td>781</td></tr>
-              <tr><th scope="row">RB48</th><td>400</td><td>821</td></tr>
-              <tr><th scope="row">RB49</th><td>450</td><td>862</td></tr>
-              <tr><th scope="row">RB50</th><td>500</td><td>904</td></tr>
-              </tbody>
-            </table>
+        <details id="rebirth-paths" open>
+          <summary><h2>Rebirth paths <span id="rank-count" role="status">Loading rebirth targets...</span></h2></summary>
+          <div class="rank-toolbar">
+            <nav class="tabs" aria-label="Rebirth path view">
+              <button data-view="all" type="button">All paths</button>
+              <button class="active" data-view="1" type="button">Path 1</button>
+              <button data-view="2" type="button">Path 2</button>
+              <button data-view="3" type="button">Path 3</button>
+              <button data-view="4" type="button">Path 4</button>
+              <button data-view="5" type="button">Path 5</button>
+              <button data-view="6" type="button">Path 6</button>
+            </nav>
+            <div class="rank-actions">
+              <a id="download-link" href="/assets/rebirth-cycle-1.png?v=direct-20261222" download="rebirth-path-1.png">Download Path 1</a>
+              <div id="rank-tools" role="group" aria-label="Rebirth sections" hidden>
+                <button type="button" id="rank-expand" aria-controls="rank-results">Expand all</button>
+                <button type="button" id="rank-collapse" aria-controls="rank-results">Collapse all</button>
+              </div>
+            </div>
+          </div>
+          <div class="rank-meta">
+            <span><strong>Next</strong> means required again. <strong class="fusion-key">Fusion</strong> marks an ingredient. <strong class="coverage-key">Optional</strong> marks a substitute.</span>
+          </div>
+          <div id="rank-results"></div>
+        </details>
+        <details id="print-chart">
+          <summary>View printable chart</summary>
+          <div class="chart-frame" id="chart-frame">
+            <img
+              id="chart-image"
+              loading="lazy" src="/assets/rebirth-cycle-1.png?v=direct-20261222"
+              alt="Droid Advisor rebirth Path 1 from RB1 through RB50"
+            />
           </div>
         </details>
-        <p class="nova-source">Checked September 30, 2026 against the <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1vtgnoy/super_rebirth_full_requirement_guide_with/" target="_blank" rel="noopener">community reward list</a>, <a href="https://droidex.dubtrackr.win/updates/droid-tycoon-v1-32/" target="_blank" rel="noopener">Droidex v1.32 review</a> and <a href="https://droidex.dubtrackr.win/guides/droid-tycoon-super-rebirth-nova-crystals/" target="_blank" rel="noopener">Super Rebirth reward table</a>. These are per-rank payouts, not accumulated totals. Regular rebirths below RB20 award no Nova.</p>
       </section>
 
-      <section class="quick-lists">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">KEEP / SELL QUICK LIST</p>
-            <h2>One cycle at a glance</h2>
+      <details class="reference" id="quick-lists">
+        <summary><h2>Keep or sell <span>Quick list by rarity</span></h2></summary>
+        <div class="quick-lists">
+          <div class="quick-overview">
+            <p id="quick-summary" role="status"></p>
+            <a
+              class="download quick-download"
+              id="quick-download-link"
+              href="/assets/rebirth-quick-list-cycle-1.png?v=direct-20261222"
+              download="rebirth-quick-list-path-1.png"
+            >
+              Download Path 1 quick list
+            </a>
+            <button class="download quick-download" id="quick-download-filtered" type="button" hidden></button>
           </div>
-          <a
-            class="download quick-download"
-            id="quick-download-link"
-            href="/assets/rebirth-quick-list-cycle-1.png?v=v142-20261206"
-            download
-          >
-            Download Cycle 1 quick list
-          </a>
+
+          <div class="quick-controls">
+            <nav class="tabs quick-tabs" aria-label="Keep and sell list path">
+              <button class="active" data-quick-cycle="1" type="button">Path 1</button>
+              <button data-quick-cycle="2" type="button">Path 2</button>
+              <button data-quick-cycle="3" type="button">Path 3</button>
+              <button data-quick-cycle="4" type="button">Path 4</button>
+              <button data-quick-cycle="5" type="button">Path 5</button>
+              <button data-quick-cycle="6" type="button">Path 6</button>
+            </nav>
+            <label class="quick-limit">
+              Max rank
+              <select id="quick-max-rank" aria-controls="quick-grid" disabled></select>
+            </label>
+          </div>
+          <label class="fusion-filter"><input id="fusion-only" type="checkbox" aria-controls="quick-grid" /> Fusion ingredients only</label>
+          <p class="quick-guide">The right column shows the last target or recipe through your max rank. Optional substitutes do not extend it. <strong class="fusion-key">Later fusion</strong> flags recipes beyond that limit.</p>
+
+          <div class="quick-grid-wrap">
+            <div class="quick-grid" id="quick-grid"></div>
+          </div>
+          <p class="quick-legend">
+            Name color shows the highest rebirth variant through your max rank. Amber labels show how an ingredient can help.
+            Save the listed copies if you still need to make that fusion. Check the machine preview and your next path before selling.
+          </p>
         </div>
+      </details>
 
-        <nav class="tabs quick-tabs" aria-label="Keep and sell list cycle">
-          <button class="active" data-quick-cycle="1" type="button">Cycle 1</button>
-          <button data-quick-cycle="2" type="button">Cycle 2</button>
-          <button data-quick-cycle="3" type="button">Cycle 3</button>
-          <button data-quick-cycle="4" type="button">Cycle 4</button>
-          <button data-quick-cycle="5" type="button">Cycle 5</button>
-          <button data-quick-cycle="6" type="button">Cycle 6</button>
-        </nav>
-
-        <div class="quick-grid-wrap">
-          <div class="quick-grid" id="quick-grid" aria-live="polite"></div>
+      <details class="reference" id="iconic-traits">
+        <summary><h2>Iconic droid traits <span>14 Iconics · Trait guide</span></h2></summary>
+        <div class="traits-body">
+          <div class="trait-tabs" role="tablist" aria-label="Droid traits">
+            <button type="button" id="iconic-tab" role="tab" aria-selected="true" aria-controls="iconic-panel">Iconic droids <span>14</span></button>
+            <button type="button" id="guide-tab" role="tab" aria-selected="false" aria-controls="trait-guide" tabindex="-1">Trait guide <span>16</span></button>
+          </div>
+          <details class="scan-help">
+            <summary>Scan and reroll costs <span>200 Nova per Iconic roll</span></summary>
+            <p>Equip the droid as your companion and use a Trait Scanner Terminal in the hub. A reroll replaces the current trait and tier on that copy. Lock a trait you want to keep.</p>
+            <p><b>Iconics</b> cost 200 Nova Crystals per scan or reroll. The exclusive trait is guaranteed by roll 60, so starting from zero costs at most 12,000 Nova. The trait, tier and roll count survive Super Rebirth.</p>
+            <p><b>Other droids</b> cost 3× that copy’s blueprint price for the first scan. The first reroll costs one blueprint price. Each later reroll costs 25% more than the last.</p>
+            <p><b>Active slots</b> matter. Working traits apply in worker slots and compatible mission slots. Mission traits require a Shipyard slot that launches missions. Lounge slots give no trait bonus.</p>
+          </details>
+          <p id="trait-loading" role="status">Loading droid traits…</p>
+          <section id="iconic-panel" role="tabpanel" aria-labelledby="iconic-tab">
+            <p class="trait-intro">Each Iconic can roll its own <strong>Rainbow trait</strong>. Open <b>Base perk</b> to see what the droid does before you roll.</p>
+            <div class="trait-controls">
+              <label class="recipe-search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <input type="search" id="trait-search" aria-label="Search Iconic droids, traits or effects" placeholder="Search droids, traits or effects" autocomplete="off" aria-controls="iconic-grid" />
+              </label>
+              <select id="trait-slot" aria-label="Where the trait works" aria-controls="iconic-grid">
+                <option value="all">All slots</option>
+                <option value="work">Working</option>
+                <option value="companion">Companion</option>
+                <option value="mission">Astromech mission</option>
+              </select>
+            </div>
+            <details id="iconic-results" class="sub-reference" open>
+              <summary><h3>Iconic traits <span id="trait-count" role="status"></span></h3></summary>
+              <div id="iconic-grid"></div>
+              <div id="trait-empty" hidden>
+                <p>No Iconics match these filters.</p>
+                <button type="button" id="trait-reset">Clear filters</button>
+              </div>
+            </details>
+          </section>
+          <section id="trait-guide" role="tabpanel" aria-labelledby="guide-tab" hidden>
+            <p class="trait-intro">A scan rolls a tier first. Common, Gold, Diamond and Rainbow each have a 25% chance. Then the scanner picks a trait the droid can roll at that tier.</p>
+            <label class="eligible-toggle"><input type="checkbox" id="iconic-eligible" aria-controls="tier-traits rainbow-traits" /> Only show general traits Iconics can roll</label>
+            <details class="sub-reference" open>
+              <summary><h3>Traits by tier <span id="tier-count"></span></h3></summary>
+              <div id="tier-traits"></div>
+            </details>
+            <details class="sub-reference" open>
+              <summary><h3>Rainbow only <span id="rainbow-count"></span></h3></summary>
+              <div id="rainbow-traits"></div>
+            </details>
+          </section>
+          <p class="trait-sources">Checked December 23, 2026 · v1.43 ·
+            <a href="https://www.dubtrackr.win/droidex/guides/droid-tycoon-droid-traits/">Droidex traits</a> ·
+            <a href="https://droidtycoonhelper.com/iconic-droids/">Iconic perks</a> ·
+            <a href="https://communities.epicgames.com/thread/star-wars-droid-tycoon-v1-43-0-the-reputation-system-is-here/efc0">FOAD patch notes</a>
+          </p>
         </div>
-        <p class="quick-legend">
-          Name color shows the highest rebirth variant (including component coverage by a fusion). Last RB includes ingredient stock for required fusions. F marks the final fusion use; check the recipe's quantities and output preview. Check the
-          next cycle before clearing anything used through RB50.
-        </p>
-      </section>
+      </details>
 
-      <section class="chart-section">
-        <div class="section-heading">
+      <details class="reference" id="protocol-stations">
+        <summary><h2>Protocol stations <span>Credits and crafting tables</span></h2></summary>
+        <div class="protocol-body">
+          <p class="protocol-intro">Each bay has separate Protocol slots for <strong>credits</strong> and <b>crafting speed</b>. Open a droid to compare all its variants.</p>
+          <div class="protocol-main">
+            <div class="protocol-controls">
+              <label>Compare variant
+                <select id="protocol-variant" aria-controls="protocol-rows"></select>
+              </label>
+              <label>Nova crafting level
+                <input id="protocol-level" type="number" inputmode="numeric" min="0" step="1" value="0"
+                  aria-describedby="protocol-baseline" aria-controls="protocol-rows" />
+              </label>
+              <span id="protocol-baseline" role="status"></span>
+              <label class="protocol-link-option">
+                <input id="protocol-linked" type="checkbox" aria-controls="protocol-rows" />
+                Yellow Kyber KL-NK is active in another credits slot
+              </label>
+            </div>
+            <div class="protocol-compare">
+              <div class="protocol-head">
+                <span>Droid</span><span><span>Bay </span>credits</span><span>Crafting<span> table</span></span>
+              </div>
+              <div id="protocol-rows"></div>
+            </div>
+          </div>
+          <div class="protocol-side">
+            <details id="protocol-unlocks">
+              <summary>Station unlocks and costs <span>RB2 to RB22</span></summary>
+              <p>Each bay has two purchases. You also need the earlier stations in that bay.</p>
+              <table>
+                <caption>Minimum rebirth rank and cost in credits</caption>
+                <thead><tr><th scope="col">Bay</th><th scope="col">Credits slot</th><th scope="col">Crafting slot</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Production<small>Worker</small></th><td>RB2<small>500K</small></td><td>RB14<small>11B</small></td></tr>
+                  <tr><th scope="row">Shipyard<small>Astromech</small></th><td>RB6<small>10M</small></td><td>RB18<small>280B</small></td></tr>
+                  <tr><th scope="row">Firing Range<small>Battle</small></th><td>RB10<small>400M</small></td><td>RB22<small>3.9T</small></td></tr>
+                </tbody>
+              </table>
+              <p>RB14 is the reported Production crafting unlock. Droid Archives still marks that rank as provisional.</p>
+            </details>
+            <details class="protocol-notes sub-reference" open>
+              <summary><h3>How the bonuses work</h3></summary>
+              <p><strong>Credits</strong> multiply the earnings of the whole bay. A ×1.25 bonus turns 100K/s into 125K/s. The Protocol slot pays no separate income for the droid.</p>
+              <p><b>Crafting</b> adds progress to one table. At +3/s, a 1/s table completes four seconds of work each second. Every Nova Shop Crafting Speed level adds 0.1/s. Totals exclude companions, traits, pickaxe hits and events.</p>
+              <p><b>Matching tables</b> cut build time by 10% for Workers in Production, Astromechs in the Shipyard and Battle droids in the Firing Range. Protocol droids can use any table without this discount. Table boosts do not speed up fusion.</p>
+              <p><b>Iconic boost</b> applies across bays. A Yellow Kyber KL-NK in a credits slot raises C-3PO and Scourge Prime from ×3 to ×3.70 in other credits slots. Their crafting bonus stays at +40/s.</p>
+            </details>
+          </div>
+          <p class="protocol-sources">Checked December 23, 2026 ·
+            <a href="https://droidarchives.co.uk/data/droids.json">Variant data</a> ·
+            <a href="https://www.dubtrackr.win/droidex/guides/droid-tycoon-protocol-event/">Station unlocks</a> ·
+            <a href="https://communities.epicgames.com/thread/new-kyber-color-v1-41-0/61mG">Iconic bonus rule</a> ·
+            <a href="https://droidindex.com/guides/nova-shop">Nova upgrades</a>
+          </p>
+        </div>
+      </details>
+
+      <details class="reference" id="nova-heading">
+        <summary><h2>Nova rewards <span>Regular and Super Rebirth</span></h2></summary>
+        <div class="nova-rewards">
+          <h3>Rebirth and Super Rebirth pay separately</h3>
+          <p>Reaching RB35 through RB40 gives <strong>300 Nova per regular rebirth</strong>. A Super Rebirth pays a separate amount based on the rank you have already completed. RB41-44 pays 350 per regular rebirth, RB45-48 pays 400, RB49 pays 450 and RB50 pays 500. A Super Rebirth after completing RB50 pays <strong>904 Nova</strong>.</p>
+          <p>The green strip on each card shows the normal rebirth award. The orange strip shows the Super Rebirth payout after completing that rank. If your menu is asking for Rank 40 and you are still at RB39, your current Super Rebirth payout is 497, not 529.</p>
+          <details>
+            <summary>Nova rewards for every completed rank, RB12 to RB50</summary>
+            <div class="nova-table-wrap">
+              <table>
+                <thead><tr><th scope="col">Completed rank</th><th scope="col">Normal rebirth Nova</th><th scope="col">Separate Super Rebirth Nova</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">RB12</th><td>0</td><td>11</td></tr>
+                <tr><th scope="row">RB13</th><td>0</td><td>16</td></tr>
+                <tr><th scope="row">RB14</th><td>0</td><td>22</td></tr>
+                <tr><th scope="row">RB15</th><td>0</td><td>29</td></tr>
+                <tr><th scope="row">RB16</th><td>0</td><td>37</td></tr>
+                <tr><th scope="row">RB17</th><td>0</td><td>46</td></tr>
+                <tr><th scope="row">RB18</th><td>0</td><td>56</td></tr>
+                <tr><th scope="row">RB19</th><td>0</td><td>67</td></tr>
+                <tr><th scope="row">RB20</th><td>5</td><td>79</td></tr>
+                <tr><th scope="row">RB21</th><td>10</td><td>92</td></tr>
+                <tr><th scope="row">RB22</th><td>15</td><td>106</td></tr>
+                <tr><th scope="row">RB23</th><td>20</td><td>121</td></tr>
+                <tr><th scope="row">RB24</th><td>25</td><td>137</td></tr>
+                <tr><th scope="row">RB25</th><td>40</td><td>154</td></tr>
+                <tr><th scope="row">RB26</th><td>50</td><td>172</td></tr>
+                <tr><th scope="row">RB27</th><td>60</td><td>191</td></tr>
+                <tr><th scope="row">RB28</th><td>70</td><td>211</td></tr>
+                <tr><th scope="row">RB29</th><td>80</td><td>232</td></tr>
+                <tr><th scope="row">RB30</th><td>120</td><td>254</td></tr>
+                <tr><th scope="row">RB31</th><td>140</td><td>277</td></tr>
+                <tr><th scope="row">RB32</th><td>160</td><td>301</td></tr>
+                <tr><th scope="row">RB33</th><td>180</td><td>326</td></tr>
+                <tr><th scope="row">RB34</th><td>200</td><td>352</td></tr>
+                <tr><th scope="row">RB35</th><td>300</td><td>379</td></tr>
+                <tr><th scope="row">RB36</th><td>300</td><td>407</td></tr>
+                <tr><th scope="row">RB37</th><td>300</td><td>436</td></tr>
+                <tr><th scope="row">RB38</th><td>300</td><td>466</td></tr>
+                <tr><th scope="row">RB39</th><td>300</td><td>497</td></tr>
+                <tr><th scope="row">RB40</th><td>300</td><td>529</td></tr>
+                <tr><th scope="row">RB41</th><td>350</td><td>562</td></tr>
+                <tr><th scope="row">RB42</th><td>350</td><td>596</td></tr>
+                <tr><th scope="row">RB43</th><td>350</td><td>631</td></tr>
+                <tr><th scope="row">RB44</th><td>350</td><td>667</td></tr>
+                <tr><th scope="row">RB45</th><td>400</td><td>704</td></tr>
+                <tr><th scope="row">RB46</th><td>400</td><td>742</td></tr>
+                <tr><th scope="row">RB47</th><td>400</td><td>781</td></tr>
+                <tr><th scope="row">RB48</th><td>400</td><td>821</td></tr>
+                <tr><th scope="row">RB49</th><td>450</td><td>862</td></tr>
+                <tr><th scope="row">RB50</th><td>500</td><td>904</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+          <p class="nova-source">Checked September 30, 2026 against the <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1vtgnoy/super_rebirth_full_requirement_guide_with/" target="_blank" rel="noopener">community reward list</a>, <a href="https://droidex.dubtrackr.win/updates/droid-tycoon-v1-32/" target="_blank" rel="noopener">Droidex v1.32 review</a> and <a href="https://droidex.dubtrackr.win/guides/droid-tycoon-super-rebirth-nova-crystals/" target="_blank" rel="noopener">Super Rebirth reward table</a>. These are per-rank payouts, not accumulated totals. Regular rebirths below RB20 award no Nova.</p>
+        </div>
+      </details>
+
+      <details class="reference" id="scourge-heading">
+        <summary><h2>Kyber rules <span>Variants and fusion</span></h2></summary>
+        <div class="scourge-guide">
+          <p class="eyebrow">CHECKED DECEMBER 6, 2026</p>
+          <h3>Match the required Kyber color</h3>
+          <p>All six paths now run RB1-50. RB41-50 adds fusion and Protocol droids, plus specific Kyber colors. <strong>Blue+, Purple+ and Yellow requirements need that color or higher. Scourge does not satisfy a Kyber color requirement.</strong> Scourge still covers ordinary variant requirements, including a plain Kyber requirement.</p>
+          <p>Fusion droids also count as their recipe components at the fusion droid's current variant. Keep ingredients for future required fusions. After a droid's last rebirth use, check your Scourgedex and fusion plans before selling. Scourgedex hand-ins consume the droid. Upgrade Chips cannot turn a droid into Scourge.</p>
+          <p>For a named fusion recipe, put a Scourge ingredient in the <strong>left-most machine slot</strong> and use Stellar, Kyber or Scourge for the other two. Always check the output preview. <a href="/fusion#scourge-fusion">See Scourge fusion rules</a> | <a href="/droids">Compare raw Scourge income</a>.</p>
+          <p class="scourge-sources">Sources: <a href="https://droidarchives.co.uk/">Droid Archives</a> and <a href="https://www.reddit.com/r/StarWarsDroidTycoon/comments/1xfd0kr/psa_if_you_are_fusing_3_scourge_droids_youre/">community fusion tests</a>. Rebirth usefulness and income strength are separate: Scourge income depends on Hive Mind.</p>
+        </div>
+      </details>
+
+      <details class="reference" id="app-release-heading">
+        <summary><h2>Windows app <span>Droid Advisor 1.4.0</span></h2></summary>
+        <div class="app-release">
           <div>
-            <p class="eyebrow">CHOOSE A VIEW</p>
-            <h2>Rebirth targets</h2>
+            <h3>Get advice while you play</h3>
+            <p>Scourge recognition, spawn alerts and inventory support, automatic rebirth detection, and keep or sell advice while the card is open. Your settings and inventory carry over when you update.</p>
+            <p class="release-note">Already installed? Restart Droid Advisor and accept the update prompt, or choose Check Now in settings.</p>
           </div>
           <div class="chart-actions">
-            <a class="download" id="download-link" href="/assets/droid-advisor-all-rebirth-cycles.png?v=v142-20261206" download>
-              Download full chart
-            </a>
+            <a class="download" href="https://github.com/jrlee2x/droid-advisor/releases/download/v1.4.0/DroidAdvisor-Setup-1.4.0.exe">Download for Windows</a>
+            <a class="download" href="https://github.com/jrlee2x/droid-advisor/releases/tag/v1.4.0">Release notes</a>
           </div>
         </div>
+      </details>
 
-        <nav class="tabs" aria-label="Rebirth cycle view">
-          <button class="active" data-view="all" type="button">All cycles</button>
-          <button data-view="1" type="button">Cycle 1</button>
-          <button data-view="2" type="button">Cycle 2</button>
-          <button data-view="3" type="button">Cycle 3</button>
-          <button data-view="4" type="button">Cycle 4</button>
-          <button data-view="5" type="button">Cycle 5</button>
-          <button data-view="6" type="button">Cycle 6</button>
-        </nav>
-
-        <div class="chart-frame" id="chart-frame">
-          <img
-            id="chart-image"
-            src="/assets/droid-advisor-all-rebirth-cycles.png?v=v142-20261206"
-            alt="All six Droid Advisor rebirth cycles from RB1 through RB50"
-          />
+      <details class="reference" id="card-guide">
+        <summary><h2>How to read each card</h2></summary>
+        <div class="guide">
+          <div class="guide-grid">
+            <article>
+              <span>01</span>
+              <h3>Build the three droids</h3>
+              <p>Each rebirth card lists the exact three droid targets for that path and rank.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Match variant and rarity</h3>
+              <p>The required variant and droid rarity appear directly beneath every droid name.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Keep or sell</h3>
+              <p>Next shows the next rank that names this droid. Amber marks an ingredient for a future fusion. Mint shows when an owned fusion can fill another droid’s slot if it meets the listed minimum.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Read the two Nova payouts</h3>
+              <p>Green shows Nova earned by reaching the rank. Orange shows the separate Super Rebirth Nova and credit/XP bonuses after completing that rank.</p>
+            </article>
+          </div>
         </div>
-        <p class="zoom-note">Tip: open one cycle at a time on mobile, or download the full-resolution PNG.</p>
-      </section>
-
-      <section class="guide">
-        <p class="eyebrow">HOW TO READ EACH CARD</p>
-        <div class="guide-grid">
-          <article>
-            <span>01</span>
-            <h3>Build the three droids</h3>
-            <p>Each rebirth card lists the exact three droid targets for that cycle and rank.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Match variant and rarity</h3>
-            <p>The required variant and droid rarity appear directly beneath every droid name.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Keep or sell</h3>
-            <p>The right badge shows the droid's next use. SELL means it is not needed again in that cycle.</p>
-          </article>
-          <article>
-            <span>04</span>
-            <h3>Read the two Nova payouts</h3>
-            <p>Green shows Nova earned by reaching the rank. Orange shows the separate Super Rebirth Nova and credit/XP bonuses after completing that rank.</p>
-          </article>
-        </div>
-      </section>
+      </details>
 
       <footer>
         <img src="/assets/droid-advisor-logo.png" alt="" />
-        <p>Updated December 6, 2026 for game v1.42. All 300 targets and the new Kyber color requirements were checked against <a href="https://droidarchives.co.uk/">Droid Archives</a>; RB41-50 was independently compared with <a href="https://droidtycoon.net/">Droid Tycoon Helper</a>. These are community references. Check the game preview before consuming droids.</p>
+        <p>Portraits updated December 23, 2026. Artwork via Droid Archives belongs to its respective owners. Requirements checked December 6 for v1.42. All 300 targets and the new Kyber color requirements were checked against <a href="https://droidarchives.co.uk/">Droid Archives</a>; RB41-50 was independently compared with <a href="https://droidtycoon.net/">Droid Tycoon Helper</a>. These are community references. Check the game preview before consuming droids.</p>
       </footer>
     </main>
-    <script src="/script.js?v=v142-20261206"></script>
+    <aside id="droid-preview" aria-label="Droid portrait" hidden>
+      <img alt="" />
+      <strong></strong>
+      <small></small>
+      <span class="preview-rate"></span>
+    </aside>
+    <script src="/portraits.js?v=traits-20261223"></script>
+    <script src="/quick-download.js?v=direct-20261222"></script>
+    <script src="/traits.js?v=fold-20261224"></script>
+    <script src="/script.js?v=fold-20261224"></script>
+    <script src="/protocol.js?v=protocol-20261223"></script>
   </body>
 </html>

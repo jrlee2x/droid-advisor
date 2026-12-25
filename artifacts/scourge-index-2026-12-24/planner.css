@@ -1,0 +1,66 @@
+*{box-sizing:border-box}html{background:#07111e;scroll-padding-top:74px;scrollbar-gutter:stable}
+:root{--ink:#f2f7ff;--muted:#a8bfd5;--edge:#243e55;--tiles:#0c1d2e;--bar:#112b43;--accent:#5cd9fb;--good:#67e2af;--gold:#ffbf62}
+body{margin:0;color:var(--ink);font:15px/1.43 "Segoe UI",system-ui,sans-serif}
+main{max-width:1190px;margin:auto;padding:30px 24px 44px}
+header,.split,.summary,.toolbar,.actions,nav,summary,.row,.name,.toggle,.route{display:flex;align-items:center;gap:12px}
+header,.split,.summary,summary,.route{justify-content:space-between}
+header{padding-bottom:19px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-weight:750;font-size:11px}
+.brand i{background:#427490;width:19px;height:1px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,37px);letter-spacing:-.035em;line-height:1.15;margin-top:6px}h2{font-size:20px;line-height:1.25;letter-spacing:-.02em}
+.progress{width:260px;flex:none;font-weight:650;font-size:14px}.progress strong{color:var(--good)}#need-total{color:var(--gold)}
+progress{display:block;appearance:none;width:100%;height:7px;margin-top:9px;border:0;background:#1c354a;border-radius:20px;overflow:hidden}
+progress::-webkit-progress-bar{background:#1c354a}progress::-webkit-progress-value{background:var(--good);border-radius:20px}progress::-moz-progress-bar{background:var(--good)}
+nav{position:sticky;top:0;z-index:4;background:#07111efa;gap:8px;padding:8px 0;border-block:1px solid var(--edge)}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #2e4d65;border-radius:8px;background:#11263a;min-height:40px;padding:7px 12px;min-width:0}input::placeholder{color:#99b5d0}
+button,select,summary,label,input[type=checkbox]{cursor:pointer}button{font-size:14px;font-weight:650;transition:background .14s}
+button:hover,.row:hover,.route:hover,details>summary:hover{background:#16364e}button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+nav button{background:transparent;border-color:transparent;color:var(--muted);font-size:16px;min-height:44px}
+nav button span{border-radius:5px;background:#1b3146;font-size:13px;color:#d6e8fe;font-variant-numeric:tabular-nums;display:inline-block;min-width:24px;margin-left:4px;padding:2px 6px}
+nav button[aria-pressed=true],button.accent{color:#a3eeff;background:#103b52;border-color:#3285a3}
+nav button[aria-pressed=true] span{background:#55daff;color:#082033}
+p,small,.hint,footer{color:var(--muted)}p{margin-top:5px}b{color:var(--ink)}
+.summary{margin:20px 0 16px}.summary p{max-width:710px;font-size:14px}.actions{gap:7px;flex-shrink:0}
+.toolbar{margin:12px 0 15px;gap:9px;flex-wrap:wrap}
+.toolbar input{flex:1;background:#091929;min-width:155px}.toolbar select{font-size:14px}
+.quiet{background:transparent;color:#c4ddf5}
+details.book-page,details.guide{margin:0 0 10px;border-radius:12px;border:1px solid var(--edge);overflow:clip;background:#0a1928}
+summary{list-style:none;background:var(--bar);padding:13px 15px;font-weight:700;min-height:52px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:7px;height:7px;border:solid #86cfe5;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-3px 3px 0 2px}
+details[open]>summary:after{transform:rotate(225deg);margin-top:4px}
+summary small{color:#bcd0e1;font-weight:500;margin-left:auto;line-height:1.3;text-align:right}
+.book-page summary strong{color:var(--accent);font-size:17px}.book-page summary .finished{color:var(--good)}
+.book-cards,.tiles,#shopping,#acquired,#plan-rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:start}
+.book-cards,.tiles,#acquired,#plan-rows{padding:10px}
+.row,.part,.recipe,.route{border:1px solid var(--edge);background:var(--tiles);border-radius:9px}
+.row{padding:9px 10px;gap:9px;min-height:66px;height:100%}
+img{width:44px;height:44px;display:block;flex:none;object-fit:contain;border-radius:8px;background:#142b41;border:1px solid #31506d;padding:2px}
+.rare{border-color:#356cd0}.epic{border-color:#7651c0}.legendary{border-color:#bf7c23}.mythic{border-color:#c9346b}
+.name{flex:1;min-width:0;gap:10px}.id{min-width:0;flex:auto;line-height:1.23}.id b{font-size:14px}.id small{display:block;margin-top:4px;font-size:12px;color:#aac2d8}
+.id .fuse{color:#d3afff}.id .protocol{color:#85d9fd}
+.toggle{gap:6px;font-weight:650;font-size:13px;color:var(--gold);flex:none}
+.row:has(:checked){border-color:#225549;background:#0b282b}.row:has(:checked) .toggle,.ok{color:var(--good)}
+input[type=checkbox]{width:19px;height:19px;min-height:19px;margin:0;flex:none;accent-color:var(--good)}
+.toggle span:after{content:"Need"}.toggle input:checked+span:after{content:"Have"}
+.empty{text-align:center;border:1px dashed #37556b;border-radius:10px;margin:12px 0;grid-column:1/-1;color:#bad0e5;padding:25px 12px}
+#undo-line,.hint{font-size:13px}#undo-line{display:flex;align-items:center;gap:12px;color:#c6e5f9;margin-top:8px}#undo{min-height:31px;padding:4px 12px}
+#plan>p{margin:12px 12px 0;font-size:14px}#plan-rows{grid-template-columns:repeat(2,minmax(0,1fr))}
+.recipe{padding:10px 12px;height:100%}.recipe b{color:#d9beff}.recipe select{width:100%;margin:6px 0;font-size:14px}.recipe small{display:block}
+#breakdown{font-weight:650;color:#cbe8ff}.hint{margin:6px 0 14px}
+#shopping,#acquired{grid-template-columns:repeat(2,minmax(0,1fr))}
+.part{overflow:clip}.part summary{background:transparent;gap:10px;padding:10px 12px}.part summary .id small{font-weight:400;text-align:left;font-size:13px}.part summary .id b{font-size:15px}.part .qty{font-size:20px;font-weight:700;color:var(--accent);margin-left:auto;white-space:nowrap}
+.part .uses{padding:0 9px 9px}.route{padding:9px 8px;font-size:14px;border:0;border-radius:5px;background:#10273a;margin-top:4px;gap:8px}
+.route span{flex:1}.route small{color:#bee4f2}.route.sc small{color:#e0bcff}.route:has(:checked){background:#10332f;color:var(--good)}
+.uses .split{margin:8px 3px 0;font-size:13px;color:var(--muted)}.uses button{min-height:34px;font-size:13px;padding:4px 9px}
+#gathered{margin-top:13px}.guide>summary{font-size:14px}
+.tiles{padding-inline:0}.group-title{font-size:15px;color:#bad6ee;grid-column:1/-1;margin-top:4px}
+footer{font-size:13px;border-top:1px solid var(--edge);margin-top:22px;padding-top:11px}footer .split{flex-wrap:wrap;gap:6px 16px;margin:6px 0}
+a,.link{color:#83d9fc}.link{font:inherit;background:none;border:0;min-height:28px;text-decoration:underline;padding:0}
+#notification{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#b8efff;color:#0a2938;font-weight:600;border-radius:9px;padding:10px 16px;z-index:8;text-align:center;max-width:94vw}dialog{max-width:92vw;background:#10253a;border:1px solid #487997;border-radius:14px;color:white}dialog::backdrop{background:#030912cc}textarea{width:min(76vw,560px);margin:12px 0}
+[hidden]{display:none!important}
+@media(max-width:970px){.book-cards,.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{flex-wrap:wrap;gap:10px}main{padding:21px 16px}.toolbar{gap:6px}.toolbar input{min-width:175px}}
+@media(max-width:710px){header{display:block;padding-bottom:12px}.progress{margin-top:14px;width:100%}progress{margin-top:6px}.toolbar input{flex-basis:100%}.toolbar select,.toolbar button{flex:1;padding:7px 6px;font-size:13px}#shopping,#acquired,#plan-rows{grid-template-columns:1fr}.summary{margin:15px 0 12px}h2{font-size:18px}.book-cards{padding:7px}.row{padding:8px;gap:7px}.name{gap:8px}.toggle{font-size:12px;gap:5px}img{width:38px;height:38px}.id b{font-size:13px}nav button{flex:auto;padding:7px 2px;font-size:14px}nav{gap:3px}nav button span{margin-left:1px;padding:1px 4px;font-size:12px;min-width:16px}input[type=search]{font-size:16px}}
+@media(max-width:620px){.book-cards,.tiles{grid-template-columns:1fr;gap:5px}.row{min-height:57px}.book-cards .id b{font-size:14px}main{padding:17px 12px}.brand{font-size:10px}summary{padding:11px 12px;gap:7px}.actions{width:100%}.actions button{flex:1}.part summary{padding:9px;gap:7px}.part summary .id small{font-size:12px}html{scrollbar-gutter:auto}}
+@media(max-width:380px){main{padding-inline:9px}nav button{font-size:12px}nav button span{font-size:11px}.toolbar select,.toolbar button{font-size:12px;padding-inline:2px}.actions button{font-size:13px;padding-inline:6px}.book-cards .id b{font-size:13px}.part summary .id b{font-size:14px}}
+@media print{html,body{color-scheme:light;color:#111;background:white;--ink:#111;--muted:#333;--accent:#135373;--edge:#ddd;--tiles:white}main{padding:0}header,.actions,nav,.toolbar,#plan,footer,#undo-line,#gathered,.hint,.part summary:after,.uses{display:none!important}#shopping{grid-template-columns:1fr 1fr;gap:3px}.part{break-inside:avoid}.part summary{padding:6px}.part summary .id small,#breakdown{color:#333}.part img{width:32px;height:32px;background:white}.part summary .id b{font-size:13px}}

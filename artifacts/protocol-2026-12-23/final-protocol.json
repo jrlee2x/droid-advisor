@@ -1,0 +1,132 @@
+{
+  "base": "http://127.0.0.1:8765/",
+  "devices": [
+    {
+      "width": 1440,
+      "summaryChecks": 154,
+      "matrixChecks": [
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 7,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 7,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        }
+      ],
+      "hashOpens": 3,
+      "expandedRows": 7,
+      "step": "passed",
+      "unlocks": 6,
+      "sticky": true,
+      "incomeReturn": true
+    },
+    {
+      "width": 390,
+      "summaryChecks": 154,
+      "matrixChecks": [
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 7,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 7,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": true,
+          "points": 67
+        },
+        {
+          "level": 12,
+          "linked": false,
+          "points": 67
+        },
+        {
+          "level": 0,
+          "linked": false,
+          "points": 67
+        }
+      ],
+      "hashOpens": 3,
+      "expandedRows": 7,
+      "step": "passed",
+      "unlocks": 6,
+      "sticky": true,
+      "incomeReturn": true
+    }
+  ],
+  "widths": [
+    900,
+    1024,
+    1280,
+    1440,
+    1600,
+    1920,
+    320,
+    360,
+    375,
+    390,
+    430,
+    600,
+    768
+  ],
+  "screenshots": [
+    "1440-protocol-compact.png",
+    "1440-protocol-expanded.png",
+    "390-protocol-compact.png",
+    "390-protocol-expanded.png"
+  ],
+  "errors": [],
+  "passed": true
+}

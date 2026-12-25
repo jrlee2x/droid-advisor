@@ -1,0 +1,3576 @@
+{
+  "currency": {
+    "name": "Nova Crystal",
+    "icon": "assets/events/nova-crystal.png"
+  },
+  "categories": [
+    {
+      "id": "featured",
+      "name": "Featured"
+    },
+    {
+      "id": "core",
+      "name": "Core Upgrades"
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop"
+    },
+    {
+      "id": "cosmetic",
+      "name": "Cosmetic"
+    },
+    {
+      "id": "lobby-boosts",
+      "name": "Lobby Boosts"
+    },
+    {
+      "id": "iconic",
+      "name": "Iconic Droids"
+    }
+  ],
+  "calculators": {
+    "scrap": {
+      "title": "Scrap calculator",
+      "description": "Estimated credits from Scrap Station drops using current Base credits per second and the tracked Scrap Value upgrade. Hits are normal swings; Break is the larger payout when the scrap breaks or is one-shot.",
+      "upgradeId": "scrap-value",
+      "defaultSeconds": 1,
+      "drops": [
+        {
+          "id": "hit",
+          "name": "Hit"
+        },
+        {
+          "id": "break",
+          "name": "Break"
+        }
+      ],
+      "qualities": [
+        {
+          "id": "default",
+          "name": "Default",
+          "multipliers": [
+            1,
+            20
+          ]
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "multipliers": [
+            2,
+            40
+          ]
+        },
+        {
+          "id": "diamond",
+          "name": "Diamond",
+          "multipliers": [
+            3.333,
+            80
+          ]
+        },
+        {
+          "id": "rainbow",
+          "name": "Rainbow",
+          "multipliers": [
+            6.667,
+            200
+          ]
+        }
+      ]
+    }
+  },
+  "upgrades": [
+    {
+      "id": "critical-chance",
+      "sourceId": "CRIT_CH",
+      "name": "Critical Chance",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_CritChance.png",
+      "description": "A stronger Pickaxe swing. +5% Critical Chance per level.",
+      "uncapped": true,
+      "costBase": 60,
+      "costScale": 30,
+      "rewardPerLevel": 5,
+      "rewardType": "critChance",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 60,
+          "reward": "+5% Critical Chance"
+        },
+        {
+          "level": 2,
+          "cost": 90,
+          "reward": "+10% Critical Chance"
+        },
+        {
+          "level": 3,
+          "cost": 120,
+          "reward": "+15% Critical Chance"
+        },
+        {
+          "level": 4,
+          "cost": 150,
+          "reward": "+20% Critical Chance"
+        },
+        {
+          "level": 5,
+          "cost": 180,
+          "reward": "+25% Critical Chance"
+        },
+        {
+          "level": 6,
+          "cost": 210,
+          "reward": "+30% Critical Chance"
+        },
+        {
+          "level": 7,
+          "cost": 240,
+          "reward": "+35% Critical Chance"
+        },
+        {
+          "level": 8,
+          "cost": 270,
+          "reward": "+40% Critical Chance"
+        },
+        {
+          "level": 9,
+          "cost": 300,
+          "reward": "+45% Critical Chance"
+        },
+        {
+          "level": 10,
+          "cost": 330,
+          "reward": "+50% Critical Chance"
+        },
+        {
+          "level": 11,
+          "cost": 360,
+          "reward": "+55% Critical Chance"
+        },
+        {
+          "level": 12,
+          "cost": 390,
+          "reward": "+60% Critical Chance"
+        },
+        {
+          "level": 13,
+          "cost": 420,
+          "reward": "+65% Critical Chance"
+        },
+        {
+          "level": 14,
+          "cost": 450,
+          "reward": "+70% Critical Chance"
+        },
+        {
+          "level": 15,
+          "cost": 480,
+          "reward": "+75% Critical Chance"
+        },
+        {
+          "level": 16,
+          "cost": 510,
+          "reward": "+80% Critical Chance"
+        },
+        {
+          "level": 17,
+          "cost": 540,
+          "reward": "+85% Critical Chance"
+        },
+        {
+          "level": 18,
+          "cost": 570,
+          "reward": "+90% Critical Chance"
+        },
+        {
+          "level": 19,
+          "cost": 600,
+          "reward": "+95% Critical Chance"
+        },
+        {
+          "level": 20,
+          "cost": 630,
+          "reward": "+100% Critical Chance"
+        },
+        {
+          "level": 21,
+          "cost": 660,
+          "reward": "+105% Critical Chance"
+        },
+        {
+          "level": 22,
+          "cost": 690,
+          "reward": "+110% Critical Chance"
+        },
+        {
+          "level": 23,
+          "cost": 720,
+          "reward": "+115% Critical Chance"
+        },
+        {
+          "level": 24,
+          "cost": 750,
+          "reward": "+120% Critical Chance"
+        },
+        {
+          "level": 25,
+          "cost": 780,
+          "reward": "+125% Critical Chance"
+        },
+        {
+          "level": 26,
+          "cost": 810,
+          "reward": "+130% Critical Chance"
+        },
+        {
+          "level": 27,
+          "cost": 840,
+          "reward": "+135% Critical Chance"
+        },
+        {
+          "level": 28,
+          "cost": 870,
+          "reward": "+140% Critical Chance"
+        },
+        {
+          "level": 29,
+          "cost": 900,
+          "reward": "+145% Critical Chance"
+        },
+        {
+          "level": 30,
+          "cost": 930,
+          "reward": "+150% Critical Chance"
+        },
+        {
+          "level": 31,
+          "cost": 960,
+          "reward": "+155% Critical Chance"
+        },
+        {
+          "level": 32,
+          "cost": 990,
+          "reward": "+160% Critical Chance"
+        },
+        {
+          "level": 33,
+          "cost": 1020,
+          "reward": "+165% Critical Chance"
+        },
+        {
+          "level": 34,
+          "cost": 1050,
+          "reward": "+170% Critical Chance"
+        },
+        {
+          "level": 35,
+          "cost": 1080,
+          "reward": "+175% Critical Chance"
+        },
+        {
+          "level": 36,
+          "cost": 1110,
+          "reward": "+180% Critical Chance"
+        },
+        {
+          "level": 37,
+          "cost": 1140,
+          "reward": "+185% Critical Chance"
+        },
+        {
+          "level": 38,
+          "cost": 1170,
+          "reward": "+190% Critical Chance"
+        },
+        {
+          "level": 39,
+          "cost": 1200,
+          "reward": "+195% Critical Chance"
+        },
+        {
+          "level": 40,
+          "cost": 1230,
+          "reward": "+200% Critical Chance"
+        },
+        {
+          "level": 41,
+          "cost": 1260,
+          "reward": "+205% Critical Chance"
+        },
+        {
+          "level": 42,
+          "cost": 1290,
+          "reward": "+210% Critical Chance"
+        },
+        {
+          "level": 43,
+          "cost": 1320,
+          "reward": "+215% Critical Chance"
+        },
+        {
+          "level": 44,
+          "cost": 1350,
+          "reward": "+220% Critical Chance"
+        },
+        {
+          "level": 45,
+          "cost": 1380,
+          "reward": "+225% Critical Chance"
+        },
+        {
+          "level": 46,
+          "cost": 1410,
+          "reward": "+230% Critical Chance"
+        },
+        {
+          "level": 47,
+          "cost": 1440,
+          "reward": "+235% Critical Chance"
+        },
+        {
+          "level": 48,
+          "cost": 1470,
+          "reward": "+240% Critical Chance"
+        },
+        {
+          "level": 49,
+          "cost": 1500,
+          "reward": "+245% Critical Chance"
+        },
+        {
+          "level": 50,
+          "cost": 1530,
+          "reward": "+250% Critical Chance"
+        }
+      ]
+    },
+    {
+      "id": "critical-amount",
+      "sourceId": "CRIT_AM",
+      "name": "Critical Amount",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_CritAmount.png",
+      "description": "+10% Critical Amount per level.",
+      "uncapped": true,
+      "prerequisite": "Critical Chance",
+      "costBase": 30,
+      "costScale": 60,
+      "rewardPerLevel": 10,
+      "rewardType": "critAmount",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 30,
+          "reward": "+10% Critical Amount"
+        },
+        {
+          "level": 2,
+          "cost": 90,
+          "reward": "+20% Critical Amount"
+        },
+        {
+          "level": 3,
+          "cost": 150,
+          "reward": "+30% Critical Amount"
+        },
+        {
+          "level": 4,
+          "cost": 210,
+          "reward": "+40% Critical Amount"
+        },
+        {
+          "level": 5,
+          "cost": 270,
+          "reward": "+50% Critical Amount"
+        },
+        {
+          "level": 6,
+          "cost": 330,
+          "reward": "+60% Critical Amount"
+        },
+        {
+          "level": 7,
+          "cost": 390,
+          "reward": "+70% Critical Amount"
+        },
+        {
+          "level": 8,
+          "cost": 450,
+          "reward": "+80% Critical Amount"
+        },
+        {
+          "level": 9,
+          "cost": 510,
+          "reward": "+90% Critical Amount"
+        },
+        {
+          "level": 10,
+          "cost": 570,
+          "reward": "+100% Critical Amount"
+        },
+        {
+          "level": 11,
+          "cost": 630,
+          "reward": "+110% Critical Amount"
+        },
+        {
+          "level": 12,
+          "cost": 690,
+          "reward": "+120% Critical Amount"
+        },
+        {
+          "level": 13,
+          "cost": 750,
+          "reward": "+130% Critical Amount"
+        },
+        {
+          "level": 14,
+          "cost": 810,
+          "reward": "+140% Critical Amount"
+        },
+        {
+          "level": 15,
+          "cost": 870,
+          "reward": "+150% Critical Amount"
+        },
+        {
+          "level": 16,
+          "cost": 930,
+          "reward": "+160% Critical Amount"
+        },
+        {
+          "level": 17,
+          "cost": 990,
+          "reward": "+170% Critical Amount"
+        },
+        {
+          "level": 18,
+          "cost": 1050,
+          "reward": "+180% Critical Amount"
+        },
+        {
+          "level": 19,
+          "cost": 1110,
+          "reward": "+190% Critical Amount"
+        },
+        {
+          "level": 20,
+          "cost": 1170,
+          "reward": "+200% Critical Amount"
+        },
+        {
+          "level": 21,
+          "cost": 1230,
+          "reward": "+210% Critical Amount"
+        },
+        {
+          "level": 22,
+          "cost": 1290,
+          "reward": "+220% Critical Amount"
+        },
+        {
+          "level": 23,
+          "cost": 1350,
+          "reward": "+230% Critical Amount"
+        },
+        {
+          "level": 24,
+          "cost": 1410,
+          "reward": "+240% Critical Amount"
+        },
+        {
+          "level": 25,
+          "cost": 1470,
+          "reward": "+250% Critical Amount"
+        },
+        {
+          "level": 26,
+          "cost": 1530,
+          "reward": "+260% Critical Amount"
+        },
+        {
+          "level": 27,
+          "cost": 1590,
+          "reward": "+270% Critical Amount"
+        },
+        {
+          "level": 28,
+          "cost": 1650,
+          "reward": "+280% Critical Amount"
+        },
+        {
+          "level": 29,
+          "cost": 1710,
+          "reward": "+290% Critical Amount"
+        },
+        {
+          "level": 30,
+          "cost": 1770,
+          "reward": "+300% Critical Amount"
+        },
+        {
+          "level": 31,
+          "cost": 1830,
+          "reward": "+310% Critical Amount"
+        },
+        {
+          "level": 32,
+          "cost": 1890,
+          "reward": "+320% Critical Amount"
+        },
+        {
+          "level": 33,
+          "cost": 1950,
+          "reward": "+330% Critical Amount"
+        },
+        {
+          "level": 34,
+          "cost": 2010,
+          "reward": "+340% Critical Amount"
+        },
+        {
+          "level": 35,
+          "cost": 2070,
+          "reward": "+350% Critical Amount"
+        },
+        {
+          "level": 36,
+          "cost": 2130,
+          "reward": "+360% Critical Amount"
+        },
+        {
+          "level": 37,
+          "cost": 2190,
+          "reward": "+370% Critical Amount"
+        },
+        {
+          "level": 38,
+          "cost": 2250,
+          "reward": "+380% Critical Amount"
+        },
+        {
+          "level": 39,
+          "cost": 2310,
+          "reward": "+390% Critical Amount"
+        },
+        {
+          "level": 40,
+          "cost": 2370,
+          "reward": "+400% Critical Amount"
+        },
+        {
+          "level": 41,
+          "cost": 2430,
+          "reward": "+410% Critical Amount"
+        },
+        {
+          "level": 42,
+          "cost": 2490,
+          "reward": "+420% Critical Amount"
+        },
+        {
+          "level": 43,
+          "cost": 2550,
+          "reward": "+430% Critical Amount"
+        },
+        {
+          "level": 44,
+          "cost": 2610,
+          "reward": "+440% Critical Amount"
+        },
+        {
+          "level": 45,
+          "cost": 2670,
+          "reward": "+450% Critical Amount"
+        },
+        {
+          "level": 46,
+          "cost": 2730,
+          "reward": "+460% Critical Amount"
+        },
+        {
+          "level": 47,
+          "cost": 2790,
+          "reward": "+470% Critical Amount"
+        },
+        {
+          "level": 48,
+          "cost": 2850,
+          "reward": "+480% Critical Amount"
+        },
+        {
+          "level": 49,
+          "cost": 2910,
+          "reward": "+490% Critical Amount"
+        },
+        {
+          "level": 50,
+          "cost": 2970,
+          "reward": "+500% Critical Amount"
+        }
+      ]
+    },
+    {
+      "id": "multi-crit",
+      "name": "Multi Crit",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_CritMulti.png",
+      "description": "Allows up to five total Critical hits. Each successful additional roll halves the next roll chance.",
+      "prerequisite": "Critical Chance level 4",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 400,
+          "reward": "Up to 2 total Critical hits"
+        },
+        {
+          "level": 2,
+          "cost": 800,
+          "reward": "Up to 3 total Critical hits"
+        },
+        {
+          "level": 3,
+          "cost": 1200,
+          "reward": "Up to 4 total Critical hits"
+        },
+        {
+          "level": 4,
+          "cost": 1600,
+          "reward": "Up to 5 total Critical hits"
+        }
+      ],
+      "sourceId": "CR_M"
+    },
+    {
+      "id": "companion-slot",
+      "sourceId": "C2",
+      "name": "Second Companion",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_DoubleCompanion.png",
+      "description": "Allows a second companion.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 250,
+          "reward": "Unlock a Second Companion Slot"
+        }
+      ]
+    },
+    {
+      "id": "upgrade-chip-station",
+      "sourceId": "UCG",
+      "name": "Upgrade Chip Station",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_UpgradeChipStation.png",
+      "description": "Unlock up to two droid workstations that generate Upgrade Chips. Each stores one hour by default; Capacity increases the cap and Offline Gains enables generation while away.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 120,
+          "reward": "Unlock Upgrade Chip Station 1"
+        },
+        {
+          "level": 2,
+          "cost": 1200,
+          "reward": "Unlock Upgrade Chip Station 2"
+        }
+      ]
+    },
+    {
+      "id": "chip-sell-bonus",
+      "sourceId": "DSMCH",
+      "name": "Chip Sell Bonus",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_SellChipsBonus.png",
+      "description": "Earn up to +200% Upgrade Chips when selling a Droid.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 60,
+          "reward": "+50% Upgrade Chips when selling a Droid"
+        },
+        {
+          "level": 2,
+          "cost": 100,
+          "reward": "+100% Upgrade Chips when selling a Droid"
+        },
+        {
+          "level": 3,
+          "cost": 140,
+          "reward": "+150% Upgrade Chips when selling a Droid"
+        },
+        {
+          "level": 4,
+          "cost": 180,
+          "reward": "+200% Upgrade Chips when selling a Droid"
+        }
+      ]
+    },
+    {
+      "id": "credit-sell-bonus",
+      "sourceId": "DSMC",
+      "name": "Credit Sell Bonus",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_SellCreditsBonus.png",
+      "description": "Earn up to +750% Credits when selling a Droid.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 25,
+          "reward": "+250% Credits when selling a Droid"
+        },
+        {
+          "level": 2,
+          "cost": 40,
+          "reward": "+500% Credits when selling a Droid"
+        },
+        {
+          "level": 3,
+          "cost": 55,
+          "reward": "+750% Credits when selling a Droid"
+        }
+      ]
+    },
+    {
+      "id": "droidex-notifications",
+      "sourceId": "DRN",
+      "name": "Droidex Notifications",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_DroidexNotification.png",
+      "description": "Enable notifications for Droid spawns by selecting them in your Droidex. Track up to 10 Droids at a time.",
+      "prerequisite": "Rebirth Droid Alert",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 20,
+          "reward": "Track up to 1 Droid at a time"
+        },
+        {
+          "level": 2,
+          "cost": 20,
+          "reward": "Track up to 2 Droids at a time"
+        },
+        {
+          "level": 3,
+          "cost": 20,
+          "reward": "Track up to 3 Droids at a time"
+        },
+        {
+          "level": 4,
+          "cost": 20,
+          "reward": "Track up to 4 Droids at a time"
+        },
+        {
+          "level": 5,
+          "cost": 20,
+          "reward": "Track up to 5 Droids at a time"
+        },
+        {
+          "level": 6,
+          "cost": 20,
+          "reward": "Track up to 6 Droids at a time"
+        },
+        {
+          "level": 7,
+          "cost": 20,
+          "reward": "Track up to 7 Droids at a time"
+        },
+        {
+          "level": 8,
+          "cost": 20,
+          "reward": "Track up to 8 Droids at a time"
+        },
+        {
+          "level": 9,
+          "cost": 20,
+          "reward": "Track up to 9 Droids at a time"
+        },
+        {
+          "level": 10,
+          "cost": 20,
+          "reward": "Track up to 10 Droids at a time"
+        }
+      ]
+    },
+    {
+      "id": "variant-watch",
+      "sourceId": "DVA",
+      "name": "Variant Watch",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_DroidexNotificationVariants.png",
+      "description": "Droidex notifications alert you when a tracked Droid appears in its selected variant or any higher variant.",
+      "prerequisite": "Droidex Notifications",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 100,
+          "reward": "Include the selected variant and all higher variants in Droidex notifications"
+        }
+      ]
+    },
+    {
+      "id": "luck-boost-token",
+      "sourceId": "LuckBoost",
+      "name": "Luck Boost Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostLuck.png",
+      "description": "Increases the odds of higher-rarity droids appearing on the Sandcrawler conveyor for 15 minutes. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 200,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 200,
+          "reward": "One 15-minute Luck Boost token"
+        }
+      ]
+    },
+    {
+      "id": "crafting-boost-token",
+      "sourceId": "CraftingBoost",
+      "name": "Crafting Boost Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostCrafting.png",
+      "description": "Doubles passive Droid Depot crafting speed and boosts pickaxe crafting progress by 100% for everyone in the session for 15 minutes. Does not boost passive fusion speed. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 150,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 150,
+          "reward": "One 15-minute Crafting Boost token"
+        }
+      ]
+    },
+    {
+      "id": "rainbow-surge-token",
+      "sourceId": "RainbowSurge",
+      "name": "Rainbow Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Unavailable in the current Nova Shop. Existing ownership is retained.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 100,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 100,
+          "reward": "One 5-minute Rainbow Surge token"
+        }
+      ],
+      "unavailable": true
+    },
+    {
+      "id": "beskar-surge-token",
+      "sourceId": "BeskarSurge",
+      "name": "Beskar Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Sends Beskar Variant energy across the Sandcrawler conveyor every 30 seconds for 5 minutes. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 100,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 100,
+          "reward": "One 5-minute Beskar Surge token"
+        }
+      ],
+      "unavailable": true
+    },
+    {
+      "id": "galactic-surge-token",
+      "sourceId": "GalacticSurge",
+      "name": "Galactic Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Sends Galactic Variant energy across the Sandcrawler conveyor every 30 seconds for 5 minutes. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 150,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 150,
+          "reward": "One 5-minute Galactic Surge token"
+        }
+      ]
+    },
+    {
+      "id": "stellar-surge-token",
+      "sourceId": "StellarSurge",
+      "name": "Stellar Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Sends a wave of 'Stellar Variant' energy across the Sandcrawler conveyor every 30 seconds for 5 minutes. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 300,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 300,
+          "reward": "One 5-minute Stellar Surge token"
+        }
+      ]
+    },
+    {
+      "id": "max-health",
+      "sourceId": "MHP",
+      "name": "Max Health",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_MaxHealth.png",
+      "description": "Gain up to +200 Max HP.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1,
+          "reward": "+25 Max HP"
+        },
+        {
+          "level": 2,
+          "cost": 6,
+          "reward": "+50 Max HP"
+        },
+        {
+          "level": 3,
+          "cost": 13,
+          "reward": "+75 Max HP"
+        },
+        {
+          "level": 4,
+          "cost": 19,
+          "reward": "+100 Max HP"
+        },
+        {
+          "level": 5,
+          "cost": 25,
+          "reward": "+125 Max HP"
+        },
+        {
+          "level": 6,
+          "cost": 31,
+          "reward": "+150 Max HP"
+        },
+        {
+          "level": 7,
+          "cost": 37,
+          "reward": "+175 Max HP"
+        },
+        {
+          "level": 8,
+          "cost": 43,
+          "reward": "+200 Max HP"
+        }
+      ]
+    },
+    {
+      "id": "damage",
+      "sourceId": "DML",
+      "name": "Damage",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_Damage.png",
+      "description": "Deal up to 45% more Damage.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1,
+          "reward": "+10% Damage"
+        },
+        {
+          "level": 2,
+          "cost": 13,
+          "reward": "+15% Damage"
+        },
+        {
+          "level": 3,
+          "cost": 25,
+          "reward": "+20% Damage"
+        },
+        {
+          "level": 4,
+          "cost": 37,
+          "reward": "+25% Damage"
+        },
+        {
+          "level": 5,
+          "cost": 49,
+          "reward": "+30% Damage"
+        },
+        {
+          "level": 6,
+          "cost": 61,
+          "reward": "+35% Damage"
+        },
+        {
+          "level": 7,
+          "cost": 73,
+          "reward": "+40% Damage"
+        },
+        {
+          "level": 8,
+          "cost": 85,
+          "reward": "+45% Damage"
+        }
+      ]
+    },
+    {
+      "id": "credits",
+      "sourceId": "CML",
+      "name": "Credits",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_CreditMultiplier.png",
+      "description": "+20% Credits per level.",
+      "uncapped": true,
+      "costBase": 2,
+      "costScale": 4,
+      "rewardPerLevel": 20,
+      "rewardType": "creditPercent",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 2,
+          "reward": "+20% Credits"
+        },
+        {
+          "level": 2,
+          "cost": 6,
+          "reward": "+40% Credits"
+        },
+        {
+          "level": 3,
+          "cost": 10,
+          "reward": "+60% Credits"
+        },
+        {
+          "level": 4,
+          "cost": 14,
+          "reward": "+80% Credits"
+        },
+        {
+          "level": 5,
+          "cost": 18,
+          "reward": "+100% Credits"
+        },
+        {
+          "level": 6,
+          "cost": 22,
+          "reward": "+120% Credits"
+        },
+        {
+          "level": 7,
+          "cost": 26,
+          "reward": "+140% Credits"
+        },
+        {
+          "level": 8,
+          "cost": 30,
+          "reward": "+160% Credits"
+        },
+        {
+          "level": 9,
+          "cost": 34,
+          "reward": "+180% Credits"
+        },
+        {
+          "level": 10,
+          "cost": 38,
+          "reward": "+200% Credits"
+        },
+        {
+          "level": 11,
+          "cost": 42,
+          "reward": "+220% Credits"
+        },
+        {
+          "level": 12,
+          "cost": 46,
+          "reward": "+240% Credits"
+        },
+        {
+          "level": 13,
+          "cost": 50,
+          "reward": "+260% Credits"
+        },
+        {
+          "level": 14,
+          "cost": 54,
+          "reward": "+280% Credits"
+        },
+        {
+          "level": 15,
+          "cost": 58,
+          "reward": "+300% Credits"
+        },
+        {
+          "level": 16,
+          "cost": 62,
+          "reward": "+320% Credits"
+        },
+        {
+          "level": 17,
+          "cost": 66,
+          "reward": "+340% Credits"
+        },
+        {
+          "level": 18,
+          "cost": 70,
+          "reward": "+360% Credits"
+        },
+        {
+          "level": 19,
+          "cost": 74,
+          "reward": "+380% Credits"
+        },
+        {
+          "level": 20,
+          "cost": 78,
+          "reward": "+400% Credits"
+        },
+        {
+          "level": 21,
+          "cost": 82,
+          "reward": "+420% Credits"
+        },
+        {
+          "level": 22,
+          "cost": 86,
+          "reward": "+440% Credits"
+        },
+        {
+          "level": 23,
+          "cost": 90,
+          "reward": "+460% Credits"
+        },
+        {
+          "level": 24,
+          "cost": 94,
+          "reward": "+480% Credits"
+        },
+        {
+          "level": 25,
+          "cost": 98,
+          "reward": "+500% Credits"
+        },
+        {
+          "level": 26,
+          "cost": 102,
+          "reward": "+520% Credits"
+        },
+        {
+          "level": 27,
+          "cost": 106,
+          "reward": "+540% Credits"
+        },
+        {
+          "level": 28,
+          "cost": 110,
+          "reward": "+560% Credits"
+        },
+        {
+          "level": 29,
+          "cost": 114,
+          "reward": "+580% Credits"
+        },
+        {
+          "level": 30,
+          "cost": 118,
+          "reward": "+600% Credits"
+        },
+        {
+          "level": 31,
+          "cost": 122,
+          "reward": "+620% Credits"
+        },
+        {
+          "level": 32,
+          "cost": 126,
+          "reward": "+640% Credits"
+        },
+        {
+          "level": 33,
+          "cost": 130,
+          "reward": "+660% Credits"
+        },
+        {
+          "level": 34,
+          "cost": 134,
+          "reward": "+680% Credits"
+        },
+        {
+          "level": 35,
+          "cost": 138,
+          "reward": "+700% Credits"
+        },
+        {
+          "level": 36,
+          "cost": 142,
+          "reward": "+720% Credits"
+        },
+        {
+          "level": 37,
+          "cost": 146,
+          "reward": "+740% Credits"
+        },
+        {
+          "level": 38,
+          "cost": 150,
+          "reward": "+760% Credits"
+        },
+        {
+          "level": 39,
+          "cost": 154,
+          "reward": "+780% Credits"
+        },
+        {
+          "level": 40,
+          "cost": 158,
+          "reward": "+800% Credits"
+        },
+        {
+          "level": 41,
+          "cost": 162,
+          "reward": "+820% Credits"
+        },
+        {
+          "level": 42,
+          "cost": 166,
+          "reward": "+840% Credits"
+        },
+        {
+          "level": 43,
+          "cost": 170,
+          "reward": "+860% Credits"
+        },
+        {
+          "level": 44,
+          "cost": 174,
+          "reward": "+880% Credits"
+        },
+        {
+          "level": 45,
+          "cost": 178,
+          "reward": "+900% Credits"
+        },
+        {
+          "level": 46,
+          "cost": 182,
+          "reward": "+920% Credits"
+        },
+        {
+          "level": 47,
+          "cost": 186,
+          "reward": "+940% Credits"
+        },
+        {
+          "level": 48,
+          "cost": 190,
+          "reward": "+960% Credits"
+        },
+        {
+          "level": 49,
+          "cost": 194,
+          "reward": "+980% Credits"
+        },
+        {
+          "level": 50,
+          "cost": 198,
+          "reward": "+1000% Credits"
+        }
+      ]
+    },
+    {
+      "id": "flawless-charm",
+      "sourceId": "FML",
+      "name": "Flawless Charm",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_Flawless.png",
+      "description": "2x Chance for Flawless Droids.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 500,
+          "reward": "2x Flawless Chance"
+        }
+      ]
+    },
+    {
+      "id": "movement-speed",
+      "sourceId": "MS",
+      "name": "Movement Speed",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_Speed.png",
+      "description": "Up to +100% Movespeed.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1,
+          "reward": "+10% Movespeed"
+        },
+        {
+          "level": 2,
+          "cost": 2,
+          "reward": "+15% Movespeed"
+        },
+        {
+          "level": 3,
+          "cost": 4,
+          "reward": "+20% Movespeed"
+        },
+        {
+          "level": 4,
+          "cost": 6,
+          "reward": "+25% Movespeed"
+        },
+        {
+          "level": 5,
+          "cost": 8,
+          "reward": "+30% Movespeed"
+        },
+        {
+          "level": 6,
+          "cost": 10,
+          "reward": "+35% Movespeed"
+        },
+        {
+          "level": 7,
+          "cost": 12,
+          "reward": "+40% Movespeed"
+        },
+        {
+          "level": 8,
+          "cost": 14,
+          "reward": "+45% Movespeed"
+        },
+        {
+          "level": 9,
+          "cost": 16,
+          "reward": "+50% Movespeed"
+        },
+        {
+          "level": 10,
+          "cost": 18,
+          "reward": "+55% Movespeed"
+        },
+        {
+          "level": 11,
+          "cost": 20,
+          "reward": "+60% Movespeed"
+        },
+        {
+          "level": 12,
+          "cost": 22,
+          "reward": "+65% Movespeed"
+        },
+        {
+          "level": 13,
+          "cost": 24,
+          "reward": "+70% Movespeed"
+        },
+        {
+          "level": 14,
+          "cost": 26,
+          "reward": "+75% Movespeed"
+        },
+        {
+          "level": 15,
+          "cost": 28,
+          "reward": "+80% Movespeed"
+        },
+        {
+          "level": 16,
+          "cost": 30,
+          "reward": "+85% Movespeed"
+        },
+        {
+          "level": 17,
+          "cost": 32,
+          "reward": "+90% Movespeed"
+        },
+        {
+          "level": 18,
+          "cost": 34,
+          "reward": "+100% Movespeed"
+        }
+      ]
+    },
+    {
+      "id": "double-daily-quests",
+      "sourceId": "DQR",
+      "name": "Double Daily Quests",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_DailyReset.png",
+      "description": "Reset daily quests once per day after completing all 3.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 75,
+          "reward": "Unlock one daily quest reset"
+        }
+      ]
+    },
+    {
+      "id": "daily-crystals",
+      "sourceId": "DCB",
+      "name": "Daily Crystals",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_DailyNovaCrystal.png",
+      "description": "Earn Nova Crystals from all Daily Quests.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 30,
+          "reward": "Daily Quests can award Nova Crystals"
+        }
+      ]
+    },
+    {
+      "id": "pickaxe-mastery",
+      "sourceId": "PAX",
+      "name": "Pickaxe Mastery",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_KeepPickaxeLevel.png",
+      "description": "Keep up to 29 pickaxe levels when you Super Rebirth.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 5,
+          "reward": "Keep 5 pickaxe levels"
+        },
+        {
+          "level": 2,
+          "cost": 10,
+          "reward": "Keep 7 pickaxe levels"
+        },
+        {
+          "level": 3,
+          "cost": 15,
+          "reward": "Keep 9 pickaxe levels"
+        },
+        {
+          "level": 4,
+          "cost": 20,
+          "reward": "Keep 11 pickaxe levels"
+        },
+        {
+          "level": 5,
+          "cost": 30,
+          "reward": "Keep 13 pickaxe levels"
+        },
+        {
+          "level": 6,
+          "cost": 40,
+          "reward": "Keep 15 pickaxe levels"
+        },
+        {
+          "level": 7,
+          "cost": 50,
+          "reward": "Keep 17 pickaxe levels"
+        },
+        {
+          "level": 8,
+          "cost": 60,
+          "reward": "Keep 19 pickaxe levels"
+        },
+        {
+          "level": 9,
+          "cost": 75,
+          "reward": "Keep 21 pickaxe levels"
+        },
+        {
+          "level": 10,
+          "cost": 90,
+          "reward": "Keep 23 pickaxe levels"
+        },
+        {
+          "level": 11,
+          "cost": 105,
+          "reward": "Keep 25 pickaxe levels"
+        },
+        {
+          "level": 12,
+          "cost": 120,
+          "reward": "Keep 27 pickaxe levels"
+        },
+        {
+          "level": 13,
+          "cost": 150,
+          "reward": "Keep 29 pickaxe levels"
+        }
+      ]
+    },
+    {
+      "id": "jawa-bartering",
+      "sourceId": "DSV",
+      "name": "Jawa Bartering",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_2XSellChance.png",
+      "description": "Up to 25% chance to get double rewards when selling a Droid.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 5,
+          "reward": "5% Double Reward Chance"
+        },
+        {
+          "level": 2,
+          "cost": 15,
+          "reward": "10% Double Reward Chance"
+        },
+        {
+          "level": 3,
+          "cost": 30,
+          "reward": "15% Double Reward Chance"
+        },
+        {
+          "level": 4,
+          "cost": 45,
+          "reward": "20% Double Reward Chance"
+        },
+        {
+          "level": 5,
+          "cost": 60,
+          "reward": "25% Double Reward Chance"
+        }
+      ]
+    },
+    {
+      "id": "super-crates",
+      "sourceId": "CRATE",
+      "name": "Super Crates",
+      "category": "core",
+      "icon": "assets/nova-shop/T_Icon_SuperCrate.png",
+      "description": "Find better crates around Tatooine.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 10,
+          "reward": "Unlock Gold Crates Ãƒâ€šÃ‚Â· Gold 100%"
+        },
+        {
+          "level": 2,
+          "cost": 25,
+          "reward": "Unlock Diamond Crates Ãƒâ€šÃ‚Â· Gold 66.67% Ãƒâ€šÃ‚Â· Diamond 33.33%"
+        },
+        {
+          "level": 3,
+          "cost": 50,
+          "reward": "Unlock Rainbow Crates Ãƒâ€šÃ‚Â· Gold 60% Ãƒâ€šÃ‚Â· Diamond 30% Ãƒâ€šÃ‚Â· Rainbow 10%"
+        }
+      ]
+    },
+    {
+      "id": "lounge-slot",
+      "sourceId": "LNG",
+      "name": "Lounge Slot",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_LoungeSlot.png",
+      "description": "Add up to 12 Nova Shop slots to the Lounge (21 slots including base and Rebirth unlocks). Levels 5-12 were added in game v1.35.0.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1,
+          "reward": "1 Lounge Slot"
+        },
+        {
+          "level": 2,
+          "cost": 30,
+          "reward": "2 Lounge Slots"
+        },
+        {
+          "level": 3,
+          "cost": 60,
+          "reward": "3 Lounge Slots"
+        },
+        {
+          "level": 4,
+          "cost": 90,
+          "reward": "4 Lounge Slots"
+        },
+        {
+          "level": 5,
+          "cost": 150,
+          "reward": "5 Lounge Slots"
+        },
+        {
+          "level": 6,
+          "cost": 210,
+          "reward": "6 Lounge Slots"
+        },
+        {
+          "level": 7,
+          "cost": 270,
+          "reward": "7 Lounge Slots"
+        },
+        {
+          "level": 8,
+          "cost": 330,
+          "reward": "8 Lounge Slots"
+        },
+        {
+          "level": 9,
+          "cost": 420,
+          "reward": "9 Lounge Slots"
+        },
+        {
+          "level": 10,
+          "cost": 510,
+          "reward": "10 Lounge Slots"
+        },
+        {
+          "level": 11,
+          "cost": 600,
+          "reward": "11 Lounge Slots"
+        },
+        {
+          "level": 12,
+          "cost": 690,
+          "reward": "12 Lounge Slots"
+        }
+      ]
+    },
+    {
+      "id": "upgrade-chip-scrap",
+      "sourceId": "S_U",
+      "name": "Upgrade Chip Scrap",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_ScrapUpgradeChips.png",
+      "description": "Chance to get up to 60 Upgrade Chips at the Scrap Station.",
+      "prerequisite": "Blueprint Scrap",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 2,
+          "reward": "Chance to get 5 Upgrade Chips"
+        },
+        {
+          "level": 2,
+          "cost": 5,
+          "reward": "Chance to get 10 Upgrade Chips"
+        },
+        {
+          "level": 3,
+          "cost": 10,
+          "reward": "Chance to get 15 Upgrade Chips"
+        },
+        {
+          "level": 4,
+          "cost": 15,
+          "reward": "Chance to get 20 Upgrade Chips"
+        },
+        {
+          "level": 5,
+          "cost": 20,
+          "reward": "Chance to get 25 Upgrade Chips"
+        },
+        {
+          "level": 6,
+          "cost": 25,
+          "reward": "Chance to get 30 Upgrade Chips"
+        },
+        {
+          "level": 7,
+          "cost": 30,
+          "reward": "Chance to get 35 Upgrade Chips"
+        },
+        {
+          "level": 8,
+          "cost": 35,
+          "reward": "Chance to get 40 Upgrade Chips"
+        },
+        {
+          "level": 9,
+          "cost": 40,
+          "reward": "Chance to get 50 Upgrade Chips"
+        },
+        {
+          "level": 10,
+          "cost": 45,
+          "reward": "Chance to get 60 Upgrade Chips"
+        }
+      ]
+    },
+    {
+      "id": "scrap-value",
+      "sourceId": "S_C",
+      "name": "Scrap Value",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_ScrapCredits.png",
+      "description": "Scrap Station rewards gain 0.5 seconds of base Credit generation per level.",
+      "uncapped": true,
+      "prerequisite": "Blueprint Scrap",
+      "costBase": 25,
+      "costScale": 30,
+      "rewardPerLevel": 0.5,
+      "rewardType": "scrapSeconds",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 25,
+          "reward": "0.5 seconds of base Credit generation"
+        },
+        {
+          "level": 2,
+          "cost": 55,
+          "reward": "1 seconds of base Credit generation"
+        },
+        {
+          "level": 3,
+          "cost": 85,
+          "reward": "1.5 seconds of base Credit generation"
+        },
+        {
+          "level": 4,
+          "cost": 115,
+          "reward": "2 seconds of base Credit generation"
+        },
+        {
+          "level": 5,
+          "cost": 145,
+          "reward": "2.5 seconds of base Credit generation"
+        },
+        {
+          "level": 6,
+          "cost": 175,
+          "reward": "3 seconds of base Credit generation"
+        },
+        {
+          "level": 7,
+          "cost": 205,
+          "reward": "3.5 seconds of base Credit generation"
+        },
+        {
+          "level": 8,
+          "cost": 235,
+          "reward": "4 seconds of base Credit generation"
+        },
+        {
+          "level": 9,
+          "cost": 265,
+          "reward": "4.5 seconds of base Credit generation"
+        },
+        {
+          "level": 10,
+          "cost": 295,
+          "reward": "5 seconds of base Credit generation"
+        },
+        {
+          "level": 11,
+          "cost": 325,
+          "reward": "5.5 seconds of base Credit generation"
+        },
+        {
+          "level": 12,
+          "cost": 355,
+          "reward": "6 seconds of base Credit generation"
+        },
+        {
+          "level": 13,
+          "cost": 385,
+          "reward": "6.5 seconds of base Credit generation"
+        },
+        {
+          "level": 14,
+          "cost": 415,
+          "reward": "7 seconds of base Credit generation"
+        },
+        {
+          "level": 15,
+          "cost": 445,
+          "reward": "7.5 seconds of base Credit generation"
+        },
+        {
+          "level": 16,
+          "cost": 475,
+          "reward": "8 seconds of base Credit generation"
+        },
+        {
+          "level": 17,
+          "cost": 505,
+          "reward": "8.5 seconds of base Credit generation"
+        },
+        {
+          "level": 18,
+          "cost": 535,
+          "reward": "9 seconds of base Credit generation"
+        },
+        {
+          "level": 19,
+          "cost": 565,
+          "reward": "9.5 seconds of base Credit generation"
+        },
+        {
+          "level": 20,
+          "cost": 595,
+          "reward": "10 seconds of base Credit generation"
+        },
+        {
+          "level": 21,
+          "cost": 625,
+          "reward": "10.5 seconds of base Credit generation"
+        },
+        {
+          "level": 22,
+          "cost": 655,
+          "reward": "11 seconds of base Credit generation"
+        },
+        {
+          "level": 23,
+          "cost": 685,
+          "reward": "11.5 seconds of base Credit generation"
+        },
+        {
+          "level": 24,
+          "cost": 715,
+          "reward": "12 seconds of base Credit generation"
+        },
+        {
+          "level": 25,
+          "cost": 745,
+          "reward": "12.5 seconds of base Credit generation"
+        },
+        {
+          "level": 26,
+          "cost": 775,
+          "reward": "13 seconds of base Credit generation"
+        },
+        {
+          "level": 27,
+          "cost": 805,
+          "reward": "13.5 seconds of base Credit generation"
+        },
+        {
+          "level": 28,
+          "cost": 835,
+          "reward": "14 seconds of base Credit generation"
+        },
+        {
+          "level": 29,
+          "cost": 865,
+          "reward": "14.5 seconds of base Credit generation"
+        },
+        {
+          "level": 30,
+          "cost": 895,
+          "reward": "15 seconds of base Credit generation"
+        },
+        {
+          "level": 31,
+          "cost": 925,
+          "reward": "15.5 seconds of base Credit generation"
+        },
+        {
+          "level": 32,
+          "cost": 955,
+          "reward": "16 seconds of base Credit generation"
+        },
+        {
+          "level": 33,
+          "cost": 985,
+          "reward": "16.5 seconds of base Credit generation"
+        },
+        {
+          "level": 34,
+          "cost": 1015,
+          "reward": "17 seconds of base Credit generation"
+        },
+        {
+          "level": 35,
+          "cost": 1045,
+          "reward": "17.5 seconds of base Credit generation"
+        },
+        {
+          "level": 36,
+          "cost": 1075,
+          "reward": "18 seconds of base Credit generation"
+        },
+        {
+          "level": 37,
+          "cost": 1105,
+          "reward": "18.5 seconds of base Credit generation"
+        },
+        {
+          "level": 38,
+          "cost": 1135,
+          "reward": "19 seconds of base Credit generation"
+        },
+        {
+          "level": 39,
+          "cost": 1165,
+          "reward": "19.5 seconds of base Credit generation"
+        },
+        {
+          "level": 40,
+          "cost": 1195,
+          "reward": "20 seconds of base Credit generation"
+        },
+        {
+          "level": 41,
+          "cost": 1225,
+          "reward": "20.5 seconds of base Credit generation"
+        },
+        {
+          "level": 42,
+          "cost": 1255,
+          "reward": "21 seconds of base Credit generation"
+        },
+        {
+          "level": 43,
+          "cost": 1285,
+          "reward": "21.5 seconds of base Credit generation"
+        },
+        {
+          "level": 44,
+          "cost": 1315,
+          "reward": "22 seconds of base Credit generation"
+        },
+        {
+          "level": 45,
+          "cost": 1345,
+          "reward": "22.5 seconds of base Credit generation"
+        },
+        {
+          "level": 46,
+          "cost": 1375,
+          "reward": "23 seconds of base Credit generation"
+        },
+        {
+          "level": 47,
+          "cost": 1405,
+          "reward": "23.5 seconds of base Credit generation"
+        },
+        {
+          "level": 48,
+          "cost": 1435,
+          "reward": "24 seconds of base Credit generation"
+        },
+        {
+          "level": 49,
+          "cost": 1465,
+          "reward": "24.5 seconds of base Credit generation"
+        },
+        {
+          "level": 50,
+          "cost": 1495,
+          "reward": "25 seconds of base Credit generation"
+        }
+      ]
+    },
+    {
+      "id": "blueprint-scrap",
+      "sourceId": "S_B",
+      "name": "Blueprint Scrap",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_ScrapBlueprint.png",
+      "description": "Chance to find Blueprints at the Scrap Station.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1,
+          "reward": "Chance to find a Default Blueprint"
+        },
+        {
+          "level": 2,
+          "cost": 12,
+          "reward": "Chance to find Gold Blueprints"
+        },
+        {
+          "level": 3,
+          "cost": 24,
+          "reward": "Chance to find Diamond Blueprints"
+        },
+        {
+          "level": 4,
+          "cost": 36,
+          "reward": "Chance to find Rainbow Blueprints"
+        },
+        {
+          "level": 5,
+          "cost": 400,
+          "reward": "Chance to find Beskar Blueprints"
+        }
+      ]
+    },
+    {
+      "id": "crafting-speed",
+      "sourceId": "CRS",
+      "name": "Crafting Speed",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_CraftingSpeed.png",
+      "description": "+10% passive Droid Depot crafting speed per level. Adds to Worker companion and regional Protocol speed bonuses; does not affect fusion.",
+      "uncapped": true,
+      "costBase": 3,
+      "costScale": 15,
+      "rewardPerLevel": 10,
+      "rewardType": "craftPercent",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 3,
+          "reward": "+10% Droid Crafting Speed"
+        },
+        {
+          "level": 2,
+          "cost": 18,
+          "reward": "+20% Droid Crafting Speed"
+        },
+        {
+          "level": 3,
+          "cost": 33,
+          "reward": "+30% Droid Crafting Speed"
+        },
+        {
+          "level": 4,
+          "cost": 48,
+          "reward": "+40% Droid Crafting Speed"
+        },
+        {
+          "level": 5,
+          "cost": 63,
+          "reward": "+50% Droid Crafting Speed"
+        },
+        {
+          "level": 6,
+          "cost": 78,
+          "reward": "+60% Droid Crafting Speed"
+        },
+        {
+          "level": 7,
+          "cost": 93,
+          "reward": "+70% Droid Crafting Speed"
+        },
+        {
+          "level": 8,
+          "cost": 108,
+          "reward": "+80% Droid Crafting Speed"
+        },
+        {
+          "level": 9,
+          "cost": 123,
+          "reward": "+90% Droid Crafting Speed"
+        },
+        {
+          "level": 10,
+          "cost": 138,
+          "reward": "+100% Droid Crafting Speed"
+        },
+        {
+          "level": 11,
+          "cost": 153,
+          "reward": "+110% Droid Crafting Speed"
+        },
+        {
+          "level": 12,
+          "cost": 168,
+          "reward": "+120% Droid Crafting Speed"
+        },
+        {
+          "level": 13,
+          "cost": 183,
+          "reward": "+130% Droid Crafting Speed"
+        },
+        {
+          "level": 14,
+          "cost": 198,
+          "reward": "+140% Droid Crafting Speed"
+        },
+        {
+          "level": 15,
+          "cost": 213,
+          "reward": "+150% Droid Crafting Speed"
+        },
+        {
+          "level": 16,
+          "cost": 228,
+          "reward": "+160% Droid Crafting Speed"
+        },
+        {
+          "level": 17,
+          "cost": 243,
+          "reward": "+170% Droid Crafting Speed"
+        },
+        {
+          "level": 18,
+          "cost": 258,
+          "reward": "+180% Droid Crafting Speed"
+        },
+        {
+          "level": 19,
+          "cost": 273,
+          "reward": "+190% Droid Crafting Speed"
+        },
+        {
+          "level": 20,
+          "cost": 288,
+          "reward": "+200% Droid Crafting Speed"
+        },
+        {
+          "level": 21,
+          "cost": 303,
+          "reward": "+210% Droid Crafting Speed"
+        },
+        {
+          "level": 22,
+          "cost": 318,
+          "reward": "+220% Droid Crafting Speed"
+        },
+        {
+          "level": 23,
+          "cost": 333,
+          "reward": "+230% Droid Crafting Speed"
+        },
+        {
+          "level": 24,
+          "cost": 348,
+          "reward": "+240% Droid Crafting Speed"
+        },
+        {
+          "level": 25,
+          "cost": 363,
+          "reward": "+250% Droid Crafting Speed"
+        },
+        {
+          "level": 26,
+          "cost": 378,
+          "reward": "+260% Droid Crafting Speed"
+        },
+        {
+          "level": 27,
+          "cost": 393,
+          "reward": "+270% Droid Crafting Speed"
+        },
+        {
+          "level": 28,
+          "cost": 408,
+          "reward": "+280% Droid Crafting Speed"
+        },
+        {
+          "level": 29,
+          "cost": 423,
+          "reward": "+290% Droid Crafting Speed"
+        },
+        {
+          "level": 30,
+          "cost": 438,
+          "reward": "+300% Droid Crafting Speed"
+        },
+        {
+          "level": 31,
+          "cost": 453,
+          "reward": "+310% Droid Crafting Speed"
+        },
+        {
+          "level": 32,
+          "cost": 468,
+          "reward": "+320% Droid Crafting Speed"
+        },
+        {
+          "level": 33,
+          "cost": 483,
+          "reward": "+330% Droid Crafting Speed"
+        },
+        {
+          "level": 34,
+          "cost": 498,
+          "reward": "+340% Droid Crafting Speed"
+        },
+        {
+          "level": 35,
+          "cost": 513,
+          "reward": "+350% Droid Crafting Speed"
+        },
+        {
+          "level": 36,
+          "cost": 528,
+          "reward": "+360% Droid Crafting Speed"
+        },
+        {
+          "level": 37,
+          "cost": 543,
+          "reward": "+370% Droid Crafting Speed"
+        },
+        {
+          "level": 38,
+          "cost": 558,
+          "reward": "+380% Droid Crafting Speed"
+        },
+        {
+          "level": 39,
+          "cost": 573,
+          "reward": "+390% Droid Crafting Speed"
+        },
+        {
+          "level": 40,
+          "cost": 588,
+          "reward": "+400% Droid Crafting Speed"
+        },
+        {
+          "level": 41,
+          "cost": 603,
+          "reward": "+410% Droid Crafting Speed"
+        },
+        {
+          "level": 42,
+          "cost": 618,
+          "reward": "+420% Droid Crafting Speed"
+        },
+        {
+          "level": 43,
+          "cost": 633,
+          "reward": "+430% Droid Crafting Speed"
+        },
+        {
+          "level": 44,
+          "cost": 648,
+          "reward": "+440% Droid Crafting Speed"
+        },
+        {
+          "level": 45,
+          "cost": 663,
+          "reward": "+450% Droid Crafting Speed"
+        },
+        {
+          "level": 46,
+          "cost": 678,
+          "reward": "+460% Droid Crafting Speed"
+        },
+        {
+          "level": 47,
+          "cost": 693,
+          "reward": "+470% Droid Crafting Speed"
+        },
+        {
+          "level": 48,
+          "cost": 708,
+          "reward": "+480% Droid Crafting Speed"
+        },
+        {
+          "level": 49,
+          "cost": 723,
+          "reward": "+490% Droid Crafting Speed"
+        },
+        {
+          "level": 50,
+          "cost": 738,
+          "reward": "+500% Droid Crafting Speed"
+        }
+      ]
+    },
+    {
+      "id": "blueprint-storage",
+      "sourceId": "BPS",
+      "name": "Blueprint Storage",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_BPStorage.png",
+      "description": "Unlock up to nine offline Blueprint Storage slots in your base.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 10,
+          "reward": "1 Offline Blueprint Slot"
+        },
+        {
+          "level": 2,
+          "cost": 75,
+          "reward": "2 Offline Blueprint Slots"
+        },
+        {
+          "level": 3,
+          "cost": 150,
+          "reward": "3 Offline Blueprint Slots"
+        },
+        {
+          "level": 4,
+          "cost": 250,
+          "reward": "4 Offline Blueprint Slots"
+        },
+        {
+          "level": 5,
+          "cost": 350,
+          "reward": "5 Offline Blueprint Slots"
+        },
+        {
+          "level": 6,
+          "cost": 500,
+          "reward": "6 Offline Blueprint Slots"
+        },
+        {
+          "level": 7,
+          "cost": 650,
+          "reward": "7 Offline Blueprint Slots"
+        },
+        {
+          "level": 8,
+          "cost": 800,
+          "reward": "8 Offline Blueprint Slots"
+        },
+        {
+          "level": 9,
+          "cost": 1000,
+          "reward": "9 Offline Blueprint Slots"
+        }
+      ]
+    },
+    {
+      "id": "collect-all",
+      "sourceId": "CALL",
+      "name": "Collect All",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_CollectAll.png",
+      "description": "Unlock Collect All for Battle/Firing, Astromech and Worker Droids.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 3,
+          "reward": "Unlock Collect All for Battle/Firing Droids"
+        },
+        {
+          "level": 2,
+          "cost": 25,
+          "reward": "Unlock Collect All for Astromech Droids"
+        },
+        {
+          "level": 3,
+          "cost": 100,
+          "reward": "Unlock Collect All for Worker Droids"
+        }
+      ]
+    },
+    {
+      "id": "rebirth-droid-alert",
+      "sourceId": "RBN",
+      "name": "Rebirth Droid Alert",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_RebirthNotification.png",
+      "description": "Receive a notification when a Droid you need for rebirth spawns.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 10,
+          "reward": "Unlock Rebirth Droid Alerts"
+        }
+      ]
+    },
+    {
+      "id": "blueprint-vendor",
+      "sourceId": "BPV",
+      "name": "Blueprint Vendor",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_ShipyardSell.png",
+      "description": "Add a vendor to your Shipyard for selling Blueprints.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 10,
+          "reward": "Unlock Blueprint Vendor"
+        }
+      ]
+    },
+    {
+      "id": "nova-crystal-base-paint",
+      "sourceId": "NCB",
+      "name": "Nova Crystal Base Paint",
+      "category": "cosmetic",
+      "icon": "assets/nova-shop/T_Icon_Cosmetic_Nova.png",
+      "description": "Unlock new Nova Crystal paints for your base.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 30,
+          "reward": "Unlock Nova Crystal Paint 1"
+        },
+        {
+          "level": 2,
+          "cost": 120,
+          "reward": "Unlock Nova Crystal Paint 2"
+        },
+        {
+          "level": 3,
+          "cost": 400,
+          "reward": "Unlock Nova Crystal Paint 3"
+        }
+      ]
+    },
+    {
+      "id": "fusion-tank",
+      "sourceId": "FUS",
+      "name": "Fusion Tank",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_FusionTank.png",
+      "description": "Unlocks an additional Fusion Tank.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 300,
+          "reward": "Unlock a second Fusion Tank"
+        },
+        {
+          "level": 2,
+          "cost": 300,
+          "reward": "Unlock a third Fusion Tank"
+        }
+      ]
+    },
+    {
+      "id": "fusion-speed",
+      "sourceId": "FSP",
+      "name": "Fusion Speed",
+      "category": "workshop",
+      "uncapped": true,
+      "icon": "assets/nova-shop/T_Icon_FusionEfficiency.png",
+      "description": "+1/sec passive fusion progress per level: level 1 gives 2x speed, level 2 gives 3x. D-O halves the time separately.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 10,
+          "reward": "+1/sec Droid fusion."
+        },
+        {
+          "level": 2,
+          "cost": 35,
+          "reward": "+2/sec Droid fusion."
+        },
+        {
+          "level": 3,
+          "cost": 60,
+          "reward": "+3/sec Droid fusion."
+        },
+        {
+          "level": 4,
+          "cost": 85,
+          "reward": "+4/sec Droid fusion."
+        },
+        {
+          "level": 5,
+          "cost": 110,
+          "reward": "+5/sec Droid fusion."
+        },
+        {
+          "level": 6,
+          "cost": 135,
+          "reward": "+6/sec Droid fusion."
+        },
+        {
+          "level": 7,
+          "cost": 160,
+          "reward": "+7/sec Droid fusion."
+        },
+        {
+          "level": 8,
+          "cost": 185,
+          "reward": "+8/sec Droid fusion."
+        },
+        {
+          "level": 9,
+          "cost": 210,
+          "reward": "+9/sec Droid fusion."
+        },
+        {
+          "level": 10,
+          "cost": 235,
+          "reward": "+10/sec Droid fusion."
+        },
+        {
+          "level": 11,
+          "cost": 260,
+          "reward": "+11/sec Droid fusion."
+        },
+        {
+          "level": 12,
+          "cost": 285,
+          "reward": "+12/sec Droid fusion."
+        },
+        {
+          "level": 13,
+          "cost": 310,
+          "reward": "+13/sec Droid fusion."
+        },
+        {
+          "level": 14,
+          "cost": 335,
+          "reward": "+14/sec Droid fusion."
+        },
+        {
+          "level": 15,
+          "cost": 360,
+          "reward": "+15/sec Droid fusion."
+        },
+        {
+          "level": 16,
+          "cost": 385,
+          "reward": "+16/sec Droid fusion."
+        },
+        {
+          "level": 17,
+          "cost": 410,
+          "reward": "+17/sec Droid fusion."
+        },
+        {
+          "level": 18,
+          "cost": 435,
+          "reward": "+18/sec Droid fusion."
+        },
+        {
+          "level": 19,
+          "cost": 460,
+          "reward": "+19/sec Droid fusion."
+        },
+        {
+          "level": 20,
+          "cost": 485,
+          "reward": "+20/sec Droid fusion."
+        },
+        {
+          "level": 21,
+          "cost": 510,
+          "reward": "+21/sec Droid fusion."
+        },
+        {
+          "level": 22,
+          "cost": 535,
+          "reward": "+22/sec Droid fusion."
+        },
+        {
+          "level": 23,
+          "cost": 560,
+          "reward": "+23/sec Droid fusion."
+        },
+        {
+          "level": 24,
+          "cost": 585,
+          "reward": "+24/sec Droid fusion."
+        },
+        {
+          "level": 25,
+          "cost": 610,
+          "reward": "+25/sec Droid fusion."
+        },
+        {
+          "level": 26,
+          "cost": 635,
+          "reward": "+26/sec Droid fusion."
+        },
+        {
+          "level": 27,
+          "cost": 660,
+          "reward": "+27/sec Droid fusion."
+        },
+        {
+          "level": 28,
+          "cost": 685,
+          "reward": "+28/sec Droid fusion."
+        },
+        {
+          "level": 29,
+          "cost": 710,
+          "reward": "+29/sec Droid fusion."
+        },
+        {
+          "level": 30,
+          "cost": 735,
+          "reward": "+30/sec Droid fusion."
+        },
+        {
+          "level": 31,
+          "cost": 760,
+          "reward": "+31/sec Droid fusion."
+        },
+        {
+          "level": 32,
+          "cost": 785,
+          "reward": "+32/sec Droid fusion."
+        },
+        {
+          "level": 33,
+          "cost": 810,
+          "reward": "+33/sec Droid fusion."
+        },
+        {
+          "level": 34,
+          "cost": 835,
+          "reward": "+34/sec Droid fusion."
+        },
+        {
+          "level": 35,
+          "cost": 860,
+          "reward": "+35/sec Droid fusion."
+        },
+        {
+          "level": 36,
+          "cost": 885,
+          "reward": "+36/sec Droid fusion."
+        },
+        {
+          "level": 37,
+          "cost": 910,
+          "reward": "+37/sec Droid fusion."
+        },
+        {
+          "level": 38,
+          "cost": 935,
+          "reward": "+38/sec Droid fusion."
+        },
+        {
+          "level": 39,
+          "cost": 960,
+          "reward": "+39/sec Droid fusion."
+        },
+        {
+          "level": 40,
+          "cost": 985,
+          "reward": "+40/sec Droid fusion."
+        },
+        {
+          "level": 41,
+          "cost": 1010,
+          "reward": "+41/sec Droid fusion."
+        },
+        {
+          "level": 42,
+          "cost": 1035,
+          "reward": "+42/sec Droid fusion."
+        },
+        {
+          "level": 43,
+          "cost": 1060,
+          "reward": "+43/sec Droid fusion."
+        },
+        {
+          "level": 44,
+          "cost": 1085,
+          "reward": "+44/sec Droid fusion."
+        },
+        {
+          "level": 45,
+          "cost": 1110,
+          "reward": "+45/sec Droid fusion."
+        },
+        {
+          "level": 46,
+          "cost": 1135,
+          "reward": "+46/sec Droid fusion."
+        },
+        {
+          "level": 47,
+          "cost": 1160,
+          "reward": "+47/sec Droid fusion."
+        },
+        {
+          "level": 48,
+          "cost": 1185,
+          "reward": "+48/sec Droid fusion."
+        },
+        {
+          "level": 49,
+          "cost": 1210,
+          "reward": "+49/sec Droid fusion."
+        },
+        {
+          "level": 50,
+          "cost": 1235,
+          "reward": "+50/sec Droid fusion."
+        }
+      ],
+      "costBase": 10,
+      "costScale": 25
+    },
+    {
+      "id": "kyber-surge-token",
+      "sourceId": "KyberSurge",
+      "name": "Kyber Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Sends Kyber energy across the conveyor for 5 minutes. Use in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 450,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 450,
+          "reward": "One 5-minute Kyber Surge token"
+        }
+      ]
+    },
+    {
+      "id": "kyber-droid-sell",
+      "sourceId": "KBS",
+      "name": "Kyber Droid Sell",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_KyberSell.png",
+      "description": "Sell activated Kyber Droids for Kyber Crystals.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1000,
+          "reward": "Sell activated Kyber Droids for Kyber Crystals."
+        }
+      ]
+    },
+    {
+      "id": "huyang-hologram",
+      "sourceId": "HYG",
+      "name": "Huyang Hologram",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_HuyangHologram.png",
+      "description": "Activate Kyber Droids inside your Base with a Huyang Hologram.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 1500,
+          "reward": "Activate Kyber Droids inside your Base with a Huyang Hologram."
+        }
+      ]
+    },
+    {
+      "id": "scourge-surge-token",
+      "sourceId": "ScourgeSurge",
+      "name": "Scourge Surge Token",
+      "category": "lobby-boosts",
+      "icon": "assets/nova-shop/T_Icon_BoostSurge.png",
+      "description": "Sends a Scourge wave across the Sandcrawler conveyor every 30 seconds for 5 minutes. Each wave has a 10% conversion chance per blueprint it passes, with at least one guaranteed conversion. Use the token in the Cantina Shop.",
+      "uncapped": true,
+      "repeatable": true,
+      "costBase": 450,
+      "costScale": 0,
+      "levels": [
+        {
+          "level": 1,
+          "cost": 450,
+          "reward": "One 5-minute Scourge Surge token"
+        }
+      ]
+    },
+    {
+      "id": "crit-complete",
+      "sourceId": "CR_C",
+      "name": "Crit Complete",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_CritComplete.png",
+      "description": "A critical hit completes a build when its remaining time is at or below the threshold. Applies to depot and fusion builds. This is a finishing threshold, not extra critical-hit chance.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 100,
+          "reward": "Complete on a critical hit at 2% remaining time or less"
+        },
+        {
+          "level": 2,
+          "cost": 400,
+          "reward": "Complete on a critical hit at 4% remaining time or less"
+        },
+        {
+          "level": 3,
+          "cost": 800,
+          "reward": "Complete on a critical hit at 6% remaining time or less"
+        },
+        {
+          "level": 4,
+          "cost": 1200,
+          "reward": "Complete on a critical hit at 8% remaining time or less"
+        },
+        {
+          "level": 5,
+          "cost": 2000,
+          "reward": "Complete on a critical hit at 10% remaining time or less"
+        }
+      ],
+      "prerequisite": "Critical Chance level 10"
+    },
+    {
+      "id": "upgrade-chip-capacity",
+      "sourceId": "UCC",
+      "name": "Upgrade Chip Station Capacity",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_UpgradeChipStationCapacity.png",
+      "description": "Increase each Upgrade Chip Station's storage cap by 30 minutes per level, from one hour to six hours.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 200,
+          "reward": "Store up to 1.5 hours per station"
+        },
+        {
+          "level": 2,
+          "cost": 400,
+          "reward": "Store up to 2 hours per station"
+        },
+        {
+          "level": 3,
+          "cost": 600,
+          "reward": "Store up to 2.5 hours per station"
+        },
+        {
+          "level": 4,
+          "cost": 800,
+          "reward": "Store up to 3 hours per station"
+        },
+        {
+          "level": 5,
+          "cost": 1000,
+          "reward": "Store up to 3.5 hours per station"
+        },
+        {
+          "level": 6,
+          "cost": 1200,
+          "reward": "Store up to 4 hours per station"
+        },
+        {
+          "level": 7,
+          "cost": 1400,
+          "reward": "Store up to 4.5 hours per station"
+        },
+        {
+          "level": 8,
+          "cost": 1600,
+          "reward": "Store up to 5 hours per station"
+        },
+        {
+          "level": 9,
+          "cost": 1800,
+          "reward": "Store up to 5.5 hours per station"
+        },
+        {
+          "level": 10,
+          "cost": 2000,
+          "reward": "Store up to 6 hours per station"
+        }
+      ],
+      "prerequisite": "Upgrade Chip Station level 1"
+    },
+    {
+      "id": "upgrade-chip-offline",
+      "sourceId": "UCO",
+      "name": "Upgrade Chip Station Offline Gains",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_UpgradeChipStationOffline.png",
+      "description": "Upgrade Chip Stations generate while you are offline, up to their storage capacity.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 5000,
+          "reward": "Enable offline chip generation"
+        }
+      ],
+      "prerequisite": "Upgrade Chip Station level 1"
+    },
+    {
+      "id": "fusion-combine-classes",
+      "sourceId": "FCC",
+      "name": "Fusion Combine Classes",
+      "category": "featured",
+      "icon": "assets/nova-shop/T_Icon_FusionCombine.png",
+      "description": "When all three inputs share a class, generic fusion results stay in that class. Named fusion recipes take priority and keep their defined result. Mixed-class inputs are unchanged.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 500,
+          "reward": "Keep the input class for generic same-class fusions"
+        }
+      ]
+    },
+    {
+      "id": "echo-strike-chance",
+      "sourceId": "CR_EC",
+      "name": "Echo Strike Chance",
+      "category": "featured",
+      "icon": "assets/nova-shop/echo-strike-chance.png",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 250,
+          "reward": "10% Echo Strike chance"
+        },
+        {
+          "level": 2,
+          "cost": 500,
+          "reward": "20% Echo Strike chance"
+        },
+        {
+          "level": 3,
+          "cost": 900,
+          "reward": "30% Echo Strike chance"
+        },
+        {
+          "level": 4,
+          "cost": 1450,
+          "reward": "40% Echo Strike chance"
+        },
+        {
+          "level": 5,
+          "cost": 2200,
+          "reward": "50% Echo Strike chance"
+        }
+      ],
+      "description": "Adds a chance for a delayed Echo hit on a Droid Depot or Fusion Tank. Each successive Echo has half the previous trigger chance. Maximum 50%."
+    },
+    {
+      "id": "echo-strike-amount",
+      "sourceId": "CR_EA",
+      "name": "Echo Strike Amount",
+      "category": "featured",
+      "icon": "assets/nova-shop/echo-strike-amount.png",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 150,
+          "reward": "20% of pre-crit hit amount"
+        },
+        {
+          "level": 2,
+          "cost": 350,
+          "reward": "30% of pre-crit hit amount"
+        },
+        {
+          "level": 3,
+          "cost": 550,
+          "reward": "40% of pre-crit hit amount"
+        },
+        {
+          "level": 4,
+          "cost": 750,
+          "reward": "50% of pre-crit hit amount"
+        },
+        {
+          "level": 5,
+          "cost": 950,
+          "reward": "60% of pre-crit hit amount"
+        },
+        {
+          "level": 6,
+          "cost": 1150,
+          "reward": "70% of pre-crit hit amount"
+        },
+        {
+          "level": 7,
+          "cost": 1350,
+          "reward": "80% of pre-crit hit amount"
+        },
+        {
+          "level": 8,
+          "cost": 1550,
+          "reward": "90% of pre-crit hit amount"
+        },
+        {
+          "level": 9,
+          "cost": 1750,
+          "reward": "100% of pre-crit hit amount"
+        },
+        {
+          "level": 10,
+          "cost": 1950,
+          "reward": "110% of pre-crit hit amount"
+        },
+        {
+          "level": 11,
+          "cost": 2150,
+          "reward": "120% of pre-crit hit amount"
+        },
+        {
+          "level": 12,
+          "cost": 2350,
+          "reward": "130% of pre-crit hit amount"
+        },
+        {
+          "level": 13,
+          "cost": 2550,
+          "reward": "140% of pre-crit hit amount"
+        },
+        {
+          "level": 14,
+          "cost": 2750,
+          "reward": "150% of pre-crit hit amount"
+        },
+        {
+          "level": 15,
+          "cost": 2950,
+          "reward": "160% of pre-crit hit amount"
+        },
+        {
+          "level": 16,
+          "cost": 3150,
+          "reward": "170% of pre-crit hit amount"
+        },
+        {
+          "level": 17,
+          "cost": 3350,
+          "reward": "180% of pre-crit hit amount"
+        },
+        {
+          "level": 18,
+          "cost": 3550,
+          "reward": "190% of pre-crit hit amount"
+        },
+        {
+          "level": 19,
+          "cost": 3750,
+          "reward": "200% of pre-crit hit amount"
+        },
+        {
+          "level": 20,
+          "cost": 3950,
+          "reward": "210% of pre-crit hit amount"
+        },
+        {
+          "level": 21,
+          "cost": 4150,
+          "reward": "220% of pre-crit hit amount"
+        },
+        {
+          "level": 22,
+          "cost": 4350,
+          "reward": "230% of pre-crit hit amount"
+        },
+        {
+          "level": 23,
+          "cost": 4550,
+          "reward": "240% of pre-crit hit amount"
+        },
+        {
+          "level": 24,
+          "cost": 4750,
+          "reward": "250% of pre-crit hit amount"
+        },
+        {
+          "level": 25,
+          "cost": 4950,
+          "reward": "260% of pre-crit hit amount"
+        },
+        {
+          "level": 26,
+          "cost": 5150,
+          "reward": "270% of pre-crit hit amount"
+        },
+        {
+          "level": 27,
+          "cost": 5350,
+          "reward": "280% of pre-crit hit amount"
+        },
+        {
+          "level": 28,
+          "cost": 5550,
+          "reward": "290% of pre-crit hit amount"
+        },
+        {
+          "level": 29,
+          "cost": 5750,
+          "reward": "300% of pre-crit hit amount"
+        },
+        {
+          "level": 30,
+          "cost": 5950,
+          "reward": "310% of pre-crit hit amount"
+        },
+        {
+          "level": 31,
+          "cost": 6150,
+          "reward": "320% of pre-crit hit amount"
+        },
+        {
+          "level": 32,
+          "cost": 6350,
+          "reward": "330% of pre-crit hit amount"
+        },
+        {
+          "level": 33,
+          "cost": 6550,
+          "reward": "340% of pre-crit hit amount"
+        },
+        {
+          "level": 34,
+          "cost": 6750,
+          "reward": "350% of pre-crit hit amount"
+        },
+        {
+          "level": 35,
+          "cost": 6950,
+          "reward": "360% of pre-crit hit amount"
+        },
+        {
+          "level": 36,
+          "cost": 7150,
+          "reward": "370% of pre-crit hit amount"
+        },
+        {
+          "level": 37,
+          "cost": 7350,
+          "reward": "380% of pre-crit hit amount"
+        },
+        {
+          "level": 38,
+          "cost": 7550,
+          "reward": "390% of pre-crit hit amount"
+        },
+        {
+          "level": 39,
+          "cost": 7750,
+          "reward": "400% of pre-crit hit amount"
+        },
+        {
+          "level": 40,
+          "cost": 7950,
+          "reward": "410% of pre-crit hit amount"
+        },
+        {
+          "level": 41,
+          "cost": 8150,
+          "reward": "420% of pre-crit hit amount"
+        },
+        {
+          "level": 42,
+          "cost": 8350,
+          "reward": "430% of pre-crit hit amount"
+        },
+        {
+          "level": 43,
+          "cost": 8550,
+          "reward": "440% of pre-crit hit amount"
+        },
+        {
+          "level": 44,
+          "cost": 8750,
+          "reward": "450% of pre-crit hit amount"
+        },
+        {
+          "level": 45,
+          "cost": 8950,
+          "reward": "460% of pre-crit hit amount"
+        },
+        {
+          "level": 46,
+          "cost": 9150,
+          "reward": "470% of pre-crit hit amount"
+        },
+        {
+          "level": 47,
+          "cost": 9350,
+          "reward": "480% of pre-crit hit amount"
+        },
+        {
+          "level": 48,
+          "cost": 9550,
+          "reward": "490% of pre-crit hit amount"
+        },
+        {
+          "level": 49,
+          "cost": 9750,
+          "reward": "500% of pre-crit hit amount"
+        },
+        {
+          "level": 50,
+          "cost": 9950,
+          "reward": "510% of pre-crit hit amount"
+        }
+      ],
+      "description": "Echoes start at 10% of your pre-crit pickaxe hit. Each level adds 10 percentage points. Echoes can crit once, but cannot Multi Crit.",
+      "prerequisite": "Echo Strike Chance level 1",
+      "uncapped": true,
+      "costBase": 150,
+      "costScale": 200,
+      "rewardPerLevel": 10,
+      "rewardType": "echoAmount"
+    },
+    {
+      "id": "echo-strike-cap",
+      "sourceId": "CR_ECAP",
+      "name": "Echo Strike Cap",
+      "category": "featured",
+      "icon": "assets/nova-shop/echo-strike-cap.png",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 500,
+          "reward": "Up to 2 Echoes per swing"
+        },
+        {
+          "level": 2,
+          "cost": 1000,
+          "reward": "Up to 3 Echoes per swing"
+        },
+        {
+          "level": 3,
+          "cost": 1500,
+          "reward": "Up to 4 Echoes per swing"
+        },
+        {
+          "level": 4,
+          "cost": 2000,
+          "reward": "Up to 5 Echoes per swing"
+        }
+      ],
+      "description": "Allows another Echo in each chain per level, up to five Echoes in addition to your original hit.",
+      "prerequisite": "Echo Strike Chance level 1"
+    },
+    {
+      "id": "echo-strike-charge",
+      "sourceId": "CR_ECH",
+      "name": "Echo Strike Charge",
+      "category": "featured",
+      "icon": "assets/nova-shop/echo-strike-charge.png",
+      "description": "Echo Strikes charge the depot you hit. A full charge sends a maximum-crit pickaxe hit to active Droid Depots. Does not apply to Fusion Tanks.",
+      "prerequisite": "Echo Strike Chance level 1",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 200,
+          "chargeHits": 10,
+          "reward": "Charge after 10 Echo Strikes; strike active Droid Depots"
+        },
+        {
+          "level": 2,
+          "cost": 1000,
+          "chargeHits": 7,
+          "reward": "Charge after 7 Echo Strikes; strike active Droid Depots"
+        },
+        {
+          "level": 3,
+          "cost": 2000,
+          "chargeHits": 5,
+          "reward": "Charge after 5 Echo Strikes; strike active Droid Depots"
+        },
+        {
+          "level": 4,
+          "cost": 4000,
+          "chargeHits": 3,
+          "reward": "Charge after 3 Echo Strikes; strike active Droid Depots"
+        }
+      ]
+    },
+    {
+      "id": "trait-auto-reroller",
+      "sourceId": "FRT",
+      "name": "Trait Auto Reroller",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_TraitFastRoll.png",
+      "description": "Choose a trait and minimum tier. Rolls stop when you get that trait at that tier or higher, an Iconic trait, or run out of currency.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 5000,
+          "reward": "Choose a trait and minimum tier. Rolls stop when you get that trait at that tier or higher, an Iconic trait, or run out of currency."
+        }
+      ]
+    },
+    {
+      "id": "kyber-auto-reroller",
+      "sourceId": "FRK",
+      "name": "Kyber Auto Reroller",
+      "category": "workshop",
+      "icon": "assets/nova-shop/T_Icon_KyberFastRoll.png",
+      "description": "Choose a Kyber colour. Rolls stop when you get that colour or run out of the Kyber or Nova Crystals used to roll.",
+      "levels": [
+        {
+          "level": 1,
+          "cost": 5000,
+          "reward": "Choose a Kyber colour. Rolls stop when you get that colour or run out of the Kyber or Nova Crystals used to roll."
+        }
+      ]
+    }
+  ],
+  "rebirthRewards": [
+    {
+      "rebirth": 12,
+      "novaCrystals": 11,
+      "creditMultPercent": 22,
+      "xpMultPercent": 110,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 13,
+      "novaCrystals": 16,
+      "creditMultPercent": 32,
+      "xpMultPercent": 160,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 14,
+      "novaCrystals": 22,
+      "creditMultPercent": 44,
+      "xpMultPercent": 220,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 15,
+      "novaCrystals": 29,
+      "creditMultPercent": 58,
+      "xpMultPercent": 290,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 16,
+      "novaCrystals": 37,
+      "creditMultPercent": 74,
+      "xpMultPercent": 370,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 17,
+      "novaCrystals": 46,
+      "creditMultPercent": 92,
+      "xpMultPercent": 460,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 18,
+      "novaCrystals": 56,
+      "creditMultPercent": 112,
+      "xpMultPercent": 560,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 19,
+      "novaCrystals": 67,
+      "creditMultPercent": 134,
+      "xpMultPercent": 670,
+      "regularNovaCrystals": 0
+    },
+    {
+      "rebirth": 20,
+      "novaCrystals": 79,
+      "creditMultPercent": 158,
+      "xpMultPercent": 790,
+      "regularNovaCrystals": 5
+    },
+    {
+      "rebirth": 21,
+      "novaCrystals": 92,
+      "creditMultPercent": 184,
+      "xpMultPercent": 920,
+      "regularNovaCrystals": 10
+    },
+    {
+      "rebirth": 22,
+      "novaCrystals": 106,
+      "creditMultPercent": 212,
+      "xpMultPercent": 1060,
+      "regularNovaCrystals": 15
+    },
+    {
+      "rebirth": 23,
+      "novaCrystals": 121,
+      "creditMultPercent": 242,
+      "xpMultPercent": 1210,
+      "critChancePercent": 5,
+      "regularNovaCrystals": 20
+    },
+    {
+      "rebirth": 24,
+      "novaCrystals": 137,
+      "creditMultPercent": 274,
+      "xpMultPercent": 1370,
+      "critAmountPercent": 10,
+      "regularNovaCrystals": 25
+    },
+    {
+      "rebirth": 25,
+      "novaCrystals": 154,
+      "creditMultPercent": 308,
+      "xpMultPercent": 1540,
+      "regularNovaCrystals": 40
+    },
+    {
+      "rebirth": 26,
+      "novaCrystals": 172,
+      "creditMultPercent": 344,
+      "xpMultPercent": 1720,
+      "critChancePercent": 5,
+      "regularNovaCrystals": 50
+    },
+    {
+      "rebirth": 27,
+      "novaCrystals": 191,
+      "creditMultPercent": 382,
+      "xpMultPercent": 1910,
+      "critAmountPercent": 10,
+      "regularNovaCrystals": 60
+    },
+    {
+      "rebirth": 28,
+      "novaCrystals": 211,
+      "creditMultPercent": 422,
+      "xpMultPercent": 2110,
+      "regularNovaCrystals": 70
+    },
+    {
+      "rebirth": 29,
+      "novaCrystals": 232,
+      "creditMultPercent": 464,
+      "xpMultPercent": 2320,
+      "critChancePercent": 5,
+      "regularNovaCrystals": 80
+    },
+    {
+      "rebirth": 30,
+      "novaCrystals": 254,
+      "creditMultPercent": 508,
+      "xpMultPercent": 2540,
+      "critAmountPercent": 10,
+      "regularNovaCrystals": 120
+    },
+    {
+      "rebirth": 31,
+      "novaCrystals": 277,
+      "regularNovaCrystals": 140,
+      "creditMultPercent": 554,
+      "xpMultPercent": 2770
+    },
+    {
+      "rebirth": 32,
+      "novaCrystals": 301,
+      "regularNovaCrystals": 160,
+      "creditMultPercent": 602,
+      "xpMultPercent": 3010
+    },
+    {
+      "rebirth": 33,
+      "novaCrystals": 326,
+      "regularNovaCrystals": 180,
+      "creditMultPercent": 652,
+      "xpMultPercent": 3260
+    },
+    {
+      "rebirth": 34,
+      "novaCrystals": 352,
+      "regularNovaCrystals": 200,
+      "creditMultPercent": 704,
+      "xpMultPercent": 3520
+    },
+    {
+      "rebirth": 35,
+      "novaCrystals": 379,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 758,
+      "xpMultPercent": 3790
+    },
+    {
+      "rebirth": 36,
+      "novaCrystals": 407,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 814,
+      "xpMultPercent": 4070
+    },
+    {
+      "rebirth": 37,
+      "novaCrystals": 436,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 872,
+      "xpMultPercent": 4360
+    },
+    {
+      "rebirth": 38,
+      "critAmountPercent": 15,
+      "novaCrystals": 466,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 932,
+      "xpMultPercent": 4660
+    },
+    {
+      "rebirth": 39,
+      "novaCrystals": 497,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 994,
+      "xpMultPercent": 4970
+    },
+    {
+      "rebirth": 40,
+      "critAmountPercent": 20,
+      "novaCrystals": 529,
+      "regularNovaCrystals": 300,
+      "creditMultPercent": 1058,
+      "xpMultPercent": 5290
+    },
+    {
+      "rebirth": 41,
+      "novaCrystals": 562,
+      "regularNovaCrystals": 350,
+      "creditMultPercent": 1124,
+      "xpMultPercent": 5620
+    },
+    {
+      "rebirth": 42,
+      "novaCrystals": 596,
+      "regularNovaCrystals": 350,
+      "creditMultPercent": 1192,
+      "xpMultPercent": 5960,
+      "critAmountPercent": 20
+    },
+    {
+      "rebirth": 43,
+      "novaCrystals": 631,
+      "regularNovaCrystals": 350,
+      "creditMultPercent": 1262,
+      "xpMultPercent": 6310
+    },
+    {
+      "rebirth": 44,
+      "novaCrystals": 667,
+      "regularNovaCrystals": 350,
+      "creditMultPercent": 1334,
+      "xpMultPercent": 6670,
+      "critAmountPercent": 20
+    },
+    {
+      "rebirth": 45,
+      "novaCrystals": 704,
+      "regularNovaCrystals": 400,
+      "creditMultPercent": 1408,
+      "xpMultPercent": 7040
+    },
+    {
+      "rebirth": 46,
+      "novaCrystals": 742,
+      "regularNovaCrystals": 400,
+      "creditMultPercent": 1484,
+      "xpMultPercent": 7420,
+      "critAmountPercent": 25
+    },
+    {
+      "rebirth": 47,
+      "novaCrystals": 781,
+      "regularNovaCrystals": 400,
+      "creditMultPercent": 1562,
+      "xpMultPercent": 7810
+    },
+    {
+      "rebirth": 48,
+      "novaCrystals": 821,
+      "regularNovaCrystals": 400,
+      "creditMultPercent": 1642,
+      "xpMultPercent": 8210,
+      "critAmountPercent": 25
+    },
+    {
+      "rebirth": 49,
+      "novaCrystals": 862,
+      "regularNovaCrystals": 450,
+      "creditMultPercent": 1724,
+      "xpMultPercent": 8620
+    },
+    {
+      "rebirth": 50,
+      "novaCrystals": 904,
+      "regularNovaCrystals": 500,
+      "creditMultPercent": 1808,
+      "xpMultPercent": 9040,
+      "critAmountPercent": 30,
+      "basePaint": "Elite Droidsmith"
+    }
+  ],
+  "rebirthRewardsNote": "Rebirth is the completed rank. regularNovaCrystals is paid on reaching that rank; novaCrystals is the separate Super Rebirth payout at that rank. Regular rewards and ranks 31-35 updated from player-provided reward table and in-game screenshots, 14 September 2026. Credit and XP percentages for ranks 31-35 supplied by a player, 16 September 2026. Ranks 36ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“40 added from v1.32.0 configuration; SRB bonuses use the verified 2% credits and 10% XP per Nova Crystal formulas.",
+  "pricesReviewedAt": "2026-09-26",
+  "categoriesReviewedAt": "2026-11-07"
+}

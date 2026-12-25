@@ -5,25 +5,40 @@
         "name": "CB",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "DRK-1 PROBE",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "B1 BATTLE",
         "quality": "BASE",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "RARE": [
@@ -31,61 +46,173 @@
         "name": "BAL-CORE",
         "quality": "BASE",
         "last": 2,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 2,
+        "earlier": []
       },
       {
         "name": "B1 SECURITY",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "HOV-R",
         "quality": "DIAMOND",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "2BB",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "BDX EXPLORER",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "A-LT",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 36,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 36
+          }
+        ]
       },
       {
         "name": "ARG",
         "quality": "DIAMOND",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 6,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       },
       {
         "name": "B-U4D",
         "quality": "DIAMOND",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          },
+          {
+            "last": 7,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 7
+          }
+        ]
       },
       {
         "name": "R9",
         "quality": "DIAMOND",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 5,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 5,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "SENATE HOVERCAM",
         "quality": "BASE",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "EPIC": [
@@ -93,151 +220,392 @@
         "name": "LO",
         "quality": "RAINBOW",
         "last": 10,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 10,
+        "earlier": [
+          {
+            "last": 8,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 8
+          }
+        ]
       },
       {
         "name": "AMP WALKER",
         "quality": "BESKAR",
         "last": 22,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 22,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 11
+          }
+        ]
       },
       {
         "name": "ORB-WALKER",
         "quality": "GALACTIC",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "OPTI-POD",
         "quality": "GALACTIC",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 6,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 9,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 9
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "R6",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
+      },
+      {
+        "name": "ARM-CORE",
+        "quality": "STELLAR",
+        "last": 43,
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "HAUL-R",
         "quality": "KYBER_PURPLE",
         "last": 45,
-        "fusion_last": null
-      },
-      {
-        "name": "ARM-CORE",
-        "quality": "KYBER_BLUE",
-        "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 10
+          }
+        ]
       },
       {
         "name": "B2 HEAVY",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "BASE",
+            "fusion_last": 43,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "STRIKE-ORB",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 10
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER_BLUE",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 44,
+            "quality": "KYBER_BLUE",
+            "fusion_last": null,
+            "direct_last": 44
+          }
+        ]
       },
       {
         "name": "BI-BIT",
         "quality": "KYBER_BLUE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "UTIL-TEC",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 8,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 8
+          }
+        ]
       },
       {
         "name": "SEN-TRI",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 31,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 31
+          },
+          {
+            "last": 41,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 41
+          }
+        ]
       },
       {
         "name": "MPH",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 46,
+            "quality": "KYBER_PURPLE",
+            "fusion_last": null,
+            "direct_last": 46
+          }
+        ]
       },
       {
         "name": "STRD-3",
-        "quality": "KYBER_PURPLE",
+        "quality": "KYBER_BLUE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "TRAK-R",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "R2",
         "quality": "KYBER",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "B2 SUPER",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "OPT-AR",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "BB",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 7,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 7
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 33,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 33
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          },
+          {
+            "last": 45,
+            "quality": "KYBER",
+            "fusion_last": 45,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 43
+          }
+        ]
       },
       {
         "name": "N-UL",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "LEGENDARY": [
@@ -245,85 +613,368 @@
         "name": "OPTI-STRK",
         "quality": "BESKAR",
         "last": 23,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 23,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          }
+        ]
       },
       {
         "name": "MECHA-DROID",
         "quality": "GALACTIC",
         "last": 29,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 29,
+        "earlier": [
+          {
+            "last": 12,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 17,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          }
+        ]
       },
       {
         "name": "MONO-WLKR",
         "quality": "GALACTIC",
         "last": 29,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 29,
+        "earlier": [
+          {
+            "last": 12,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 16,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "B2-RP",
         "quality": "GALACTIC",
         "last": 30,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 17,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 25,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "CYCLO-GRAV",
         "quality": "GALACTIC",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 17,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "PROTO-ROLLER",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 16,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 31,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
+      },
+      {
+        "name": "HV-EE",
+        "quality": "STELLAR",
+        "last": 42,
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "PLNK",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "R7",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "FUS-3",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "BB9",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          },
+          {
+            "last": 42,
+            "quality": "KYBER",
+            "fusion_last": 42,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "PZ",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "RO-TOR",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
-      },
-      {
-        "name": "HV-EE",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "BASE",
+            "fusion_last": 42,
+            "direct_last": null
+          }
+        ]
       }
     ],
     "MYTHIC": [
@@ -331,91 +982,238 @@
         "name": "MO-TRAK",
         "quality": "RAINBOW",
         "last": 28,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "LOADLIFTER",
         "quality": "GALACTIC",
         "last": 30,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "KX",
         "quality": "BESKAR",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 27
+          }
+        ]
       },
       {
         "name": "RIC",
         "quality": "BESKAR",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": []
       },
       {
         "name": "IG",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "DRFT-R",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 28,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "CYCLENS",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 30
+          },
+          {
+            "last": 34,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "SNOW MOUSE",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "SKM-MR",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "TDA",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "ECG",
         "quality": "KYBER_BLUE",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "LEP",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
+      },
+      {
+        "name": "SRV-O",
+        "quality": "STELLAR",
+        "last": 45,
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "TRI-TEK",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          }
+        ]
       },
       {
         "name": "RIC-1200",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": 45
-      },
-      {
-        "name": "SRV-O",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "fusion_last": 45,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 45,
+            "quality": "RAINBOW",
+            "fusion_last": 45,
+            "direct_last": 26
+          }
+        ]
       }
     ]
   },
@@ -425,31 +1223,48 @@
         "name": "ID10",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "MOUSE",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "GONK",
         "quality": "BASE",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "B1 BATTLE",
         "quality": "BASE",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "RARE": [
@@ -457,67 +1272,182 @@
         "name": "2BB",
         "quality": "DIAMOND",
         "last": 6,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 6,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "ROLL-R",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "BDX EXPLORER",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "NAV-EX",
         "quality": "RAINBOW",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "VECT-ARM",
         "quality": "RAINBOW",
         "last": 10,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 10,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "BAL-CORE",
         "quality": "RAINBOW",
         "last": 11,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 11,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       },
       {
         "name": "R4",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          },
+          {
+            "last": 8,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 8
+          }
+        ]
       },
       {
         "name": "B1 SECURITY",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": []
       },
       {
         "name": "R9",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 36,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 36
+          }
+        ]
       },
       {
         "name": "A-LT",
         "quality": "BASE",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "SENATE HOVERCAM",
         "quality": "BASE",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 2,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       }
     ],
     "EPIC": [
@@ -525,157 +1455,438 @@
         "name": "AMP WALKER",
         "quality": "RAINBOW",
         "last": 16,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 16,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "STRIKE-ORB",
         "quality": "BESKAR",
         "last": 22,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 22,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          },
+          {
+            "last": 11,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 15,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 15
+          }
+        ]
       },
       {
         "name": "R6",
         "quality": "STELLAR",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "ORB-WALKER",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 12,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 12
+          }
+        ]
       },
       {
         "name": "LO",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "TRAK-R",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": []
       },
       {
         "name": "B2 HEAVY",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 14,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "LOM",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "R2",
         "quality": "STELLAR",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 7,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 7
+          },
+          {
+            "last": 10,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 33,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "B2 SUPER",
         "quality": "KYBER",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 8,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 8
+          },
+          {
+            "last": 10,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 13,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 31,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 31
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER_BLUE",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 41,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 41
+          }
+        ]
       },
       {
         "name": "OPT-AR",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "SEN-TRI",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 42,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 42
+          }
+        ]
       },
       {
         "name": "BI-BIT",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "KT",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "HAUL-R",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "GALACTIC",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 6,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 8,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 8
+          },
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "BB",
         "quality": "KYBER",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 43
+          }
+        ]
+      },
+      {
+        "name": "N-UL",
+        "quality": "KYBER_BLUE",
+        "last": 47,
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "BASE",
+            "fusion_last": 42,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "OPTI-POD",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 17
+          }
+        ]
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          },
+          {
+            "last": 47,
+            "quality": "GALACTIC",
+            "fusion_last": 47,
+            "direct_last": 32
+          }
+        ]
       },
       {
-        "name": "N-UL",
-        "quality": "KYBER_YELLOW",
+        "name": "STRD-3",
+        "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "UTIL-TEC",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
-      },
-      {
-        "name": "STRD-3",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 18,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 18
+          }
+        ]
       },
       {
         "name": "MPH",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 48,
+            "quality": "BASE",
+            "fusion_last": 48,
+            "direct_last": null
+          },
+          {
+            "last": 49,
+            "quality": "BASE",
+            "fusion_last": 49,
+            "direct_last": null
+          }
+        ]
       }
     ],
     "LEGENDARY": [
@@ -683,79 +1894,293 @@
         "name": "PROTO-ROLLER",
         "quality": "BESKAR",
         "last": 22,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 22,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          }
+        ]
       },
       {
         "name": "MONO-WLKR",
         "quality": "BESKAR",
         "last": 25,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 25,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          }
+        ]
       },
       {
         "name": "OPTI-STRK",
         "quality": "GALACTIC",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "R7",
         "quality": "STELLAR",
         "last": 35,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 17,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "B2-RP",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 16,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       },
       {
         "name": "MECHA-DROID",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          }
+        ]
       },
       {
         "name": "CYCLO-GRAV",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
+      },
+      {
+        "name": "QIK-BIT",
+        "quality": "STELLAR",
+        "last": 42,
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "PLNK",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "PZ",
         "quality": "BASE",
         "last": 46,
-        "fusion_last": 46
-      },
-      {
-        "name": "QIK-BIT",
-        "quality": "KYBER_PURPLE",
-        "last": 48,
-        "fusion_last": null
+        "fusion_last": 46,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "BB9",
         "quality": "BESKAR",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 23,
+        "earlier": [
+          {
+            "last": 12,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 42,
+            "quality": "BESKAR",
+            "fusion_last": 42,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "RO-TOR",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "MYTHIC": [
@@ -763,97 +2188,260 @@
         "name": "SNOW MOUSE",
         "quality": "RAINBOW",
         "last": 28,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "TRI-TEK",
         "quality": "BESKAR",
         "last": 28,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "DRFT-R",
         "quality": "STELLAR",
         "last": 35,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "LEP",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 32,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "KX",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 30
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "X-ONK",
-        "quality": "KYBER",
+        "quality": "GALACTIC",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "LOADLIFTER",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "CYCLENS",
         "quality": "KYBER_PURPLE",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "LOW-MO",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "RIC",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 34,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 34
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "ECG",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "KL-NK",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "RIC-1200",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "MO-TRAK",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          }
+        ]
       },
       {
         "name": "IG",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "AX-L",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "quality": "KYBER_BLUE",
+        "last": 48,
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       }
     ]
   },
@@ -863,49 +2451,112 @@
         "name": "MOUSE",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "R8",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "B1 BATTLE",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "R3",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "R5",
         "quality": "RAINBOW",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       },
       {
         "name": "GONK",
         "quality": "BASE",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "CB",
         "quality": "BASE",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "RARE": [
@@ -913,61 +2564,173 @@
         "name": "R9",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "2BB",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "B1 SECURITY",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "R4",
         "quality": "RAINBOW",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       },
       {
         "name": "BAL-CORE",
         "quality": "RAINBOW",
         "last": 12,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 12,
+        "earlier": []
       },
       {
         "name": "ARG",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": []
       },
       {
         "name": "BDX EXPLORER",
         "quality": "RAINBOW",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 9,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "SENATE HOVERCAM",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          },
+          {
+            "last": 10,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 36,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 36
+          }
+        ]
       },
       {
         "name": "B-U4D",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 36,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 36
+          }
+        ]
       },
       {
         "name": "A-LT",
         "quality": "BASE",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": null,
+        "earlier": [
+          {
+            "last": 48,
+            "quality": "BASE",
+            "fusion_last": 48,
+            "direct_last": null
+          }
+        ]
       }
     ],
     "EPIC": [
@@ -975,139 +2738,351 @@
         "name": "B2 HEAVY",
         "quality": "STELLAR",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 14,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "TRAK-R",
         "quality": "STELLAR",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          }
+        ]
       },
       {
         "name": "B2 SUPER",
         "quality": "STELLAR",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 13,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "UTIL-TEC",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 18,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 18
+          }
+        ]
       },
       {
         "name": "STRIKE-ORB",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 15,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 15
+          }
+        ]
       },
       {
         "name": "AMP WALKER",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 16
+          }
+        ]
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          }
+        ]
       },
       {
         "name": "HAUL-R",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": []
       },
       {
         "name": "SEN-TRI",
         "quality": "STELLAR",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "LO",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
+      },
+      {
+        "name": "STRD-3",
+        "quality": "STELLAR",
+        "last": 42,
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "GALACTIC",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "R6",
         "quality": "KYBER",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 42,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 42
+          }
+        ]
       },
       {
         "name": "SCRP-R",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "OPTI-POD",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
-      },
-      {
-        "name": "STRD-3",
-        "quality": "KYBER_BLUE",
-        "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 43
+          }
+        ]
       },
       {
         "name": "MPH",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "BASE",
+            "fusion_last": 42,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "R2",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 45,
+            "quality": "KYBER_PURPLE",
+            "fusion_last": null,
+            "direct_last": 45
+          }
+        ]
       },
       {
         "name": "KT",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "ORB-WALKER",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "BB",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       }
     ],
     "LEGENDARY": [
@@ -1115,85 +3090,314 @@
         "name": "CYCLO-GRAV",
         "quality": "BESKAR",
         "last": 23,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 23,
+        "earlier": [
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          }
+        ]
       },
       {
         "name": "MECHA-DROID",
         "quality": "GALACTIC",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "PROTO-ROLLER",
         "quality": "STELLAR",
         "last": 35,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 25,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "OPTI-STRK",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "MONO-WLKR",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "R7",
         "quality": "GALACTIC",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 17,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          },
+          {
+            "last": 41,
+            "quality": "GALACTIC",
+            "fusion_last": 41,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "FUS-3",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "B2-RP",
         "quality": "BESKAR",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 24,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 16,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "ORB-XL",
-        "quality": "KYBER_PURPLE",
+        "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "PLNK",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "PZ",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "BB9",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 15,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER_BLUE",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "KYBER_BLUE",
+            "fusion_last": null,
+            "direct_last": 43
+          }
+        ]
       },
       {
         "name": "HV-EE",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "MYTHIC": [
@@ -1201,109 +3405,294 @@
         "name": "DRFT-R",
         "quality": "GALACTIC",
         "last": 30,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          }
+        ]
       },
       {
         "name": "LEP",
         "quality": "GALACTIC",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "MO-TRAK",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 28,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 32,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "TRI-TEK",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "AXI-POD",
-        "quality": "STELLAR",
+        "quality": "GALACTIC",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "TDA",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "RIC-1200",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "SRV-O",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "RIC",
         "quality": "STELLAR",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 28,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 41,
+            "quality": "STELLAR",
+            "fusion_last": 41,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "SNOW MOUSE",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "IG",
         "quality": "KYBER",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "CYCLENS",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
+      },
+      {
+        "name": "RIV-3T",
+        "quality": "KYBER_BLUE",
+        "last": 47,
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
+      },
+      {
+        "name": "MO-TRO",
+        "quality": "KYBER_BLUE",
+        "last": 48,
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "LOADLIFTER",
         "quality": "GALACTIC",
         "last": 49,
-        "fusion_last": 49
-      },
-      {
-        "name": "MO-TRO",
-        "quality": "KYBER_YELLOW",
-        "last": 49,
-        "fusion_last": null
+        "fusion_last": 49,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "ECG",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 48,
+            "quality": "BASE",
+            "fusion_last": 48,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "LOW-MO",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "KX",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": 47
-      },
-      {
-        "name": "RIV-3T",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "fusion_last": 47,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 47,
+            "quality": "STELLAR",
+            "fusion_last": 47,
+            "direct_last": 35
+          }
+        ]
       }
     ]
   },
@@ -1313,55 +3702,133 @@
         "name": "DRK-1 PROBE",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "R8",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "B1 BATTLE",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "R3",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "ID10",
         "quality": "BASE",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "R5",
         "quality": "RAINBOW",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 9,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "CB",
         "quality": "BASE",
         "last": 42,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "GONK",
         "quality": "BASE",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": null,
+        "earlier": [
+          {
+            "last": 44,
+            "quality": "BASE",
+            "fusion_last": 44,
+            "direct_last": null
+          }
+        ]
       }
     ],
     "RARE": [
@@ -1369,61 +3836,173 @@
         "name": "2BB",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "B1 SECURITY",
         "quality": "RAINBOW",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "R4",
         "quality": "RAINBOW",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       },
       {
         "name": "SENATE HOVERCAM",
         "quality": "RAINBOW",
         "last": 10,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 10,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "BAL-CORE",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 12,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "NAV-EX",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": []
       },
       {
         "name": "VECT-ARM",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": []
       },
       {
         "name": "BDX EXPLORER",
         "quality": "RAINBOW",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 9,
+        "earlier": [
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 9,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "R9",
         "quality": "DIAMOND",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 7,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 7
+          }
+        ]
       },
       {
         "name": "A-LT",
         "quality": "BASE",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": null,
+        "earlier": [
+          {
+            "last": 46,
+            "quality": "BASE",
+            "fusion_last": 46,
+            "direct_last": null
+          }
+        ]
       }
     ],
     "EPIC": [
@@ -1431,139 +4010,367 @@
         "name": "B2 SUPER",
         "quality": "BESKAR",
         "last": 22,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 22,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 13,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 15
+          }
+        ]
       },
       {
         "name": "TRAK-R",
         "quality": "STELLAR",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "B2 HEAVY",
         "quality": "STELLAR",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 15,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 15
+          }
+        ]
       },
       {
         "name": "OPTI-POD",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": []
       },
       {
         "name": "SEN-TRI",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": []
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "UTIL-TEC",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 16,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 16
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "ORB-WALKER",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "LO",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
+      },
+      {
+        "name": "SCRP-R",
+        "quality": "KYBER",
+        "last": 44,
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "BB",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "AMP WALKER",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "R6",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": 44
-      },
-      {
-        "name": "SCRP-R",
-        "quality": "KYBER_BLUE",
-        "last": 46,
-        "fusion_last": null
+        "fusion_last": 44,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          },
+          {
+            "last": 44,
+            "quality": "GALACTIC",
+            "fusion_last": 44,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "MPH",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "R2",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 47,
+            "quality": "KYBER_PURPLE",
+            "fusion_last": null,
+            "direct_last": 47
+          }
+        ]
       },
       {
         "name": "BI-BIT",
-        "quality": "KYBER_PURPLE",
+        "quality": "KYBER_BLUE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "KT",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "BASE",
+            "fusion_last": 43,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "HAUL-R",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "STRIKE-ORB",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       }
     ],
     "LEGENDARY": [
@@ -1571,79 +4378,281 @@
         "name": "MECHA-DROID",
         "quality": "BESKAR",
         "last": 24,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 24,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          }
+        ]
       },
       {
         "name": "OPTI-STRK",
         "quality": "GALACTIC",
         "last": 28,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 25,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "MONO-WLKR",
         "quality": "GALACTIC",
         "last": 30,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "CYCLO-GRAV",
         "quality": "BESKAR",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "BB9",
         "quality": "GALACTIC",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "PROTO-ROLLER",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "PZ",
         "quality": "STELLAR",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "ORB-XL",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "B2-RP",
         "quality": "KYBER",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 15,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          },
+          {
+            "last": 42,
+            "quality": "KYBER",
+            "fusion_last": 42,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "PLNK",
         "quality": "KYBER_BLUE",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
+      },
+      {
+        "name": "TOR-Q",
+        "quality": "STELLAR",
+        "last": 43,
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "R7",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER_PURPLE",
         "last": 45,
-        "fusion_last": null
-      },
-      {
-        "name": "TOR-Q",
-        "quality": "KYBER_YELLOW",
-        "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       }
     ],
     "MYTHIC": [
@@ -1651,115 +4660,291 @@
         "name": "TRI-TEK",
         "quality": "BESKAR",
         "last": 31,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 31,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "IG",
         "quality": "GALACTIC",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 28,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "MO-TRAK",
         "quality": "GALACTIC",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 26,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "LEP",
         "quality": "STELLAR",
         "last": 35,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "DRFT-R",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "CYCLENS",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
+      },
+      {
+        "name": "LUG-G",
+        "quality": "GALACTIC",
+        "last": 41,
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "RIC",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 43,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 43
+          }
+        ]
       },
       {
         "name": "AXI-POD",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "ECG",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 44,
+            "quality": "KYBER_BLUE",
+            "fusion_last": null,
+            "direct_last": 44
+          }
+        ]
       },
       {
         "name": "MO-TRO",
-        "quality": "KYBER_BLUE",
+        "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "KX",
         "quality": "KYBER",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 28,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "X-ONK",
         "quality": "KYBER_BLUE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "RIC-1200",
         "quality": "GALACTIC",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "SRV-O",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "TDA",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "LOADLIFTER",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 41,
+            "quality": "STELLAR",
+            "fusion_last": 41,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "SNOW MOUSE",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
-      },
-      {
-        "name": "LUG-G",
-        "quality": "KYBER_YELLOW",
-        "last": 50,
-        "fusion_last": null
+        "fusion_last": 50,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "SKM-MR",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ]
   },
@@ -1769,61 +4954,129 @@
         "name": "R3",
         "quality": "GOLD",
         "last": 5,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 5,
+        "earlier": []
       },
       {
         "name": "R8",
         "quality": "DIAMOND",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": []
       },
       {
         "name": "IMPERIAL PROBE",
         "quality": "BESKAR",
         "last": 10,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 10,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "MOUSE",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "B1 BATTLE",
         "quality": "DIAMOND",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 8,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 8
+          }
+        ]
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "ID10",
         "quality": "BASE",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "R5",
         "quality": "DIAMOND",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 7,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 7
+          }
+        ]
       },
       {
         "name": "GONK",
         "quality": "BASE",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 1,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          }
+        ]
       },
       {
         "name": "CB",
         "quality": "BASE",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "RARE": [
@@ -1831,73 +5084,144 @@
         "name": "VECT-ARM",
         "quality": "BASE",
         "last": 3,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 3,
+        "earlier": []
       },
       {
         "name": "B1 SECURITY",
         "quality": "GOLD",
         "last": 4,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 4,
+        "earlier": []
       },
       {
         "name": "R9",
         "quality": "GOLD",
         "last": 4,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 4,
+        "earlier": []
       },
       {
         "name": "R4",
         "quality": "GOLD",
         "last": 5,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 5,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "2BB",
         "quality": "DIAMOND",
         "last": 6,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 6,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "NAV-EX",
         "quality": "RAINBOW",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": []
       },
       {
         "name": "BAL-CORE",
         "quality": "RAINBOW",
         "last": 12,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 12,
+        "earlier": [
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          }
+        ]
       },
       {
         "name": "ROLL-R",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 7,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 7
+          }
+        ]
       },
       {
         "name": "HOV-R",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": []
       },
       {
         "name": "A-LT",
         "quality": "BASE",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "ARG",
         "quality": "BASE",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "BDX EXPLORER",
         "quality": "DIAMOND",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 6,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 3
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          }
+        ]
       }
     ],
     "EPIC": [
@@ -1905,151 +5229,435 @@
         "name": "B2 SUPER",
         "quality": "DIAMOND",
         "last": 15,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 15,
+        "earlier": [
+          {
+            "last": 8,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 8
+          },
+          {
+            "last": 11,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 13,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 13
+          }
+        ]
       },
       {
         "name": "STRIKE-ORB",
         "quality": "BESKAR",
         "last": 21,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 21,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          }
+        ]
       },
       {
         "name": "UTIL-TEC",
         "quality": "STELLAR",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 14,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "HAUL-R",
         "quality": "STELLAR",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       },
       {
         "name": "R2",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 7,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 7
+          },
+          {
+            "last": 13,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 13
+          }
+        ]
       },
       {
         "name": "TRAK-R",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "LO",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "BB",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "MPH",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
+      },
+      {
+        "name": "N-UL",
+        "quality": "STELLAR",
+        "last": 42,
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "ORB-WALKER",
         "quality": "KYBER",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 44,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "BASE",
+            "fusion_last": 42,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "R6",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "SEN-TRI",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": null
-      },
-      {
-        "name": "N-UL",
-        "quality": "KYBER_PURPLE",
-        "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          }
+        ]
       },
       {
         "name": "SCRP-R",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "DIAMOND",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 14,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 14,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 45,
+            "quality": "DIAMOND",
+            "fusion_last": 45,
+            "direct_last": 14
+          }
+        ]
       },
       {
         "name": "OPTI-POD",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 41,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 41
+          }
+        ]
       },
       {
         "name": "LOM",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "B2 HEAVY",
         "quality": "DIAMOND",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 15,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 13,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 15
+          }
+        ]
       },
       {
         "name": "ARM-CORE",
         "quality": "KYBER_BLUE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "AMP WALKER",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          },
+          {
+            "last": 31,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 6,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 42,
+            "quality": "BESKAR",
+            "fusion_last": 42,
+            "direct_last": 22
+          },
+          {
+            "last": 45,
+            "quality": "KYBER_PURPLE",
+            "fusion_last": 42,
+            "direct_last": 45
+          }
+        ]
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "KT",
         "quality": "KYBER",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 42,
+        "earlier": [
+          {
+            "last": 42,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 42
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "LEGENDARY": [
@@ -2057,91 +5665,308 @@
         "name": "PROTO-ROLLER",
         "quality": "GOLD",
         "last": 16,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 16,
+        "earlier": []
       },
       {
         "name": "MECHA-DROID",
         "quality": "KYBER",
         "last": 38,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 25,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "CYCLO-GRAV",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "OPTI-STRK",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 31,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       },
       {
         "name": "RO-TOR",
         "quality": "GALACTIC",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "PZ",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "BB9",
         "quality": "GALACTIC",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 41,
+            "quality": "GALACTIC",
+            "fusion_last": 41,
+            "direct_last": 28
+          }
+        ]
       },
       {
         "name": "QIK-BIT",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "R7",
         "quality": "GALACTIC",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "MONO-WLKR",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          }
+        ]
       },
       {
         "name": "ORB-XL",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "PLNK",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "B2-RP",
         "quality": "BESKAR",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 23,
+        "earlier": [
+          {
+            "last": 15,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 49,
+            "quality": "BESKAR",
+            "fusion_last": 49,
+            "direct_last": 23
+          }
+        ]
       },
       {
         "name": "TOR-Q",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "MYTHIC": [
@@ -2149,91 +5974,245 @@
         "name": "CYCLENS",
         "quality": "GALACTIC",
         "last": 30,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          }
+        ]
       },
       {
         "name": "TRI-TEK",
         "quality": "GALACTIC",
         "last": 33,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 33,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "IG",
         "quality": "GALACTIC",
         "last": 34,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          }
+        ]
       },
       {
         "name": "MO-TRAK",
         "quality": "STELLAR",
         "last": 35,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 35,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 28,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 28
+          }
+        ]
       },
       {
         "name": "LEP",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "RIC-1200",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "ECG",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "KX",
         "quality": "KYBER_BLUE",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "LOW-MO",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "LOADLIFTER",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          },
+          {
+            "last": 43,
+            "quality": "KYBER",
+            "fusion_last": 43,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "LUG-G",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "DRFT-R",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 32,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 32
+          }
+        ]
       },
       {
         "name": "RIC",
         "quality": "KYBER",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 28,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "AXI-POD",
         "quality": "KYBER_BLUE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "SNOW MOUSE",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       }
     ]
   },
@@ -2243,37 +6222,80 @@
         "name": "ID10",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "MOUSE",
         "quality": "BASE",
         "last": 1,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 1,
+        "earlier": []
       },
       {
         "name": "PIT",
         "quality": "BASE",
         "last": 2,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 2,
+        "earlier": []
       },
       {
         "name": "R3",
         "quality": "BASE",
         "last": 3,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 3,
+        "earlier": []
       },
       {
         "name": "R5",
         "quality": "GOLD",
         "last": 5,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 5,
+        "earlier": []
       },
       {
         "name": "GONK",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 1,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 1
+          },
+          {
+            "last": 5,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 5
+          },
+          {
+            "last": 9,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 9
+          },
+          {
+            "last": 12,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          }
+        ]
       }
     ],
     "RARE": [
@@ -2281,67 +6303,156 @@
         "name": "VECT-ARM",
         "quality": "GOLD",
         "last": 5,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 5,
+        "earlier": []
       },
       {
         "name": "2BB",
         "quality": "DIAMOND",
         "last": 6,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 6,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          }
+        ]
       },
       {
         "name": "R4",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "R9",
         "quality": "DIAMOND",
         "last": 7,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 7,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "B1 SECURITY",
         "quality": "DIAMOND",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": [
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          }
+        ]
       },
       {
         "name": "NAV-EX",
         "quality": "DIAMOND",
         "last": 8,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 8,
+        "earlier": []
       },
       {
         "name": "EG-58",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 2,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 2
+          },
+          {
+            "last": 4,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 4
+          },
+          {
+            "last": 6,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       },
       {
         "name": "ROLL-R",
         "quality": "KYBER",
         "last": 36,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 36,
+        "earlier": [
+          {
+            "last": 3,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 3
+          }
+        ]
       },
       {
         "name": "A-LT",
         "quality": "BASE",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": null,
+        "earlier": [
+          {
+            "last": 41,
+            "quality": "BASE",
+            "fusion_last": 41,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "ARG",
         "quality": "BASE",
         "last": 48,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": null,
+        "earlier": []
       },
       {
         "name": "B-U4D",
         "quality": "BASE",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": null,
+        "earlier": []
       }
     ],
     "EPIC": [
@@ -2349,145 +6460,430 @@
         "name": "STRIKE-ORB",
         "quality": "GOLD",
         "last": 9,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 9,
+        "earlier": []
       },
       {
         "name": "AMP WALKER",
         "quality": "BASE",
         "last": 10,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 10,
+        "earlier": []
       },
       {
         "name": "TRAK-R",
         "quality": "GALACTIC",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          }
+        ]
       },
       {
         "name": "EGL",
         "quality": "KYBER",
         "last": 37,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 6,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 6
+          },
+          {
+            "last": 9,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 9
+          },
+          {
+            "last": 14,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 17,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 31,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 31
+          }
+        ]
       },
       {
         "name": "B1 HEAVY",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "BB",
         "quality": "STELLAR",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "MPH",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": 42
+        "fusion_last": 42,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 8,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 8
+          },
+          {
+            "last": 13,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "HAUL-R",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 21,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 21
+          },
+          {
+            "last": 34,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 34
+          }
+        ]
       },
       {
         "name": "OPTI-POD",
         "quality": "KYBER_BLUE",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "SEN-TRI",
         "quality": "KYBER",
         "last": 43,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "B2 SUPER",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 14,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "R2",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": 44
+        "fusion_last": 44,
+        "direct_last": 37,
+        "earlier": [
+          {
+            "last": 11,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 11
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 37,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 37
+          }
+        ]
       },
       {
         "name": "OPT-AR",
         "quality": "KYBER",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "UTIL-TEC",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "R6",
         "quality": "KYBER_BLUE",
         "last": 45,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "KT",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 7,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 7
+          },
+          {
+            "last": 13,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 15,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 18,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 33,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 33
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "ORB-WALKER",
         "quality": "KYBER_PURPLE",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "LNG-SHOT",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
+      },
+      {
+        "name": "ARM-CORE",
+        "quality": "KYBER_BLUE",
+        "last": 48,
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "LO",
         "quality": "KYBER_YELLOW",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       },
       {
         "name": "GROUNDMECH",
         "quality": "BESKAR",
         "last": 49,
-        "fusion_last": 49
-      },
-      {
-        "name": "ARM-CORE",
-        "quality": "KYBER_YELLOW",
-        "last": 49,
-        "fusion_last": null
+        "fusion_last": 49,
+        "direct_last": 22,
+        "earlier": [
+          {
+            "last": 10,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 10
+          },
+          {
+            "last": 12,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 12
+          },
+          {
+            "last": 22,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 22
+          }
+        ]
       },
       {
         "name": "B2 HEAVY",
         "quality": "KYBER_YELLOW",
         "last": 49,
-        "fusion_last": 48
+        "fusion_last": 48,
+        "direct_last": 49,
+        "earlier": [
+          {
+            "last": 48,
+            "quality": "BASE",
+            "fusion_last": 48,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "GUNRUNNER",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "LOM",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "LEGENDARY": [
@@ -2495,79 +6891,275 @@
         "name": "MECHA-DROID",
         "quality": "RAINBOW",
         "last": 20,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 20,
+        "earlier": [
+          {
+            "last": 17,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 17
+          }
+        ]
       },
       {
         "name": "PROTO-ROLLER",
         "quality": "BESKAR",
         "last": 24,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 24,
+        "earlier": [
+          {
+            "last": 13,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 13
+          },
+          {
+            "last": 19,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 19
+          }
+        ]
       },
       {
         "name": "CYCLO-GRAV",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "PLNK",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 18,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 18
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 24,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 29,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          }
+        ]
       },
       {
         "name": "B2-RP",
         "quality": "GALACTIC",
         "last": 46,
-        "fusion_last": 46
+        "fusion_last": 46,
+        "direct_last": 30,
+        "earlier": [
+          {
+            "last": 14,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 14
+          },
+          {
+            "last": 20,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 20
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "TOR-Q",
         "quality": "KYBER",
         "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 46,
+        "earlier": []
       },
       {
         "name": "JO9-4MN",
         "quality": "KYBER",
         "last": 47,
-        "fusion_last": 47
+        "fusion_last": 47,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 15,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 15
+          },
+          {
+            "last": 17,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 17
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 39,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 39
+          }
+        ]
       },
       {
         "name": "HV-EE",
         "quality": "KYBER_BLUE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": []
       },
       {
         "name": "BB9",
         "quality": "GALACTIC",
         "last": 49,
-        "fusion_last": 49
+        "fusion_last": 49,
+        "direct_last": 28,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 23,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 23
+          },
+          {
+            "last": 28,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 28
+          },
+          {
+            "last": 47,
+            "quality": "GALACTIC",
+            "fusion_last": 47,
+            "direct_last": 28
+          }
+        ]
       },
       {
         "name": "QIK-BIT",
         "quality": "KYBER_PURPLE",
         "last": 49,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 49,
+        "earlier": []
       },
       {
         "name": "R7",
         "quality": "BESKAR",
         "last": 50,
-        "fusion_last": 50
+        "fusion_last": 50,
+        "direct_last": 25,
+        "earlier": [
+          {
+            "last": 16,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 16
+          },
+          {
+            "last": 19,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 19
+          },
+          {
+            "last": 25,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "FUS-3",
         "quality": "KYBER_PURPLE",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       },
       {
         "name": "OPTI-STRK",
         "quality": "KYBER_YELLOW",
         "last": 50,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 50,
+        "earlier": []
       }
     ],
     "MYTHIC": [
@@ -2575,103 +7167,266 @@
         "name": "MO-TRAK",
         "quality": "GOLD",
         "last": 26,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 26,
+        "earlier": []
       },
       {
         "name": "CYCLENS",
         "quality": "BESKAR",
         "last": 32,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 32,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          }
+        ]
       },
       {
         "name": "TRI-TEK",
         "quality": "KYBER",
         "last": 39,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 39,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 33,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 33
+          }
+        ]
       },
       {
         "name": "DRFT-R",
         "quality": "KYBER",
         "last": 40,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 26,
+            "quality": "DIAMOND",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 30,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 30
+          }
+        ]
       },
       {
         "name": "ECG",
         "quality": "KYBER",
         "last": 41,
-        "fusion_last": 41
+        "fusion_last": 41,
+        "direct_last": 40,
+        "earlier": [
+          {
+            "last": 24,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 24
+          },
+          {
+            "last": 26,
+            "quality": "GOLD",
+            "fusion_last": null,
+            "direct_last": 26
+          },
+          {
+            "last": 32,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 32
+          },
+          {
+            "last": 35,
+            "quality": "STELLAR",
+            "fusion_last": null,
+            "direct_last": 35
+          },
+          {
+            "last": 40,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 40
+          }
+        ]
       },
       {
         "name": "MO-TRO",
-        "quality": "KYBER",
+        "quality": "GALACTIC",
         "last": 41,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 41,
+        "earlier": []
       },
       {
         "name": "AX-L",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "TDA",
         "quality": "KYBER",
         "last": 42,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 42,
+        "earlier": []
       },
       {
         "name": "IG",
         "quality": "GALACTIC",
         "last": 43,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 34,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          },
+          {
+            "last": 29,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 29
+          },
+          {
+            "last": 34,
+            "quality": "GALACTIC",
+            "fusion_last": null,
+            "direct_last": 34
+          },
+          {
+            "last": 42,
+            "quality": "GALACTIC",
+            "fusion_last": 42,
+            "direct_last": 34
+          }
+        ]
+      },
+      {
+        "name": "RIV-3T",
+        "quality": "STELLAR",
+        "last": 43,
+        "fusion_last": null,
+        "direct_last": 43,
+        "earlier": []
       },
       {
         "name": "RIC-1200",
         "quality": "KYBER_BLUE",
         "last": 44,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 44,
+        "earlier": []
       },
       {
         "name": "SNOW MOUSE",
         "quality": "KYBER",
         "last": 45,
-        "fusion_last": 45
+        "fusion_last": 45,
+        "direct_last": 38,
+        "earlier": [
+          {
+            "last": 27,
+            "quality": "RAINBOW",
+            "fusion_last": null,
+            "direct_last": 27
+          },
+          {
+            "last": 31,
+            "quality": "BESKAR",
+            "fusion_last": null,
+            "direct_last": 31
+          },
+          {
+            "last": 38,
+            "quality": "KYBER",
+            "fusion_last": null,
+            "direct_last": 38
+          }
+        ]
       },
       {
         "name": "KX",
         "quality": "KYBER_PURPLE",
         "last": 45,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 45,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "BASE",
+            "fusion_last": 43,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "SKM-MR",
-        "quality": "KYBER",
+        "quality": "STELLAR",
         "last": 45,
-        "fusion_last": null
-      },
-      {
-        "name": "RIV-3T",
-        "quality": "KYBER_PURPLE",
-        "last": 46,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 45,
+        "earlier": []
       },
       {
         "name": "RIC",
         "quality": "KYBER_BLUE",
         "last": 46,
-        "fusion_last": 43
+        "fusion_last": 43,
+        "direct_last": 46,
+        "earlier": [
+          {
+            "last": 43,
+            "quality": "BASE",
+            "fusion_last": 43,
+            "direct_last": null
+          }
+        ]
       },
       {
         "name": "LOADLIFTER",
         "quality": "KYBER_PURPLE",
         "last": 47,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 47,
+        "earlier": [
+          {
+            "last": 25,
+            "quality": "BASE",
+            "fusion_last": null,
+            "direct_last": 25
+          }
+        ]
       },
       {
         "name": "LEP",
         "quality": "KYBER_PURPLE",
         "last": 48,
-        "fusion_last": null
+        "fusion_last": null,
+        "direct_last": 48,
+        "earlier": []
       }
     ]
   }

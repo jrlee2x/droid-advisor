@@ -501,7 +501,8 @@ def owned_droid(tokens: list[OcrToken]) -> tuple[str | None, float]:
         line.sort(key=lambda token: token.center[0])
         compact = canonical(" ".join(token.text for token in line))
         if any(cue in compact for cue in (
-            "SAFETOSELL", "KEEP", "NEEDEDAT", "NOTUSEDINTHISCYCLE", "LASTNEEDED",
+            "SAFETOSELL", "KEEP", "NEEDEDAT", "NOTUSEDINTHISCYCLE", "NOTUSEDONTHISPATH",
+            "LASTNEEDED", "FUSIONOPTION", "OPTIONALSUBSTITUTE",
         )):
             continue
         # Only standalone badge/role tokens can be removed. Unknown text
@@ -761,7 +762,8 @@ def selected_droid(tokens: list[OcrToken], width: int, height: int) -> tuple[str
         token_key = canonical(token.text)
         if token_key in role_labels or any(
             phrase in token.text.upper()
-            for phrase in ("SAFE TO SELL", "KEEP", "NEEDED AT", "NOT USED IN THIS CYCLE")
+            for phrase in ("SAFE TO SELL", "KEEP", "NEEDED AT", "NOT USED IN THIS CYCLE",
+                           "NOT USED ON THIS PATH", "FUSION OPTION", "OPTIONAL SUBSTITUTE")
         ):
             continue
         identity_tokens.append(token)

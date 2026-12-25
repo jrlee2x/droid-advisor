@@ -1,0 +1,1099 @@
+{
+  "scourge_rule": "For a named recipe, place one Scourge ingredient in the LEFT-MOST slot. The other two must be Stellar, Kyber or Scourge. Check the machine preview. Lower inputs reduce the output; three Kybers do not create Scourge.",
+  "income_note": "Raw base income; Scourge excludes Hive Mind; Kyber is inactive.",
+  "recipes": [
+    {
+      "output": "RIV-3T",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "KX",
+        "IG",
+        "RIC"
+      ],
+      "income_per_second": {
+        "DEFAULT": 12600.0,
+        "GOLD": 25200.0,
+        "DIAMOND": 50400.0,
+        "RAINBOW": 100800.0,
+        "BESKAR": 201600.0,
+        "GALACTIC": 554400.0,
+        "STELLAR": 1575000.0,
+        "KYBER": 1732500.0,
+        "SCOURGE": 1411200
+      },
+      "income_per_hour": {
+        "DEFAULT": 45360000.0,
+        "GOLD": 90720000.0,
+        "DIAMOND": 181440000.0,
+        "RAINBOW": 362880000.0,
+        "BESKAR": 725760000.0,
+        "GALACTIC": 1995840000.0,
+        "STELLAR": 5670000000.0,
+        "KYBER": 6237000000.0,
+        "SCOURGE": 5080320000
+      }
+    },
+    {
+      "output": "LUG-G",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "LOADLIFTER",
+        "ID10",
+        "R5"
+      ],
+      "income_per_second": {
+        "DEFAULT": 11400.0,
+        "GOLD": 22800.0,
+        "DIAMOND": 45600.0,
+        "RAINBOW": 91200.0,
+        "BESKAR": 182400.0,
+        "GALACTIC": 501600.0,
+        "STELLAR": 1425000.0,
+        "KYBER": 1567500.0,
+        "SCOURGE": 1276800
+      },
+      "income_per_hour": {
+        "DEFAULT": 41040000.0,
+        "GOLD": 82080000.0,
+        "DIAMOND": 164160000.0,
+        "RAINBOW": 328320000.0,
+        "BESKAR": 656640000.0,
+        "GALACTIC": 1805760000.0,
+        "STELLAR": 5130000000.0,
+        "KYBER": 5643000000.0,
+        "SCOURGE": 4596480000
+      }
+    },
+    {
+      "output": "X-ONK",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "KX",
+        "KX",
+        "GONK"
+      ],
+      "income_per_second": {
+        "DEFAULT": 12000.0,
+        "GOLD": 24000.0,
+        "DIAMOND": 48000.0,
+        "RAINBOW": 96000.0,
+        "BESKAR": 192000.0,
+        "GALACTIC": 528000.0,
+        "STELLAR": 1500000.0,
+        "KYBER": 1650000.0,
+        "SCOURGE": 1344000
+      },
+      "income_per_hour": {
+        "DEFAULT": 43200000.0,
+        "GOLD": 86400000.0,
+        "DIAMOND": 172800000.0,
+        "RAINBOW": 345600000.0,
+        "BESKAR": 691200000.0,
+        "GALACTIC": 1900800000.0,
+        "STELLAR": 5400000000.0,
+        "KYBER": 5940000000.0,
+        "SCOURGE": 4838400000
+      }
+    },
+    {
+      "output": "SRV-O",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "RIC-1200",
+        "B1 HEAVY",
+        "B1 HEAVY"
+      ],
+      "income_per_second": {
+        "DEFAULT": 11400.0,
+        "GOLD": 22800.0,
+        "DIAMOND": 45600.0,
+        "RAINBOW": 91200.0,
+        "BESKAR": 182400.0,
+        "GALACTIC": 501600.0,
+        "STELLAR": 1425000.0,
+        "KYBER": 1567500.0,
+        "SCOURGE": 1276800
+      },
+      "income_per_hour": {
+        "DEFAULT": 41040000.0,
+        "GOLD": 82080000.0,
+        "DIAMOND": 164160000.0,
+        "RAINBOW": 328320000.0,
+        "BESKAR": 656640000.0,
+        "GALACTIC": 1805760000.0,
+        "STELLAR": 5130000000.0,
+        "KYBER": 5643000000.0,
+        "SCOURGE": 4596480000
+      }
+    },
+    {
+      "output": "AXI-POD",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "RIC",
+        "BDX EXPLORER",
+        "R7"
+      ],
+      "income_per_second": {
+        "DEFAULT": 12000.0,
+        "GOLD": 24000.0,
+        "DIAMOND": 48000.0,
+        "RAINBOW": 96000.0,
+        "BESKAR": 192000.0,
+        "GALACTIC": 528000.0,
+        "STELLAR": 1500000.0,
+        "KYBER": 1650000.0,
+        "SCOURGE": 1344000
+      },
+      "income_per_hour": {
+        "DEFAULT": 43200000.0,
+        "GOLD": 86400000.0,
+        "DIAMOND": 172800000.0,
+        "RAINBOW": 345600000.0,
+        "BESKAR": 691200000.0,
+        "GALACTIC": 1900800000.0,
+        "STELLAR": 5400000000.0,
+        "KYBER": 5940000000.0,
+        "SCOURGE": 4838400000
+      }
+    },
+    {
+      "output": "LOW-MO",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "A-LT",
+        "A-LT",
+        "LOADLIFTER"
+      ],
+      "income_per_second": {
+        "DEFAULT": 11700.0,
+        "GOLD": 23400.0,
+        "DIAMOND": 46800.0,
+        "RAINBOW": 93600.0,
+        "BESKAR": 187200.0,
+        "GALACTIC": 514800.0,
+        "STELLAR": 1462500.0,
+        "KYBER": 1608750.0,
+        "SCOURGE": 1310400
+      },
+      "income_per_hour": {
+        "DEFAULT": 42120000.0,
+        "GOLD": 84240000.0,
+        "DIAMOND": 168480000.0,
+        "RAINBOW": 336960000.0,
+        "BESKAR": 673920000.0,
+        "GALACTIC": 1853280000.0,
+        "STELLAR": 5265000000.0,
+        "KYBER": 5791500000.0,
+        "SCOURGE": 4717440000
+      }
+    },
+    {
+      "output": "RO-TOR",
+      "rarity": "LEGENDARY",
+      "role": "WORKER",
+      "ingredients": [
+        "BB9",
+        "PIT",
+        "B1 BATTLE"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2250.0,
+        "GOLD": 4500.0,
+        "DIAMOND": 9000.0,
+        "RAINBOW": 18000.0,
+        "BESKAR": 54000.0,
+        "GALACTIC": 135000.0,
+        "STELLAR": 337500.0,
+        "KYBER": 371250.0,
+        "SCOURGE": 303750
+      },
+      "income_per_hour": {
+        "DEFAULT": 8100000.0,
+        "GOLD": 16200000.0,
+        "DIAMOND": 32400000.0,
+        "RAINBOW": 64800000.0,
+        "BESKAR": 194400000.0,
+        "GALACTIC": 486000000.0,
+        "STELLAR": 1215000000.0,
+        "KYBER": 1336500000.0,
+        "SCOURGE": 1093500000
+      }
+    },
+    {
+      "output": "FUS-3",
+      "rarity": "LEGENDARY",
+      "role": "WORKER",
+      "ingredients": [
+        "R7",
+        "B-U4D",
+        "B-U4D"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2400.0,
+        "GOLD": 4800.0,
+        "DIAMOND": 9600.0,
+        "RAINBOW": 19200.0,
+        "BESKAR": 57600.0,
+        "GALACTIC": 144000.0,
+        "STELLAR": 360000.0,
+        "KYBER": 396000.0,
+        "SCOURGE": 324000
+      },
+      "income_per_hour": {
+        "DEFAULT": 8640000.0,
+        "GOLD": 17280000.0,
+        "DIAMOND": 34560000.0,
+        "RAINBOW": 69120000.0,
+        "BESKAR": 207360000.0,
+        "GALACTIC": 518400000.0,
+        "STELLAR": 1296000000.0,
+        "KYBER": 1425600000.0,
+        "SCOURGE": 1166400000
+      }
+    },
+    {
+      "output": "ORB-XL",
+      "rarity": "LEGENDARY",
+      "role": "BATTLE",
+      "ingredients": [
+        "CB",
+        "GUNRUNNER",
+        "B2-RP"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2400.0,
+        "GOLD": 4800.0,
+        "DIAMOND": 9600.0,
+        "RAINBOW": 19200.0,
+        "BESKAR": 57600.0,
+        "GALACTIC": 144000.0,
+        "STELLAR": 360000.0,
+        "KYBER": 396000.0,
+        "SCOURGE": 324000
+      },
+      "income_per_hour": {
+        "DEFAULT": 8640000.0,
+        "GOLD": 17280000.0,
+        "DIAMOND": 34560000.0,
+        "RAINBOW": 69120000.0,
+        "BESKAR": 207360000.0,
+        "GALACTIC": 518400000.0,
+        "STELLAR": 1296000000.0,
+        "KYBER": 1425600000.0,
+        "SCOURGE": 1166400000
+      }
+    },
+    {
+      "output": "QIK-BIT",
+      "rarity": "LEGENDARY",
+      "role": "ASTRO",
+      "ingredients": [
+        "GROUNDMECH",
+        "GROUNDMECH",
+        "BB9"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2400.0,
+        "GOLD": 4800.0,
+        "DIAMOND": 9600.0,
+        "RAINBOW": 19200.0,
+        "BESKAR": 57600.0,
+        "GALACTIC": 144000.0,
+        "STELLAR": 360000.0,
+        "KYBER": 396000.0,
+        "SCOURGE": 324000
+      },
+      "income_per_hour": {
+        "DEFAULT": 8640000.0,
+        "GOLD": 17280000.0,
+        "DIAMOND": 34560000.0,
+        "RAINBOW": 69120000.0,
+        "BESKAR": 207360000.0,
+        "GALACTIC": 518400000.0,
+        "STELLAR": 1296000000.0,
+        "KYBER": 1425600000.0,
+        "SCOURGE": 1166400000
+      }
+    },
+    {
+      "output": "N-UL",
+      "rarity": "EPIC",
+      "role": "WORKER",
+      "ingredients": [
+        "B1 HEAVY",
+        "GUNRUNNER",
+        "BB"
+      ],
+      "income_per_second": {
+        "DEFAULT": 1080.0,
+        "GOLD": 2160.0,
+        "DIAMOND": 4320.0,
+        "RAINBOW": 8640.0,
+        "BESKAR": 36720.0,
+        "GALACTIC": 56160.0,
+        "STELLAR": 86400.0,
+        "KYBER": 95040.0,
+        "SCOURGE": 77760
+      },
+      "income_per_hour": {
+        "DEFAULT": 3888000.0,
+        "GOLD": 7776000.0,
+        "DIAMOND": 15552000.0,
+        "RAINBOW": 31104000.0,
+        "BESKAR": 132192000.0,
+        "GALACTIC": 202176000.0,
+        "STELLAR": 311040000.0,
+        "KYBER": 342144000.0,
+        "SCOURGE": 279936000
+      }
+    },
+    {
+      "output": "SCRP-R",
+      "rarity": "EPIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "GONK",
+        "GROUNDMECH",
+        "R6"
+      ],
+      "income_per_second": {
+        "DEFAULT": 1080.0,
+        "GOLD": 2160.0,
+        "DIAMOND": 4320.0,
+        "RAINBOW": 8640.0,
+        "BESKAR": 36720.0,
+        "GALACTIC": 56160.0,
+        "STELLAR": 86400.0,
+        "KYBER": 95040.0,
+        "SCOURGE": 77760
+      },
+      "income_per_hour": {
+        "DEFAULT": 3888000.0,
+        "GOLD": 7776000.0,
+        "DIAMOND": 15552000.0,
+        "RAINBOW": 31104000.0,
+        "BESKAR": 132192000.0,
+        "GALACTIC": 202176000.0,
+        "STELLAR": 311040000.0,
+        "KYBER": 342144000.0,
+        "SCOURGE": 279936000
+      }
+    },
+    {
+      "output": "ARM-CORE",
+      "rarity": "EPIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "ARG",
+        "ARG",
+        "B2 HEAVY"
+      ],
+      "income_per_second": {
+        "DEFAULT": 1035.0,
+        "GOLD": 2070.0,
+        "DIAMOND": 4140.0,
+        "RAINBOW": 8280.0,
+        "BESKAR": 35190.0,
+        "GALACTIC": 53820.0,
+        "STELLAR": 82800.0,
+        "KYBER": 91080.0,
+        "SCOURGE": 74520
+      },
+      "income_per_hour": {
+        "DEFAULT": 3726000.0,
+        "GOLD": 7452000.0,
+        "DIAMOND": 14904000.0,
+        "RAINBOW": 29808000.0,
+        "BESKAR": 126684000.0,
+        "GALACTIC": 193752000.0,
+        "STELLAR": 298080000.0,
+        "KYBER": 327888000.0,
+        "SCOURGE": 268272000
+      }
+    },
+    {
+      "output": "OPT-AR",
+      "rarity": "EPIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "R2",
+        "R2",
+        "B2 SUPER"
+      ],
+      "income_per_second": {
+        "DEFAULT": 1080.0,
+        "GOLD": 2160.0,
+        "DIAMOND": 4320.0,
+        "RAINBOW": 8640.0,
+        "BESKAR": 36720.0,
+        "GALACTIC": 56160.0,
+        "STELLAR": 86400.0,
+        "KYBER": 95040.0,
+        "SCOURGE": 77760
+      },
+      "income_per_hour": {
+        "DEFAULT": 3888000.0,
+        "GOLD": 7776000.0,
+        "DIAMOND": 15552000.0,
+        "RAINBOW": 31104000.0,
+        "BESKAR": 132192000.0,
+        "GALACTIC": 202176000.0,
+        "STELLAR": 311040000.0,
+        "KYBER": 342144000.0,
+        "SCOURGE": 279936000
+      }
+    },
+    {
+      "output": "WHL-EX",
+      "rarity": "RARE",
+      "role": "WORKER",
+      "ingredients": [
+        "ARG",
+        "MOUSE",
+        "MOUSE"
+      ],
+      "income_per_second": {
+        "DEFAULT": 72.0,
+        "GOLD": 144.0,
+        "DIAMOND": 288.0,
+        "RAINBOW": 576.0,
+        "BESKAR": 864.0,
+        "GALACTIC": 1728.0,
+        "STELLAR": 2304.0,
+        "KYBER": 2534.4,
+        "SCOURGE": 2073.6
+      },
+      "income_per_hour": {
+        "DEFAULT": 259200.0,
+        "GOLD": 518400.0,
+        "DIAMOND": 1036800.0,
+        "RAINBOW": 2073600.0,
+        "BESKAR": 3110400.0,
+        "GALACTIC": 6220800.0,
+        "STELLAR": 8294400.0,
+        "KYBER": 9123840.0,
+        "SCOURGE": 7464960.0
+      }
+    },
+    {
+      "output": "BTL-R",
+      "rarity": "RARE",
+      "role": "BATTLE",
+      "ingredients": [
+        "R9",
+        "BDX EXPLORER",
+        "B1 BATTLE"
+      ],
+      "income_per_second": {
+        "DEFAULT": 72.0,
+        "GOLD": 144.0,
+        "DIAMOND": 288.0,
+        "RAINBOW": 576.0,
+        "BESKAR": 864.0,
+        "GALACTIC": 1728.0,
+        "STELLAR": 2304.0,
+        "KYBER": 2534.4,
+        "SCOURGE": 2073.6
+      },
+      "income_per_hour": {
+        "DEFAULT": 259200.0,
+        "GOLD": 518400.0,
+        "DIAMOND": 1036800.0,
+        "RAINBOW": 2073600.0,
+        "BESKAR": 3110400.0,
+        "GALACTIC": 6220800.0,
+        "STELLAR": 8294400.0,
+        "KYBER": 9123840.0,
+        "SCOURGE": 7464960.0
+      }
+    },
+    {
+      "output": "ZRO-TEC",
+      "rarity": "RARE",
+      "role": "ASTRO",
+      "ingredients": [
+        "ID10",
+        "ID10",
+        "2BB"
+      ],
+      "income_per_second": {
+        "DEFAULT": 72.0,
+        "GOLD": 144.0,
+        "DIAMOND": 288.0,
+        "RAINBOW": 576.0,
+        "BESKAR": 864.0,
+        "GALACTIC": 1728.0,
+        "STELLAR": 2304.0,
+        "KYBER": 2534.4,
+        "SCOURGE": 2073.6
+      },
+      "income_per_hour": {
+        "DEFAULT": 259200.0,
+        "GOLD": 518400.0,
+        "DIAMOND": 1036800.0,
+        "RAINBOW": 2073600.0,
+        "BESKAR": 3110400.0,
+        "GALACTIC": 6220800.0,
+        "STELLAR": 8294400.0,
+        "KYBER": 9123840.0,
+        "SCOURGE": 7464960.0
+      }
+    },
+    {
+      "output": "AX-L",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "IG",
+        "IG",
+        "MPH"
+      ],
+      "income_per_second": {
+        "DEFAULT": 12000.0,
+        "GOLD": 24000.0,
+        "DIAMOND": 48000.0,
+        "RAINBOW": 96000.0,
+        "BESKAR": 192000.0,
+        "GALACTIC": 528000.0,
+        "STELLAR": 1500000.0,
+        "KYBER": 1650000.0,
+        "SCOURGE": 1344000.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 43200000.0,
+        "GOLD": 86400000.0,
+        "DIAMOND": 172800000.0,
+        "RAINBOW": 345600000.0,
+        "BESKAR": 691200000.0,
+        "GALACTIC": 1900800000.0,
+        "STELLAR": 5400000000.0,
+        "KYBER": 5940000000.0,
+        "SCOURGE": 4838400000.0
+      }
+    },
+    {
+      "output": "BI-BIT",
+      "rarity": "EPIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "EGL",
+        "R9",
+        "R9"
+      ],
+      "income_per_second": {
+        "DEFAULT": 960.0,
+        "GOLD": 1920.0,
+        "DIAMOND": 3840.0,
+        "RAINBOW": 7680.0,
+        "BESKAR": 32640.0,
+        "GALACTIC": 49920.0,
+        "STELLAR": 76800.0,
+        "KYBER": 84480.0,
+        "SCOURGE": 69120.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 3456000.0,
+        "GOLD": 6912000.0,
+        "DIAMOND": 13824000.0,
+        "RAINBOW": 27648000.0,
+        "BESKAR": 117504000.0,
+        "GALACTIC": 179712000.0,
+        "STELLAR": 276480000.0,
+        "KYBER": 304128000.0,
+        "SCOURGE": 248832000.0
+      }
+    },
+    {
+      "output": "HV-EE",
+      "rarity": "LEGENDARY",
+      "role": "ASTRO",
+      "ingredients": [
+        "JO9-4MN",
+        "BB9",
+        "BB9"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2250.0,
+        "GOLD": 4500.0,
+        "DIAMOND": 9000.0,
+        "RAINBOW": 18000.0,
+        "BESKAR": 54000.0,
+        "GALACTIC": 135000.0,
+        "STELLAR": 337500.0,
+        "KYBER": 371250.0,
+        "SCOURGE": 303750.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 8100000.0,
+        "GOLD": 16200000.0,
+        "DIAMOND": 32400000.0,
+        "RAINBOW": 64800000.0,
+        "BESKAR": 194400000.0,
+        "GALACTIC": 486000000.0,
+        "STELLAR": 1215000000.0,
+        "KYBER": 1336500000.0,
+        "SCOURGE": 1093500000.0
+      }
+    },
+    {
+      "output": "MO-TRO",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "ECG",
+        "A-LT",
+        "A-LT"
+      ],
+      "income_per_second": {
+        "DEFAULT": 11700.0,
+        "GOLD": 23400.0,
+        "DIAMOND": 46800.0,
+        "RAINBOW": 93600.0,
+        "BESKAR": 187200.0,
+        "GALACTIC": 514800.0,
+        "STELLAR": 1462500.0,
+        "KYBER": 1608750.0,
+        "SCOURGE": 1310400.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 42120000.0,
+        "GOLD": 84240000.0,
+        "DIAMOND": 168480000.0,
+        "RAINBOW": 336960000.0,
+        "BESKAR": 673920000.0,
+        "GALACTIC": 1853280000.0,
+        "STELLAR": 5265000000.0,
+        "KYBER": 5791500000.0,
+        "SCOURGE": 4717440000.0
+      }
+    },
+    {
+      "output": "KL-NK",
+      "rarity": "MYTHIC",
+      "role": "PROTOCOL",
+      "ingredients": [
+        "RIC",
+        "PZ",
+        "PZ"
+      ],
+      "income_per_second": {
+        "DEFAULT": 7000.0,
+        "GOLD": 14000.0,
+        "DIAMOND": 28000.0,
+        "RAINBOW": 56000.0,
+        "BESKAR": 112000.0,
+        "GALACTIC": 308000.0,
+        "STELLAR": 875000.0,
+        "KYBER": 962500.0,
+        "SCOURGE": 784000.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 25200000.0,
+        "GOLD": 50400000.0,
+        "DIAMOND": 100800000.0,
+        "RAINBOW": 201600000.0,
+        "BESKAR": 403200000.0,
+        "GALACTIC": 1108800000.0,
+        "STELLAR": 3150000000.0,
+        "KYBER": 3465000000.0,
+        "SCOURGE": 2822400000.0
+      }
+    },
+    {
+      "output": "SKM-MR",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "SNOW MOUSE",
+        "A-LT",
+        "A-LT"
+      ],
+      "income_per_second": {
+        "DEFAULT": 11100.0,
+        "GOLD": 22200.0,
+        "DIAMOND": 44400.0,
+        "RAINBOW": 88800.0,
+        "BESKAR": 177600.0,
+        "GALACTIC": 488400.0,
+        "STELLAR": 1387500.0,
+        "KYBER": 1526250.0,
+        "SCOURGE": 1243200.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 39960000.0,
+        "GOLD": 79920000.0,
+        "DIAMOND": 159840000.0,
+        "RAINBOW": 319680000.0,
+        "BESKAR": 639360000.0,
+        "GALACTIC": 1758240000.0,
+        "STELLAR": 4995000000.0,
+        "KYBER": 5494500000.0,
+        "SCOURGE": 4475520000.0
+      }
+    },
+    {
+      "output": "TOR-Q",
+      "rarity": "LEGENDARY",
+      "role": "BATTLE",
+      "ingredients": [
+        "B2-RP",
+        "KT",
+        "KT"
+      ],
+      "income_per_second": {
+        "DEFAULT": 2160.0,
+        "GOLD": 4320.0,
+        "DIAMOND": 8640.0,
+        "RAINBOW": 17280.0,
+        "BESKAR": 51840.0,
+        "GALACTIC": 129600.0,
+        "STELLAR": 324000.0,
+        "KYBER": 356400.0,
+        "SCOURGE": 291600.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 7776000.0,
+        "GOLD": 15552000.0,
+        "DIAMOND": 31104000.0,
+        "RAINBOW": 62208000.0,
+        "BESKAR": 186624000.0,
+        "GALACTIC": 466560000.0,
+        "STELLAR": 1166400000.0,
+        "KYBER": 1283040000.0,
+        "SCOURGE": 1049760000.0
+      }
+    },
+    {
+      "output": "STRD-3",
+      "rarity": "EPIC",
+      "role": "WORKER",
+      "ingredients": [
+        "MPH",
+        "SENATE HOVERCAM",
+        "SENATE HOVERCAM"
+      ],
+      "income_per_second": {
+        "DEFAULT": 1000.0,
+        "GOLD": 2000.0,
+        "DIAMOND": 4000.0,
+        "RAINBOW": 8000.0,
+        "BESKAR": 34000.0,
+        "GALACTIC": 52000.0,
+        "STELLAR": 80000.0,
+        "KYBER": 88000.0,
+        "SCOURGE": 72000.0
+      },
+      "income_per_hour": {
+        "DEFAULT": 3600000.0,
+        "GOLD": 7200000.0,
+        "DIAMOND": 14400000.0,
+        "RAINBOW": 28800000.0,
+        "BESKAR": 122400000.0,
+        "GALACTIC": 187200000.0,
+        "STELLAR": 288000000.0,
+        "KYBER": 316800000.0,
+        "SCOURGE": 259200000.0
+      }
+    },
+    {
+      "output": "LFT-3R",
+      "rarity": "COMMON",
+      "role": "BATTLE",
+      "ingredients": [
+        "GONK",
+        "IMPERIAL PROBE",
+        "IMPERIAL PROBE"
+      ],
+      "income_per_second": {
+        "DEFAULT": 18.0,
+        "GOLD": 36.0,
+        "DIAMOND": 72.0,
+        "RAINBOW": 144.0,
+        "BESKAR": 216.0,
+        "GALACTIC": 432.0,
+        "STELLAR": 576.0,
+        "KYBER": 633.6,
+        "SCOURGE": 518.4
+      },
+      "income_per_hour": {
+        "DEFAULT": 64800.0,
+        "GOLD": 129600.0,
+        "DIAMOND": 259200.0,
+        "RAINBOW": 518400.0,
+        "BESKAR": 777600.0,
+        "GALACTIC": 1555200.0,
+        "STELLAR": 2073600.0,
+        "KYBER": 2280960.0,
+        "SCOURGE": 1866240.0
+      }
+    },
+    {
+      "output": "ION PROBE",
+      "rarity": "COMMON",
+      "role": "WORKER",
+      "ingredients": [
+        "MOUSE",
+        "MOUSE",
+        "ID10"
+      ],
+      "income_per_second": {
+        "DEFAULT": 16.0,
+        "GOLD": 32.0,
+        "DIAMOND": 64.0,
+        "RAINBOW": 128.0,
+        "BESKAR": 192.0,
+        "GALACTIC": 384.0,
+        "STELLAR": 512.0,
+        "KYBER": 563.2,
+        "SCOURGE": 460.8
+      },
+      "income_per_hour": {
+        "DEFAULT": 57600.0,
+        "GOLD": 115200.0,
+        "DIAMOND": 230400.0,
+        "RAINBOW": 460800.0,
+        "BESKAR": 691200.0,
+        "GALACTIC": 1382400.0,
+        "STELLAR": 1843200.0,
+        "KYBER": 2027520.0000000002,
+        "SCOURGE": 1658880.0
+      }
+    },
+    {
+      "output": "QUAD SENTRY",
+      "rarity": "COMMON",
+      "role": "ASTRO",
+      "ingredients": [
+        "R5",
+        "R5",
+        "ID10"
+      ],
+      "income_per_second": {
+        "DEFAULT": 17.0,
+        "GOLD": 34.0,
+        "DIAMOND": 68.0,
+        "RAINBOW": 136.0,
+        "BESKAR": 204.0,
+        "GALACTIC": 408.0,
+        "STELLAR": 544.0,
+        "KYBER": 598.4,
+        "SCOURGE": 489.6
+      },
+      "income_per_hour": {
+        "DEFAULT": 61200.0,
+        "GOLD": 122400.0,
+        "DIAMOND": 244800.0,
+        "RAINBOW": 489600.0,
+        "BESKAR": 734400.0,
+        "GALACTIC": 1468800.0,
+        "STELLAR": 1958400.0,
+        "KYBER": 2154240.0,
+        "SCOURGE": 1762560.0
+      }
+    }
+  ],
+  "shopping": [
+    {
+      "name": "A-LT",
+      "quantity": 6,
+      "rarity": "RARE"
+    },
+    {
+      "name": "ID10",
+      "quantity": 5,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "BB9",
+      "quantity": 4,
+      "rarity": "LEGENDARY"
+    },
+    {
+      "name": "MOUSE",
+      "quantity": 4,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "ARG",
+      "quantity": 3,
+      "rarity": "RARE"
+    },
+    {
+      "name": "B1 HEAVY",
+      "quantity": 3,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "GONK",
+      "quantity": 3,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "GROUNDMECH",
+      "quantity": 3,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "IG",
+      "quantity": 3,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "KX",
+      "quantity": 3,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "R5",
+      "quantity": 3,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "R9",
+      "quantity": 3,
+      "rarity": "RARE"
+    },
+    {
+      "name": "RIC",
+      "quantity": 3,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "B-U4D",
+      "quantity": 2,
+      "rarity": "RARE"
+    },
+    {
+      "name": "B1 BATTLE",
+      "quantity": 2,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "B2-RP",
+      "quantity": 2,
+      "rarity": "LEGENDARY"
+    },
+    {
+      "name": "BDX EXPLORER",
+      "quantity": 2,
+      "rarity": "RARE"
+    },
+    {
+      "name": "GUNRUNNER",
+      "quantity": 2,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "IMPERIAL PROBE",
+      "quantity": 2,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "KT",
+      "quantity": 2,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "LOADLIFTER",
+      "quantity": 2,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "MPH",
+      "quantity": 2,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "PZ",
+      "quantity": 2,
+      "rarity": "LEGENDARY"
+    },
+    {
+      "name": "R2",
+      "quantity": 2,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "R7",
+      "quantity": 2,
+      "rarity": "LEGENDARY"
+    },
+    {
+      "name": "SENATE HOVERCAM",
+      "quantity": 2,
+      "rarity": "RARE"
+    },
+    {
+      "name": "2BB",
+      "quantity": 1,
+      "rarity": "RARE"
+    },
+    {
+      "name": "B2 HEAVY",
+      "quantity": 1,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "B2 SUPER",
+      "quantity": 1,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "BB",
+      "quantity": 1,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "CB",
+      "quantity": 1,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "ECG",
+      "quantity": 1,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "EGL",
+      "quantity": 1,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "JO9-4MN",
+      "quantity": 1,
+      "rarity": "LEGENDARY"
+    },
+    {
+      "name": "PIT",
+      "quantity": 1,
+      "rarity": "COMMON"
+    },
+    {
+      "name": "R6",
+      "quantity": 1,
+      "rarity": "EPIC"
+    },
+    {
+      "name": "RIC-1200",
+      "quantity": 1,
+      "rarity": "MYTHIC"
+    },
+    {
+      "name": "SNOW MOUSE",
+      "quantity": 1,
+      "rarity": "MYTHIC"
+    }
+  ],
+  "totals": {
+    "recipes": 28,
+    "unique_droids": 38,
+    "droid_units": 84
+  }
+}

@@ -110,7 +110,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
     )
     draw.text(
         (194, 151),
-        "Scourge excludes Hive Mind. Kyber is inactive. Iconics use separate percentage or Protocol effects.",
+        "Scourge excludes Hive Mind. Kyber is inactive. Iconic income depends on other working droids.",
         font=SMALL,
         fill=MUTED,
     )
@@ -129,8 +129,11 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
         rarity_color = ICONIC_COLOR if rarity == "ICONIC" else RARITY_COLORS[rarity]
         draw.rounded_rectangle((MARGIN, y, WIDTH - MARGIN, y + 48), radius=12, fill="#0b1a2e", outline=rarity_color, width=2)
         draw.text((name_x, y + 8), f"{rarity}  •  {len(group)}", font=GROUP, fill=rarity_color)
-        if rarity != "ICONIC":
-            draw.text((role_x, y + 14), "ROLE", font=HEADER, fill=MUTED)
+        draw.text((role_x, y + 14), "ROLE", font=HEADER, fill=MUTED)
+        if rarity == "ICONIC":
+            draw.text((values_x, y + 14), "INCOME", font=HEADER, fill=MUTED)
+            draw.text((values_x + 180, y + 14), "COMPANION OR PLACEMENT EFFECT", font=HEADER, fill=MUTED)
+        else:
             for index, variant in enumerate(INCOME_VARIANTS):
                 label = "BASIC / DEFAULT" if variant == "BASIC" else variant
                 center = values_x + index * value_width + value_width / 2

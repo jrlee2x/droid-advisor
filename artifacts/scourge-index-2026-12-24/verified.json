@@ -1,0 +1,322 @@
+{
+  "book": {
+    "MOUSE": 1,
+    "PIT": 1,
+    "GONK": 1,
+    "ION PROBE": 1,
+    "CB": 1,
+    "R3": 1,
+    "R5": 1,
+    "R8": 1,
+    "QUAD SENTRY": 1,
+    "IMPERIAL PROBE": 1,
+    "B1 BATTLE": 1,
+    "DRK-1 PROBE": 1,
+    "ID10": 1,
+    "LFT-3R": 1,
+    "BDX EXPLORER": 1,
+    "ARG": 1,
+    "SENATE HOVERCAM": 1,
+    "B-U4D": 1,
+    "BAL-CORE": 1,
+    "ROLL-R": 1,
+    "WHL-EX": 1,
+    "EG-58": 2,
+    "2BB": 2,
+    "A-LT": 2,
+    "R4": 2,
+    "R9": 2,
+    "ZRO-TEC": 2,
+    "B1 SECURITY": 2,
+    "NAV-EX": 2,
+    "VECT-ARM": 2,
+    "HOV-R": 2,
+    "BTL-R": 2,
+    "SA-5": 2,
+    "GROUNDMECH": 2,
+    "LO": 2,
+    "AMP WALKER": 2,
+    "SEN-TRI": 2,
+    "OPTI-POD": 2,
+    "GUNRUNNER": 2,
+    "N-UL": 2,
+    "EGL": 2,
+    "KT": 2,
+    "STRD-3": 3,
+    "BB": 3,
+    "R2": 3,
+    "R6": 3,
+    "TRAK-R": 3,
+    "ORB-WALKER": 3,
+    "UTIL-TEC": 3,
+    "SCRP-R": 3,
+    "MPH": 3,
+    "BI-BIT": 3,
+    "B1 HEAVY": 3,
+    "B2 SUPER": 3,
+    "B2 HEAVY": 3,
+    "STRIKE-ORB": 3,
+    "HAUL-R": 3,
+    "LNG-SHOT": 3,
+    "ARM-CORE": 3,
+    "OPT-AR": 3,
+    "LOM": 3,
+    "PROTO-ROLLER": 3,
+    "MECHA-DROID": 3,
+    "MONO-WLKR": 4,
+    "RO-TOR": 4,
+    "FUS-3": 4,
+    "JO9-4MN": 4,
+    "PLNK": 4,
+    "BB9": 4,
+    "R7": 4,
+    "QIK-BIT": 4,
+    "HV-EE": 4,
+    "B2-RP": 4,
+    "CYCLO-GRAV": 4,
+    "OPTI-STRK": 4,
+    "ORB-XL": 4,
+    "TOR-Q": 4,
+    "PZ": 4,
+    "SNOW MOUSE": 4,
+    "RIC": 4,
+    "LOADLIFTER": 4,
+    "LEP": 4,
+    "RIC-1200": 4,
+    "RIV-3T": 4,
+    "LUG-G": 5,
+    "LOW-MO": 5,
+    "DRFT-R": 5,
+    "CYCLENS": 5,
+    "MO-TRAK": 5,
+    "TRI-TEK": 5,
+    "AXI-POD": 5,
+    "ECG": 5,
+    "MO-TRO": 5,
+    "SKM-MR": 5,
+    "IG": 5,
+    "KX": 5,
+    "SRV-O": 5,
+    "X-ONK": 5,
+    "AX-L": 5,
+    "TDA": 5,
+    "KL-NK": 5
+  },
+  "recipes": {
+    "RIV-3T": [
+      "KX",
+      "IG",
+      "RIC"
+    ],
+    "LUG-G": [
+      "LOADLIFTER",
+      "ID10",
+      "R5"
+    ],
+    "X-ONK": [
+      "KX",
+      "KX",
+      "GONK"
+    ],
+    "SRV-O": [
+      "RIC-1200",
+      "B1 HEAVY",
+      "B1 HEAVY"
+    ],
+    "AXI-POD": [
+      "RIC",
+      "BDX EXPLORER",
+      "R7"
+    ],
+    "LOW-MO": [
+      "A-LT",
+      "A-LT",
+      "LOADLIFTER"
+    ],
+    "RO-TOR": [
+      "BB9",
+      "PIT",
+      "B1 BATTLE"
+    ],
+    "FUS-3": [
+      "R7",
+      "B-U4D",
+      "B-U4D"
+    ],
+    "ORB-XL": [
+      "CB",
+      "GUNRUNNER",
+      "B2-RP"
+    ],
+    "QIK-BIT": [
+      "GROUNDMECH",
+      "GROUNDMECH",
+      "BB9"
+    ],
+    "N-UL": [
+      "B1 HEAVY",
+      "GUNRUNNER",
+      "BB"
+    ],
+    "SCRP-R": [
+      "GONK",
+      "GROUNDMECH",
+      "R6"
+    ],
+    "ARM-CORE": [
+      "ARG",
+      "ARG",
+      "B2 HEAVY"
+    ],
+    "OPT-AR": [
+      "R2",
+      "R2",
+      "B2 SUPER"
+    ],
+    "WHL-EX": [
+      "ARG",
+      "MOUSE",
+      "MOUSE"
+    ],
+    "BTL-R": [
+      "R9",
+      "BDX EXPLORER",
+      "B1 BATTLE"
+    ],
+    "ZRO-TEC": [
+      "ID10",
+      "ID10",
+      "2BB"
+    ],
+    "AX-L": [
+      "IG",
+      "IG",
+      "MPH"
+    ],
+    "BI-BIT": [
+      "EGL",
+      "R9",
+      "R9"
+    ],
+    "HV-EE": [
+      "JO9-4MN",
+      "BB9",
+      "BB9"
+    ],
+    "MO-TRO": [
+      "ECG",
+      "A-LT",
+      "A-LT"
+    ],
+    "KL-NK": [
+      "RIC",
+      "PZ",
+      "PZ"
+    ],
+    "SKM-MR": [
+      "SNOW MOUSE",
+      "A-LT",
+      "A-LT"
+    ],
+    "TOR-Q": [
+      "B2-RP",
+      "KT",
+      "KT"
+    ],
+    "STRD-3": [
+      "MPH",
+      "SENATE HOVERCAM",
+      "SENATE HOVERCAM"
+    ],
+    "LFT-3R": [
+      "GONK",
+      "IMPERIAL PROBE",
+      "IMPERIAL PROBE"
+    ],
+    "ION PROBE": [
+      "MOUSE",
+      "MOUSE",
+      "ID10"
+    ],
+    "QUAD SENTRY": [
+      "R5",
+      "R5",
+      "ID10"
+    ]
+  },
+  "rarity": {
+    "LOADLIFTER": "Mythic",
+    "LEP": "Mythic",
+    "RIC-1200": "Mythic",
+    "RIC": "Mythic",
+    "SNOW MOUSE": "Mythic",
+    "MO-TRAK": "Mythic",
+    "TRI-TEK": "Mythic",
+    "ECG": "Mythic",
+    "DRFT-R": "Mythic",
+    "CYCLENS": "Mythic",
+    "KX": "Mythic",
+    "IG": "Mythic",
+    "TDA": "Mythic",
+    "MONO-WLKR": "Legendary",
+    "PLNK": "Legendary",
+    "JO9-4MN": "Legendary",
+    "MECHA-DROID": "Legendary",
+    "PROTO-ROLLER": "Legendary",
+    "R7": "Legendary",
+    "BB9": "Legendary",
+    "OPTI-STRK": "Legendary",
+    "B2-RP": "Legendary",
+    "CYCLO-GRAV": "Legendary",
+    "PZ": "Legendary",
+    "GUNRUNNER": "Epic",
+    "AMP WALKER": "Epic",
+    "SEN-TRI": "Epic",
+    "KT": "Epic",
+    "OPTI-POD": "Epic",
+    "EGL": "Epic",
+    "LO": "Epic",
+    "GROUNDMECH": "Epic",
+    "MPH": "Epic",
+    "R2": "Epic",
+    "TRAK-R": "Epic",
+    "R6": "Epic",
+    "UTIL-TEC": "Epic",
+    "ORB-WALKER": "Epic",
+    "BB": "Epic",
+    "B1 HEAVY": "Epic",
+    "STRIKE-ORB": "Epic",
+    "LNG-SHOT": "Epic",
+    "B2 SUPER": "Epic",
+    "B2 HEAVY": "Epic",
+    "HAUL-R": "Epic",
+    "LOM": "Epic",
+    "EG-58": "Rare",
+    "B-U4D": "Rare",
+    "SENATE HOVERCAM": "Rare",
+    "ARG": "Rare",
+    "ROLL-R": "Rare",
+    "BAL-CORE": "Rare",
+    "BDX EXPLORER": "Rare",
+    "R9": "Rare",
+    "R4": "Rare",
+    "A-LT": "Rare",
+    "2BB": "Rare",
+    "B1 SECURITY": "Rare",
+    "HOV-R": "Rare",
+    "VECT-ARM": "Rare",
+    "NAV-EX": "Rare",
+    "SA-5": "Rare",
+    "GONK": "Common",
+    "MOUSE": "Common",
+    "PIT": "Common",
+    "R8": "Common",
+    "CB": "Common",
+    "R3": "Common",
+    "R5": "Common",
+    "IMPERIAL PROBE": "Common",
+    "B1 BATTLE": "Common",
+    "ID10": "Common",
+    "DRK-1 PROBE": "Common"
+  }
+}

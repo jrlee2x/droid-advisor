@@ -1,0 +1,1120 @@
+{
+  "base": "https://droid-advisor-rebirth-chart.vercel.app",
+  "files_verified": 159,
+  "all_match": true,
+  "files": [
+    {
+      "file": "chart-ui.css",
+      "status": 200,
+      "match": true,
+      "sha256": "1a7d19c8ce2e7415fc1289ba121ea9a5f1d796d8a82d6adf62a05b852ad1dc29",
+      "bytes": 6577
+    },
+    {
+      "file": "droids.css",
+      "status": 200,
+      "match": true,
+      "sha256": "af53310d945018c904f9b718db1113c7f7c5634c720c6ba801fe0e99192a68cb",
+      "bytes": 4083
+    },
+    {
+      "file": "droids.html",
+      "status": 200,
+      "match": true,
+      "sha256": "71b8a32b865f78e5c0b4c40ce526e3d65944d2b7fffa686b19304bdedbb5e2aa",
+      "bytes": 7296
+    },
+    {
+      "file": "droids.js",
+      "status": 200,
+      "match": true,
+      "sha256": "af699e7d931fcd50f2df63f7594461fa6a07e1a481c4ce72aa467f3248357988",
+      "bytes": 4579
+    },
+    {
+      "file": "fusion.css",
+      "status": 200,
+      "match": true,
+      "sha256": "87de73adbe12d5b30c0ca1a7fc9cc8c271a39bdd0342968242f1e2ab62241a39",
+      "bytes": 20844
+    },
+    {
+      "file": "fusion.html",
+      "status": 200,
+      "match": true,
+      "sha256": "14e7a195d3ae1cbf13f7977beb73f6924687fb31841054e8f9b2e9d9a70b388b",
+      "bytes": 13914
+    },
+    {
+      "file": "fusion.js",
+      "status": 200,
+      "match": true,
+      "sha256": "7791169ad2cba863dea178254b4a391316b59cca4526f9360cfefdb2359883dd",
+      "bytes": 19544
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "match": true,
+      "sha256": "46914b58de2f20cbac48785b023d084ebf7009d8c909eff7215de5438d6d1f47",
+      "bytes": 16151
+    },
+    {
+      "file": "portraits.js",
+      "status": 200,
+      "match": true,
+      "sha256": "b69f4f05bde4dd496e5862c2ed470c487c8adf867e86144b096e2709f9e60b92",
+      "bytes": 4323
+    },
+    {
+      "file": "quick-download.js",
+      "status": 200,
+      "match": true,
+      "sha256": "fdd65a09cffdd66942ab7fd63a2e895d0d069da9275b894329ac26342077a629",
+      "bytes": 3928
+    },
+    {
+      "file": "rebirth.css",
+      "status": 200,
+      "match": true,
+      "sha256": "82ab7e4ce753ccd839e8a69559bab61d0375685a6c633677ee759625e592a09f",
+      "bytes": 7718
+    },
+    {
+      "file": "script.js",
+      "status": 200,
+      "match": true,
+      "sha256": "d1028b5547a925b7fce714ce8c12bb0832b4625f07b694ce166ee30e0048bc1e",
+      "bytes": 15108
+    },
+    {
+      "file": "styles.css",
+      "status": 200,
+      "match": true,
+      "sha256": "a6d9e9898aaabcdeb11bceb0ff98e4bd7ad0842037d5081d009b24e01c89687b",
+      "bytes": 10923
+    },
+    {
+      "file": "assets/all-droid-income.json",
+      "status": 200,
+      "match": true,
+      "sha256": "ccc4d08b3eefa97beeb671bb833393d3310738d1be97125fb832af4f9672d627",
+      "bytes": 42277
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income-preview.jpg",
+      "status": 200,
+      "match": true,
+      "sha256": "ac9b1cd9eee2a166c075517399e9f8c57917ec2228554ed650bb02f1d51772a3",
+      "bytes": 151356
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2168eaf8a4166236a3b8dbcec794b364911597023261262f0bc21545a56ae55a",
+      "bytes": 198002
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income.png",
+      "status": 200,
+      "match": true,
+      "sha256": "d72256e3016cc8941dd43733be27cff2981f13949f7b31a4b1d6d71eb15e5a99",
+      "bytes": 995076
+    },
+    {
+      "file": "assets/droid-advisor-all-rebirth-cycles-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "9f34f3d814cacd80d73f5a6b28c21da53bfd51a58133c04edd406efaaeab9c3c",
+      "bytes": 217182
+    },
+    {
+      "file": "assets/droid-advisor-all-rebirth-cycles.png",
+      "status": 200,
+      "match": true,
+      "sha256": "c33d60a4f6bc3319960988e2397d60a7160224795eb9ca04f09b059935dd50d4",
+      "bytes": 1918014
+    },
+    {
+      "file": "assets/droid-advisor-fusion-chart-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "4e2585149c246b60f52d83c8fa2212e900e34f943eee0d868d97a03b028f28ff",
+      "bytes": 227748
+    },
+    {
+      "file": "assets/droid-advisor-fusion-chart.png",
+      "status": 200,
+      "match": true,
+      "sha256": "20f217a22e94459d02f23450d24b4baaf0ae1ba6d3fd8e53f39d1745714bbe95",
+      "bytes": 1222650
+    },
+    {
+      "file": "assets/droid-advisor-fusion-income-impact-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f2f9d931d8a0047445871d7e8a8a9cbc982e62051253c8685e7b33ae674018a4",
+      "bytes": 76508
+    },
+    {
+      "file": "assets/droid-advisor-fusion-income-impact.png",
+      "status": 200,
+      "match": true,
+      "sha256": "c93bf8075156923042b8b81a7d1208114560b1ddb64e6a6afd90994f9b797fbf",
+      "bytes": 402022
+    },
+    {
+      "file": "assets/droid-advisor-fusion-preview.jpg",
+      "status": 200,
+      "match": true,
+      "sha256": "492d05ac079a995f008e596d37acefc3649d8cdf5c3d0a4d3f619b9515ca6207",
+      "bytes": 105626
+    },
+    {
+      "file": "assets/droid-advisor-logo.png",
+      "status": 200,
+      "match": true,
+      "sha256": "f6886b2e02b0dcf048885f70fd845b4ea570e34591b3b812694cd8b8d2735212",
+      "bytes": 94817
+    },
+    {
+      "file": "assets/droid-advisor-rebirth-chart-preview.jpg",
+      "status": 200,
+      "match": true,
+      "sha256": "30eef3e098f394d0d0ae88da5c18c18b877461826c907002faca4aaca79fc807",
+      "bytes": 175239
+    },
+    {
+      "file": "assets/droid-advisor-upgrade-chip-costs-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "dcd6f15e724dc122c870fce6ce23a4f59b7bc35df192a1df0aa0933d75fe4f1a",
+      "bytes": 37898
+    },
+    {
+      "file": "assets/droid-advisor-upgrade-chip-costs.png",
+      "status": 200,
+      "match": true,
+      "sha256": "434c00efe1d51f1fea9022edf009427a324efbb3b17e7c7b0e632448aa14528e",
+      "bytes": 115288
+    },
+    {
+      "file": "assets/fusion-kyber.json",
+      "status": 200,
+      "match": true,
+      "sha256": "6616836d7daa04744952e736f86db09322e2b907ab2bdf6db440d7e16e58dbee",
+      "bytes": 2062
+    },
+    {
+      "file": "assets/fusion-profitability.json",
+      "status": 200,
+      "match": true,
+      "sha256": "be4dfedfdeeedc29282dd2cd180679c28b6564af1c49bfb9fad71691c1092747",
+      "bytes": 92541
+    },
+    {
+      "file": "assets/fusion-recipes.json",
+      "status": 200,
+      "match": true,
+      "sha256": "8a9febd7ab50ef5188e6b6db03ed71d9d617a2d1e4057736e05a91b380b04a05",
+      "bytes": 26007
+    },
+    {
+      "file": "assets/rebirth-cycle-1-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "d903b5d3055a886ed546e4926828f40006ffde37f97104e192533cbe169c703a",
+      "bytes": 233876
+    },
+    {
+      "file": "assets/rebirth-cycle-1.png",
+      "status": 200,
+      "match": true,
+      "sha256": "c27d56f111dd89fa00fb9e6d5300f0177c9502bb94688047e32b6f4fd0967716",
+      "bytes": 839965
+    },
+    {
+      "file": "assets/rebirth-cycle-2-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1ad52ad6f02e4f08a5e57ee6af334aeb18c2c52ec8039a26fad4216c79f16fb5",
+      "bytes": 232908
+    },
+    {
+      "file": "assets/rebirth-cycle-2.png",
+      "status": 200,
+      "match": true,
+      "sha256": "0f1e643c23c296f53c87491862bd5213ec2f73732abc3f6d176f0b78d33377ca",
+      "bytes": 835247
+    },
+    {
+      "file": "assets/rebirth-cycle-3-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "5742299f3cb920b7840558a7f9eaaf0c6331fb1c50b1c10521cc836097dd6597",
+      "bytes": 233400
+    },
+    {
+      "file": "assets/rebirth-cycle-3.png",
+      "status": 200,
+      "match": true,
+      "sha256": "defa709475947ff718dd7765dce81102e1baa0cebe42e3e61a1e7ef108a5fa88",
+      "bytes": 840852
+    },
+    {
+      "file": "assets/rebirth-cycle-4-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "5f115ea118689bb4bc8c3592186f2058e0a59b04811819225c6e2906d7dcffc2",
+      "bytes": 233118
+    },
+    {
+      "file": "assets/rebirth-cycle-4.png",
+      "status": 200,
+      "match": true,
+      "sha256": "d0389572776db6eefbce764998cd73f6a93fa4a8376756d7896ef685b15c05b7",
+      "bytes": 838601
+    },
+    {
+      "file": "assets/rebirth-cycle-5-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3560994539824a52dfbe974939b52eb8125804937c0ef0cf70a710145cb7f821",
+      "bytes": 232190
+    },
+    {
+      "file": "assets/rebirth-cycle-5.png",
+      "status": 200,
+      "match": true,
+      "sha256": "072db7a3ec40f10ae7408acb9df7ac7b3adf442cbcb24fcccddcca26f26b0c27",
+      "bytes": 830878
+    },
+    {
+      "file": "assets/rebirth-cycle-6-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "50f7c0066e9f68a8493939ca64876a7d38ca7579ab7dec1649ed06a8482731b1",
+      "bytes": 229540
+    },
+    {
+      "file": "assets/rebirth-cycle-6.png",
+      "status": 200,
+      "match": true,
+      "sha256": "c965f58a6110e12019acde465fe62cff3c72c3f1f6d610ff8b0235f42afe6799",
+      "bytes": 822323
+    },
+    {
+      "file": "assets/rebirth-portraits.json",
+      "status": 200,
+      "match": true,
+      "sha256": "adec9c7668629316bb1828cddcca925b8ee56ab7c7d315f0c465889815c691ce",
+      "bytes": 2529
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-1-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "88a0a657d7be07620cd9b50d8768f460c8a576c7afd03c47b7097885f51c9a88",
+      "bytes": 121012
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-1.png",
+      "status": 200,
+      "match": true,
+      "sha256": "9d118b2a116206b9cd038e291c10af9e3a4670b95ae6292d830da1e68ba5de4b",
+      "bytes": 299774
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-2-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "225e1db02d15eacee909e7ec89b3b1b5fdef1cf7d3154ddc193ea1af3afb5316",
+      "bytes": 121948
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-2.png",
+      "status": 200,
+      "match": true,
+      "sha256": "154208fb5a65f1cfd171a5344b884617748fa7cf48271b1507afd1a790b529c3",
+      "bytes": 302062
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-3-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "5c362de7e7447a7dc499b45a78c80347715223da51299f8509e313fdbc94ddf9",
+      "bytes": 127352
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-3.png",
+      "status": 200,
+      "match": true,
+      "sha256": "d3555f115b3bc9e22c7a5237b08bef01972007e1ec624ba388a5e40ea2ffef64",
+      "bytes": 299275
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-4-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b29b66e7466127615ec823c895a8608d28eb1275cb4ce688c67e7630b0eaf796",
+      "bytes": 129580
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-4.png",
+      "status": 200,
+      "match": true,
+      "sha256": "18f7ca9d5dcccfcbff8bbd692b333757543ef6e3211a5cceb20e50a1e1094e7f",
+      "bytes": 305611
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-5-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "e7ae12b2561470d1b5e6d1caab7058bf2ddf11d39bb73dc8ec3ef6b237c8f6cf",
+      "bytes": 132662
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-5.png",
+      "status": 200,
+      "match": true,
+      "sha256": "451da7883edafae0289f7d302bcebaf45e8165a728f4c2e919b6804ff30e41f9",
+      "bytes": 320017
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-6-web.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "9c7b34e55ad0a95b1364cdbb1467be766975edd885b273d2628d6711af3542c1",
+      "bytes": 117406
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-6.png",
+      "status": 200,
+      "match": true,
+      "sha256": "71fdcd9012e8de8c40021db4999b5c58845c9606ade8ed7ff56db97652f9b023",
+      "bytes": 292811
+    },
+    {
+      "file": "assets/rebirth-quick-lists.json",
+      "status": 200,
+      "match": true,
+      "sha256": "fc8b921a91c02a11e7c984f9f1886fcb658fad5a1506c7d5ac3052ca5a0cd71b",
+      "bytes": 171295
+    },
+    {
+      "file": "assets/rebirth-ranks.json",
+      "status": 200,
+      "match": true,
+      "sha256": "e897d2a9df813bc179fed31a5ef22fb83b8299eae93d5095c2ff9f51a243a5c7",
+      "bytes": 224285
+    },
+    {
+      "file": "assets/upgrade-chip-costs.json",
+      "status": 200,
+      "match": true,
+      "sha256": "667dc0392a51df4043e8214ba4896319808c34aa9ca267b0f74b41e901907ff5",
+      "bytes": 869
+    },
+    {
+      "file": "assets/portraits/2bb.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "c632bff9efaa687095cc1d60a78a25d17df887eb31e0e241f6020fddb1c0aad6",
+      "bytes": 31082
+    },
+    {
+      "file": "assets/portraits/a-lt.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "5b6a679256be39053c9cddd513a296b3a46e860d2bdce52fc5a871016a2377c5",
+      "bytes": 27930
+    },
+    {
+      "file": "assets/portraits/amp-walker.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "4e081466b89e1faf8ccff46e46eedc8357d0f4280aa46b5c6a3e5436245f64f1",
+      "bytes": 28206
+    },
+    {
+      "file": "assets/portraits/arg.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "40c3ace3a3f27b010d41e49e4a460410dd4a3c6168427f192125e5f8cf490727",
+      "bytes": 31670
+    },
+    {
+      "file": "assets/portraits/arm-core.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "279879daf286d80a0ff7e6173a927ea4e400346f929682b5ec7f5da8f3321cb4",
+      "bytes": 39800
+    },
+    {
+      "file": "assets/portraits/ax-l.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "ab8db8212045ffe62a180d9dfc38a504d2c27100fce820bbcdfb2995b225e9dc",
+      "bytes": 52618
+    },
+    {
+      "file": "assets/portraits/axi-pod.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "882f135fb8de18321e2e5e378f18340144f346c4731819be1e05df882fc8d5f7",
+      "bytes": 35206
+    },
+    {
+      "file": "assets/portraits/b-u4d.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "8a52a9fdbb9d6d1467056876ae068d4918a4eb1da61b6e9dbb50c1707b381d79",
+      "bytes": 39396
+    },
+    {
+      "file": "assets/portraits/b1-battle.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "88189d3ae3b2191854b282f4c1d7035195617b5e24b49dab30c1a25acfab185b",
+      "bytes": 39480
+    },
+    {
+      "file": "assets/portraits/b1-heavy.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "630ff333204b940a1a9b55511051a828b8e4eaf8b38d65a4915360a18b439f6a",
+      "bytes": 38614
+    },
+    {
+      "file": "assets/portraits/b1-security.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "a550dcd0082189ed7f5bb8c245322ee4e30fd45be30358f3e0105579ffc64c83",
+      "bytes": 44562
+    },
+    {
+      "file": "assets/portraits/b2-heavy.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "4ed9b8464b05f8e4c2b962a18cb93c36f8cf0780d723280d93ac901507920ce2",
+      "bytes": 40430
+    },
+    {
+      "file": "assets/portraits/b2-rp.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f7112e787afac3da6a43c387011109fc00c1fa0c16a9fca76a6316c4bb006ab9",
+      "bytes": 42060
+    },
+    {
+      "file": "assets/portraits/b2-super.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3a21181b30208425ec3d987ef1b39179d10cf394b818f1096f738738d5e8b508",
+      "bytes": 46400
+    },
+    {
+      "file": "assets/portraits/bal-core.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "38172c5663e7cc78651eff74803a2c11aa631fa3b3d72ef022e80e39bdc97c47",
+      "bytes": 29340
+    },
+    {
+      "file": "assets/portraits/bb.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "fc409dc7d400df88dc7b8ef4f4f3c73996c1241c9201d903a89c16b0e6b56695",
+      "bytes": 30008
+    },
+    {
+      "file": "assets/portraits/bb9.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1d786ead6c7b36a2cea2ad0d1927a43ecd60f3024e5a360b0cb746ca7d6e529e",
+      "bytes": 33494
+    },
+    {
+      "file": "assets/portraits/bdx-explorer.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b38f251ad3823b192d24c5e07d3c00d5f8fd1df554de7db2f9b9c4ebf7b3c43a",
+      "bytes": 23842
+    },
+    {
+      "file": "assets/portraits/bi-bit.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "c8eda4f9989d2649ab44b2a5aa38a9a35d8e907256cd39d7c8a5407e6267f67b",
+      "bytes": 35052
+    },
+    {
+      "file": "assets/portraits/btl-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "14bbe4345e063b43b05307b108f56272b0a8009250131079554932c136b1bb4f",
+      "bytes": 38924
+    },
+    {
+      "file": "assets/portraits/cb.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "664a05a756d1a7fb0108b3ff05af9809859c9e6d9f1af0c768b1ba481771c9ce",
+      "bytes": 26410
+    },
+    {
+      "file": "assets/portraits/cyclens.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f29652e6af9700dd8ee6508f4935e458b7a6b8875503f90caf11086e5359a89e",
+      "bytes": 36676
+    },
+    {
+      "file": "assets/portraits/cyclo-grav.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "273845e8c594fc96c14996eafdff02796250e712f9cf2fb2300f2b3ead99a86a",
+      "bytes": 35040
+    },
+    {
+      "file": "assets/portraits/drft-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "66d2e4ce16b0390c791fa5c707484cda56ab23008e37e8733ad6d18cceda8e9d",
+      "bytes": 40208
+    },
+    {
+      "file": "assets/portraits/drk-1-probe.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b8982a74bda82b652995e7e468c8936ce228a0c94fef201434d869c17cceba74",
+      "bytes": 19128
+    },
+    {
+      "file": "assets/portraits/ecg.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "82eecd37aef9c091259d797c92cebbc7c3f44c54f58523fe80f7d25e5b1587b3",
+      "bytes": 33370
+    },
+    {
+      "file": "assets/portraits/eg-58.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "795bc2492947d5b6b3907aaff693f65964be49f45a2aed4f16503c77a4d89da6",
+      "bytes": 26596
+    },
+    {
+      "file": "assets/portraits/egl.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "7140e4f90a0c427c5ccd0153d7c36f9ddd973ebda694a56b46a67f6ab53be3a0",
+      "bytes": 26412
+    },
+    {
+      "file": "assets/portraits/fus-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "94f47966ac3cd085d9084d9b61e67bbdd607f0afe3f921754c8ac010ad5eb52f",
+      "bytes": 34318
+    },
+    {
+      "file": "assets/portraits/gonk.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "d37694c965a331e7f211deb9de116439d8717b482365c2df220dc7d4e3f47dac",
+      "bytes": 20958
+    },
+    {
+      "file": "assets/portraits/groundmech.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "8adaeaab5ca1744e5725f4f0388abf34ec09f54f2aa996244d7dca4af4b48acc",
+      "bytes": 25530
+    },
+    {
+      "file": "assets/portraits/gunrunner.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "0841b4335a037f518682897c643bacce6262271205692f0cb1df44246d6c6691",
+      "bytes": 34832
+    },
+    {
+      "file": "assets/portraits/haul-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "44ebcbd741fefd1b7421f169ccfbb146c72e05ae2c63a1a41b377b617ebea9e4",
+      "bytes": 40986
+    },
+    {
+      "file": "assets/portraits/hov-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "53d417350b00b46b284c547d34b10406af8ab5d16d8fc4e7f0bd409e0b392e5b",
+      "bytes": 33184
+    },
+    {
+      "file": "assets/portraits/hv-ee.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "4e15c520aca3de318d76a4f7737230f96950949da2346e8fd23c2847cc900803",
+      "bytes": 22124
+    },
+    {
+      "file": "assets/portraits/id10.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6186c6aef74282cc09c20b38da011a345a0071e19783d3a39bb858b9d4311161",
+      "bytes": 34526
+    },
+    {
+      "file": "assets/portraits/ig.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "69fd46bb3625a797e895b000eb844cb38e4cb687496160222d3c92d5159c44da",
+      "bytes": 56128
+    },
+    {
+      "file": "assets/portraits/imperial-probe.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6fa256eaf7d77247f5b3e9f467ac858abdc0824d56ffb012f1c27189fcdc64d2",
+      "bytes": 36556
+    },
+    {
+      "file": "assets/portraits/ion-probe.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "89086e51f74e0e6a7412c9fe10dc52e1fc5f63dcdc136c2bfeacdb135c28b65f",
+      "bytes": 37634
+    },
+    {
+      "file": "assets/portraits/jo9-4mn.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "86b74179f38fc93fb14920984e17524da770665b510aefa325fd8a3511d7e2ec",
+      "bytes": 44524
+    },
+    {
+      "file": "assets/portraits/kl-nk.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2ecb086e48f6fb7f6664e9b45b6d74c661bbd365b32623578ff28f985abe7f52",
+      "bytes": 32890
+    },
+    {
+      "file": "assets/portraits/kt.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "443a802e29addd363e63b4d06e9e99916d3304922a8c37a230578eeb9070f3cd",
+      "bytes": 30878
+    },
+    {
+      "file": "assets/portraits/kx.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2ce61eec49d5d783be91a61568c3e142ed36477199a2ae9b14a0d7766944dd6c",
+      "bytes": 31560
+    },
+    {
+      "file": "assets/portraits/lep.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "ee9715430b8662c6f53d2e7129aef379090f1d79659f46e7019923615e655e30",
+      "bytes": 19742
+    },
+    {
+      "file": "assets/portraits/lft-3r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "e1b42f3f09e05eff94c61ba05048ba5408f52d88f170c7fc9aa02b5d046e62d3",
+      "bytes": 46466
+    },
+    {
+      "file": "assets/portraits/lng-shot.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b57a0fbf299e80a43f5e85a3886d2b8bfa01b5fd0b395f0718c45302dd4f4f14",
+      "bytes": 37194
+    },
+    {
+      "file": "assets/portraits/lo.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "a2d39f147569b7c36452598ae793afd99367397d16ea790723669a6a3d2ce3d3",
+      "bytes": 19328
+    },
+    {
+      "file": "assets/portraits/loadlifter.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "44788cc9c686fd09430bf4d67dae402cd460f4c8492f0bf26b908a2ec51910cc",
+      "bytes": 51616
+    },
+    {
+      "file": "assets/portraits/lom.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "064d0614346df2eaafd52050cd18099074ec58e194137bdc8234f3c01333bf29",
+      "bytes": 52160
+    },
+    {
+      "file": "assets/portraits/low-mo.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "992c0b27717f71ba6180e9bcc668c062e5be33dfe6275c85369f8aca6cb72f1c",
+      "bytes": 19714
+    },
+    {
+      "file": "assets/portraits/lug-g.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "1bde601eae894b3f936f42f6ad61dd8a880edf4bf36d8be6de3dddea6e805a33",
+      "bytes": 53826
+    },
+    {
+      "file": "assets/portraits/mecha-droid.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f80fe621438ab25c4a4cec07472f34fecc9c0d3d2214b3c0a3087c553ca09a37",
+      "bytes": 34288
+    },
+    {
+      "file": "assets/portraits/mo-trak.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "466364943cda5aabc479ff32500284b9a092449de718d5c2068baa57f64286c0",
+      "bytes": 30300
+    },
+    {
+      "file": "assets/portraits/mo-tro.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6300464f60863e02feb6ca1cee2e96f51238a0603fd8ccffbce627d620a657e2",
+      "bytes": 44200
+    },
+    {
+      "file": "assets/portraits/mono-wlkr.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3070c842fdc2b3a9c44f856c1b1c651edce306311b46abbe42ad83523b48be21",
+      "bytes": 24424
+    },
+    {
+      "file": "assets/portraits/mouse.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b108c3b1336a11d29e678c71e933c9ba76f7cd53c8546f6cc2af9c7eec90b448",
+      "bytes": 18760
+    },
+    {
+      "file": "assets/portraits/mph.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "443db0ffbc103fddba49ef1fb48af89888fa28c5d9b9bbca9c2f425c10fc7179",
+      "bytes": 23570
+    },
+    {
+      "file": "assets/portraits/n-ul.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b2cbfe7f57033f72f433fcf28b14a7725a03304dad3d08dca12cee89bcadf3a2",
+      "bytes": 39260
+    },
+    {
+      "file": "assets/portraits/nav-ex.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "289da793e62afad7ee767865e1555dcdd57383421ba6dc02b235749c1bcbd384",
+      "bytes": 40606
+    },
+    {
+      "file": "assets/portraits/opt-ar.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "ceaa559cf0c5de83762474130959856ee8b142d6c059859864cdbb9d00793740",
+      "bytes": 48944
+    },
+    {
+      "file": "assets/portraits/opti-pod.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "71bc1d933558997dc49215fbe1d0b10b75c6dad33d5ef1e664abb3fe3125a4f3",
+      "bytes": 19538
+    },
+    {
+      "file": "assets/portraits/opti-strk.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "a4c574e8d7a0bf92906d059a47a5559c0e8408b92dcd03bef51a28adb96c2d13",
+      "bytes": 33698
+    },
+    {
+      "file": "assets/portraits/orb-walker.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "dd60c33cea61f727c1e2a93ddc6319908af3bb34e909538323b6db1ea39eacb9",
+      "bytes": 18940
+    },
+    {
+      "file": "assets/portraits/orb-xl.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "32e6efb77c61c1b40214eded2b2dde11aa560e846d3ec0f86549bebb39a395c7",
+      "bytes": 39034
+    },
+    {
+      "file": "assets/portraits/pit.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "bc42f5d1b6a9f00414cf744dfce244e593e7e2e2ada7277bbd5a4eb90d76a36a",
+      "bytes": 30866
+    },
+    {
+      "file": "assets/portraits/plnk.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2084b96064df1df42336809464b5231ad2e729cf3b8917f1cd0aa85fe62f2f97",
+      "bytes": 30724
+    },
+    {
+      "file": "assets/portraits/proto-roller.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "bb92f579678a39e8caa531d8f1e1f915eb6adc3fb063f94416d4478781fc7334",
+      "bytes": 40198
+    },
+    {
+      "file": "assets/portraits/pz.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "642672f0b97e3b3faef5b7b5cc259f0f6e7befbb1db74dca03d9f97927805aa7",
+      "bytes": 33936
+    },
+    {
+      "file": "assets/portraits/qik-bit.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "2ca6f3104723d447e7ada1be164f7f06c00db02e493cd35fafd467eadaf3ac90",
+      "bytes": 28086
+    },
+    {
+      "file": "assets/portraits/quad-sentry.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b33129090fd49ed63b21d45b8a1f45f295156f8441d54fe73b819cf3f53774f2",
+      "bytes": 30866
+    },
+    {
+      "file": "assets/portraits/r2.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "876f5bc179451c466c5ddff677cbf152593891bf2dee6ff389b197409084da2a",
+      "bytes": 35486
+    },
+    {
+      "file": "assets/portraits/r3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f0042f589c656306b674237d292750a69ac3b17f45f6165c5c276b57086a1140",
+      "bytes": 33680
+    },
+    {
+      "file": "assets/portraits/r4.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "f2af5fde7821980cf8d867c8337faec538fd11b2c1b7726731ab25e7b7b8f2c3",
+      "bytes": 39696
+    },
+    {
+      "file": "assets/portraits/r5.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "618d226557b8696b45d60aa92780b57807a7cefb41281ed478b0add33d28c3c0",
+      "bytes": 36938
+    },
+    {
+      "file": "assets/portraits/r6.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "fb8356d093a4cf3f1f85bea3f1ca830aacef174a4c086db43b0af411cf236dbd",
+      "bytes": 39140
+    },
+    {
+      "file": "assets/portraits/r7.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "7ae6ed1652f2eb97e14123d7207baaea7a8089dcbe95dbf1018ffc418549f519",
+      "bytes": 47774
+    },
+    {
+      "file": "assets/portraits/r8.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6a89a813ca6b863dc9686e30d0b6541cc26f45a2d73fd97989b6a91a6b1c14d5",
+      "bytes": 41194
+    },
+    {
+      "file": "assets/portraits/r9.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "77a53c83c49828d7a5cd3ff1a6706847733ca2d15318025083180103ff8dc0bd",
+      "bytes": 42748
+    },
+    {
+      "file": "assets/portraits/ric-1200.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "fdd20f5e70ee4f695c128a4fa0930c2e33a41cc5894a8b00f45adb548db9e923",
+      "bytes": 44366
+    },
+    {
+      "file": "assets/portraits/ric.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "252e032006a69ef2c2d04be466a221bb62121ad9e0f7face5d52e0c3a1ff62fd",
+      "bytes": 36588
+    },
+    {
+      "file": "assets/portraits/riv-3t.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "91465057e5ebab93c595eaa74bf3f3b2285c4cb74239ef62e13da326b0b72c27",
+      "bytes": 45534
+    },
+    {
+      "file": "assets/portraits/ro-tor.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "224bd2c0764b779f3ac3cdb870f7011486acecd99ccd26833df3985625b05b23",
+      "bytes": 42592
+    },
+    {
+      "file": "assets/portraits/roll-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "8eea68bfd7f9d6fa14f921b3ba51a35a2350d2581541875c097a81072fde58ad",
+      "bytes": 24252
+    },
+    {
+      "file": "assets/portraits/scrp-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "438606c8e617c199cde37783c513a05e0137c3c4cbfa201b59e955694bcb50c2",
+      "bytes": 22812
+    },
+    {
+      "file": "assets/portraits/sen-tri.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "94444ac53bec94ccb35cf4174542dc969be7f32eaaebf42c5fb88234fd3cec81",
+      "bytes": 31152
+    },
+    {
+      "file": "assets/portraits/senate-hovercam.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "b7bf919eabc065300eb8df724513a97b0454bed42bbf23ebaae266eef65ce793",
+      "bytes": 22330
+    },
+    {
+      "file": "assets/portraits/skm-mr.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "36567bc92f9c8bc0ab557c596f24d77cf9916195e48812f996c0b634548e395d",
+      "bytes": 39118
+    },
+    {
+      "file": "assets/portraits/snow-mouse.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6dfd89f5e354af61f75fdf6016accaebb846aaaca7c22bf3460679d2575ea872",
+      "bytes": 30946
+    },
+    {
+      "file": "assets/portraits/srv-o.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "34fa63ecaed5890b80ed0c9efefb024b01c7dc603138462ace898c7ef665bd97",
+      "bytes": 50388
+    },
+    {
+      "file": "assets/portraits/strd-3.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "04b38f73eed9a4b7ca806021568d40a9270628f063aa403cb97de4badad1e09b",
+      "bytes": 30252
+    },
+    {
+      "file": "assets/portraits/strike-orb.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "3e26c397c384eb20667016c8558ccaf5af1e13b40680a234cd717a2fd8a571ea",
+      "bytes": 36864
+    },
+    {
+      "file": "assets/portraits/tda.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "c2033f8e2b21b19c32b1fec3239b4e799aa72373be9a19315c23b6fceb55b53c",
+      "bytes": 34476
+    },
+    {
+      "file": "assets/portraits/tor-q.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "a0eecc8d9d1814ce08099e56e63acb8a205c042a36269bfa59ee81f804ff875a",
+      "bytes": 63996
+    },
+    {
+      "file": "assets/portraits/trak-r.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "cd7880794481acdb2d4adbf029d990969bd12c474ec0e30c4b1c628566aeaabc",
+      "bytes": 29498
+    },
+    {
+      "file": "assets/portraits/tri-tek.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "ae6fef6fdf82ba195734359a6ced6a8137d7816890cee9a961dfbb5925f5b962",
+      "bytes": 31826
+    },
+    {
+      "file": "assets/portraits/util-tec.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "bb96c4317d063baa93e0738e98ce73b705d32556fbc2139cb7ad41c2e3b152dd",
+      "bytes": 28930
+    },
+    {
+      "file": "assets/portraits/vect-arm.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "7f388d912451ca33c1637302f91de9843542176d95ad2954b131197439f69306",
+      "bytes": 36800
+    },
+    {
+      "file": "assets/portraits/whl-ex.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "fdbc3b52451294b851c6f5c9ea2b9902ed196209393c002df34d18ff2df10419",
+      "bytes": 27324
+    },
+    {
+      "file": "assets/portraits/x-onk.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "8518aac9a8e3003dfcff986d1ed10815ee8d4dd7c932fcd4b1a3fdb2644f9c12",
+      "bytes": 31610
+    },
+    {
+      "file": "assets/portraits/zro-tec.webp",
+      "status": 200,
+      "match": true,
+      "sha256": "6d0e7355e99f4220c443a7bf5653c4a970a73bcffe4f03cd95bed3212f664e1e",
+      "bytes": 21948
+    }
+  ]
+}

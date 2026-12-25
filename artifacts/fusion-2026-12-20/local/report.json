@@ -1,0 +1,26 @@
+{
+  "widths": [
+    1440,
+    390,
+    1280,
+    1060,
+    1024,
+    820,
+    768,
+    760,
+    360,
+    320,
+    1920
+  ],
+  "errors": [],
+  "scope": "local",
+  "outputs": 28,
+  "ingredients": 38,
+  "recipePortraits": 112,
+  "verifiedValuesPerPeriod": 168,
+  "periods": [
+    "second",
+    "hour"
+  ],
+  "activeChecks": 264
+}

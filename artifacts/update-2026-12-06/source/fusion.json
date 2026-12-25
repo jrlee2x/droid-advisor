@@ -1,0 +1,33 @@
+{
+  "note": "Fusion Lab recipes. Three droids go in, one comes out. Finished fusion droids also count as their recipe ingredients for rebirth requirements, using the fusion droid's current variant. Named recipes take priority over generic fusion results.",
+  "recipes": [
+    {"name": "WHL-EX", "type": "WORKER", "rarity": "RARE", "inputs": ["ARG", "MOUSE", "MOUSE"]},
+    {"name": "ZRO-TEC", "type": "ASTROMECH", "rarity": "RARE", "inputs": ["ID10", "ID10", "2BB"]},
+    {"name": "BTL-R", "type": "BATTLE", "rarity": "RARE", "inputs": ["BDX EXPLORER", "B1 BATTLE", "R9"]},
+    {"name": "N-UL", "type": "WORKER", "rarity": "EPIC", "inputs": ["B1 HEAVY", "GUNRUNNER", "BB"]},
+    {"name": "SCRP-R", "type": "ASTROMECH", "rarity": "EPIC", "inputs": ["GONK", "R6", "GROUNDMECH"]},
+    {"name": "ARM-CORE", "type": "BATTLE", "rarity": "EPIC", "inputs": ["ARG", "ARG", "B2 HEAVY"]},
+    {"name": "OPT-AR", "type": "BATTLE", "rarity": "EPIC", "inputs": ["R2", "R2", "B2 SUPER"]},
+    {"name": "RO-TOR", "type": "WORKER", "rarity": "LEGENDARY", "inputs": ["BB9", "PIT", "B1 BATTLE"]},
+    {"name": "FUS-3", "type": "WORKER", "rarity": "LEGENDARY", "inputs": ["R7", "B-U4D", "B-U4D"]},
+    {"name": "QIK-BIT", "type": "ASTROMECH", "rarity": "LEGENDARY", "inputs": ["GROUNDMECH", "GROUNDMECH", "BB9"]},
+    {"name": "ORB-XL", "type": "BATTLE", "rarity": "LEGENDARY", "inputs": ["CB", "GUNRUNNER", "B2-RP"]},
+    {"name": "RIV-3T", "type": "WORKER", "rarity": "MYTHIC", "inputs": ["KX", "IG", "RIC"]},
+    {"name": "LUG-G", "type": "WORKER", "rarity": "MYTHIC", "inputs": ["LOADLIFTER", "ID10", "R5"]},
+    {"name": "LOW-MO", "type": "WORKER", "rarity": "MYTHIC", "inputs": ["LOADLIFTER", "A-LT", "A-LT"]},
+    {"name": "AXI-POD", "type": "ASTROMECH", "rarity": "MYTHIC", "inputs": ["R7", "BDX EXPLORER", "RIC"]},
+    {"name": "SRV-O", "type": "BATTLE", "rarity": "MYTHIC", "inputs": ["RIC-1200", "B1 HEAVY", "B1 HEAVY"]},
+    {"name": "X-ONK", "type": "BATTLE", "rarity": "MYTHIC", "inputs": ["KX", "KX", "GONK"]},
+    {"name": "AX-L", "type": "BATTLE", "rarity": "MYTHIC", "inputs": ["IG", "IG", "MPH"]},
+    {"name": "BI-BIT", "type": "ASTROMECH", "rarity": "EPIC", "inputs": ["EGL", "R9", "R9"]},
+    {"name": "HV-EE", "type": "ASTROMECH", "rarity": "LEGENDARY", "inputs": ["JO9-4MN", "BB9", "BB9"]},
+    {"name": "MO-TRO", "type": "ASTROMECH", "rarity": "MYTHIC", "inputs": ["ECG", "A-LT", "A-LT"]},
+    {"name": "KL-NK", "type": "PROTOCOL", "rarity": "MYTHIC", "inputs": ["RIC", "PZ", "PZ"]},
+    {"name": "SKM-MR", "type": "ASTROMECH", "rarity": "MYTHIC", "inputs": ["SNOW MOUSE", "A-LT", "A-LT"]},
+    {"name": "TOR-Q", "type": "BATTLE", "rarity": "LEGENDARY", "inputs": ["B2-RP", "KT", "KT"]},
+    {"name": "STRD-3", "type": "WORKER", "rarity": "EPIC", "inputs": ["MPH", "SENATE HOVERCAM", "SENATE HOVERCAM"]},
+    {"name": "LFT-3R", "type": "BATTLE", "rarity": "COMMON", "inputs": ["GONK", "IMPERIAL PROBE", "IMPERIAL PROBE"]},
+    {"name": "ION PROBE", "type": "WORKER", "rarity": "COMMON", "inputs": ["MOUSE", "MOUSE", "ID10"]},
+    {"name": "QUAD SENTRY", "type": "ASTROMECH", "rarity": "COMMON", "inputs": ["R5", "R5", "ID10"]}
+  ]
+}

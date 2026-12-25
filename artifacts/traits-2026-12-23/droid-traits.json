@@ -1,0 +1,108 @@
+{
+  "iconics": [
+    {
+      "name": "B1 Mercenary", "portrait": "iconic-b1-mercenary.webp",
+      "trait": "On Retainer", "slot": "work",
+      "effect": "Keep earning 2× Kyber Crystals while B1 Mercenary works.",
+      "perk": "As a companion, B1 Mercenary doubles Kyber Crystals. This replaced the Cantina bonus in v1.43."
+    },
+    {
+      "name": "B2EMO", "portrait": "iconic-b2emo.webp",
+      "trait": "Salvage Burst", "slot": "companion",
+      "effect": "A complete scrap repair can award 5 Upgrade Chips.",
+      "perk": "B2EMO doubles the credits you earn from hitting the Scrap Station."
+    },
+    {
+      "name": "BB-8", "portrait": "iconic-bb-8.webp",
+      "trait": "Upgrade Chip Master", "slot": "work",
+      "effect": "Get 2× Upgrade Chips while BB-8 works, freeing a companion slot.",
+      "perk": "Equipping BB-8 as a companion doubles your Upgrade Chips."
+    },
+    {
+      "name": "Boss B9", "portrait": "iconic-boss-b9.webp",
+      "trait": "Family Business", "slot": "work",
+      "effect": "Contracts still pay 2× Syndicate Tokens while Boss B9 works.",
+      "perk": "As a companion, Boss B9 doubles Syndicate Tokens from contracts. Unlock this droid at Reputation level 40."
+    },
+    {
+      "name": "C-3PO", "portrait": "iconic-c-3po.webp",
+      "trait": "Droid Sell Master", "slot": "work",
+      "effect": "Earn 2× credits from droid sales while C-3PO works.",
+      "perk": "As a companion, C-3PO doubles the credits you receive when you sell a droid."
+    },
+    {
+      "name": "CB-23", "portrait": "iconic-cb-23.webp",
+      "trait": "Hyperdrive", "slot": "mission",
+      "effect": "Triple the rewards from CB-23’s own Astromech mission.",
+      "perk": "Assign CB-23 to unlock a secret mission that pays Upgrade Chips and sometimes Nova Crystals."
+    },
+    {
+      "name": "Chopper", "portrait": "iconic-chopper.webp",
+      "trait": "Crit Expert", "slot": "companion",
+      "effect": "Your first Multi Crit is guaranteed when crafting.",
+      "perk": "Chopper adds 50% to both critical chance and critical damage while you craft."
+    },
+    {
+      "name": "D-O", "portrait": "iconic-d-o.webp",
+      "trait": "Fusion Master", "slot": "work",
+      "effect": "Fusion takes half the usual time while D-O works.",
+      "perk": "Equipping D-O as a companion cuts Fusion Tank time in half."
+    },
+    {
+      "name": "DJ R-3X", "portrait": "iconic-dj-r-3x.webp",
+      "trait": "World Mission Master", "slot": "work",
+      "effect": "Keep 2× World Mission progress and double rolled crate rewards while DJ R-3X works.",
+      "perk": "As a companion, DJ R-3X doubles progress and repeats the random reward from World Mission and Super Crates. Guaranteed credits and chips pay once."
+    },
+    {
+      "name": "IG-11 Marshal", "portrait": "iconic-ig-11-marshal.webp",
+      "trait": "Blueprint Protector", "slot": "companion",
+      "effect": "Other players can’t pick up your blueprints.",
+      "perk": "IG-11 Marshal gives you a shield while you carry a blueprint."
+    },
+    {
+      "name": "Mister Bones", "portrait": "iconic-mister-bones.webp",
+      "trait": "Lifesteal", "slot": "companion",
+      "effect": "Recover 20% of your health each time you defeat an enemy.",
+      "perk": "Mister Bones deals double damage as your companion."
+    },
+    {
+      "name": "R2-D2", "portrait": "iconic-r2-d2.webp",
+      "trait": "Double Crate Chance", "slot": "mission",
+      "effect": "Each other Astromech mission has a 50% chance to pay two crates while R2-D2 is on a mission.",
+      "perk": "R2-D2’s own assigned mission already pays two crates. The trait helps the other mission slots."
+    },
+    {
+      "name": "Scourge Prime", "portrait": "iconic-scourge-prime.webp",
+      "trait": "Hive Mind Master", "slot": "work",
+      "effect": "Add 5 to the Hive Mind count for your Scourge droids while Scourge Prime works.",
+      "perk": "In a Credits Protocol slot, Scourge Prime connects the bay’s non-Iconic droids to Hive Mind. Whether that slot also activates the +5 trait is unconfirmed."
+    },
+    {
+      "name": "WG-22", "portrait": "iconic-wg-22.webp",
+      "trait": "Flawless Duplicator", "slot": "companion",
+      "effect": "A Flawless build also gives you a blueprint.",
+      "perk": "WG-22 doubles your chance of crafting a Flawless droid."
+    }
+  ],
+  "tiered": [
+    {"trait":"Credit Per Second Multiplier", "slot":"Working", "stat":"This droid’s credits per second", "iconic":false, "values":["+10%","+20%","+35%","+50%"]},
+    {"trait":"Pickaxe Level", "slot":"Companion", "stat":"Extra pickaxe levels", "iconic":true, "values":["+2","+4","+6","+10"]},
+    {"trait":"Health", "slot":"Companion", "stat":"Maximum HP", "iconic":true, "values":["+50","+100","+150","+250"]},
+    {"trait":"Crafting Speed", "slot":"Companion", "stat":"Faster crafting", "iconic":true, "values":["+5%","+10%","+15%","+25%"]},
+    {"trait":"Critical Chance", "slot":"Companion", "stat":"Chance of a critical hit", "iconic":true, "values":["+5%","+10%","+15%","+25%"]},
+    {"trait":"Critical Amount", "slot":"Companion", "stat":"Strength of a critical hit", "iconic":true, "values":["+10%","+20%","+30%","+50%"]},
+    {"trait":"Upgrade Chip Bonus", "slot":"Companion", "stat":"Extra Upgrade Chips", "iconic":false, "values":["+20%","+40%","+60%","+100%"]},
+    {"trait":"Scrap Specialist", "slot":"Companion", "stat":"Credits from Scrap Stations", "iconic":true, "values":["+10%","+20%","+30%","+50%"]},
+    {"trait":"Fusion Expert", "slot":"Companion", "stat":"Pickaxe contribution to fusions", "iconic":true, "values":["+20%","+40%","+70%","+100%"]},
+    {"trait":"Mission Efficiency", "slot":"Astromech mission", "stat":"Speed of this mission, Astromechs only", "iconic":false, "values":["+5%","+10%","+15%","+25%"]},
+    {"trait":"Offline Earnings", "slot":"Working", "stat":"Total credits earned offline", "iconic":true, "values":["+2%","+4%","+6%","+10%"]}
+  ],
+  "rainbow": [
+    {"trait":"Passive Credits", "slot":"Companion", "iconic":false, "effect":"Earn credits every 5 seconds. The game lists 25% without specifying the base amount."},
+    {"trait":"Overclocked", "slot":"Companion", "iconic":false, "effect":"Double the droid’s companion bonus."},
+    {"trait":"Chip Finder", "slot":"Companion", "iconic":true, "effect":"Earn twice as many Upgrade Chips when you finish a droid build."},
+    {"trait":"Fusion Preservation", "slot":"Fusion", "iconic":false, "effect":"Keep this ingredient after one fusion. Check the trait again before reusing the droid."},
+    {"trait":"Golden Splash Refill", "slot":"Companion", "iconic":true, "effect":"Get a Gold Splash every 2 minutes while hitting the Depot."}
+  ]
+}

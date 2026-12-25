@@ -1,0 +1,906 @@
+[
+  {
+    "file": "droids.css",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/droids.css?v=v142-20261206",
+    "sha256": "af53310d945018c904f9b718db1113c7f7c5634c720c6ba801fe0e99192a68cb",
+    "bytes": 4083,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "droids.html",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/droids",
+    "sha256": "71b8a32b865f78e5c0b4c40ce526e3d65944d2b7fffa686b19304bdedbb5e2aa",
+    "bytes": 7296,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "droids.js",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/droids.js?v=v142-20261206",
+    "sha256": "af699e7d931fcd50f2df63f7594461fa6a07e1a481c4ce72aa467f3248357988",
+    "bytes": 4579,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "fusion.css",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/fusion.css?v=fusion-20261220",
+    "sha256": "bfa909aa936c364b821aab79f994d042f53ba96ec973af0b3910d942c9fb119a",
+    "bytes": 27264,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "fusion.html",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/fusion",
+    "sha256": "199f592f04bdda194b8b972e44c718d3d2333951e104979abb3730d682efd25d",
+    "bytes": 13801,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "fusion.js",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/fusion.js?v=fusion-20261220",
+    "sha256": "c3d2508f690ad65b32ef7c9359b62895d8fd15cce42ad7ec52dc160fbc83b3c2",
+    "bytes": 23463,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "index.html",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/",
+    "sha256": "8b862f81785c12dfc7b57eb11387596ffe5dd95b6bd14e24777430d3fa550d66",
+    "bytes": 14194,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "script.js",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/script.js?v=v142-20261206",
+    "sha256": "83c261928354cd9ed212e7b4ca27094b6cd0412c0e67acf61a048408510e3cfe",
+    "bytes": 4328,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "styles.css",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/styles.css?v=fusion-20261220",
+    "sha256": "a6d9e9898aaabcdeb11bceb0ff98e4bd7ad0842037d5081d009b24e01c89687b",
+    "bytes": 10923,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/all-droid-income.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/all-droid-income.json?v=fusion-20261220",
+    "sha256": "ccc4d08b3eefa97beeb671bb833393d3310738d1be97125fb832af4f9672d627",
+    "bytes": 42277,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income-preview.jpg",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-all-droid-income-preview.jpg?v=v142-20261206",
+    "sha256": "ac9b1cd9eee2a166c075517399e9f8c57917ec2228554ed650bb02f1d51772a3",
+    "bytes": 151356,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-all-droid-income-web.webp?v=v142-20261206",
+    "sha256": "2168eaf8a4166236a3b8dbcec794b364911597023261262f0bc21545a56ae55a",
+    "bytes": 198002,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-all-droid-income.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-all-droid-income.png?v=v142-20261206",
+    "sha256": "d72256e3016cc8941dd43733be27cff2981f13949f7b31a4b1d6d71eb15e5a99",
+    "bytes": 995076,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-all-rebirth-cycles-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-all-rebirth-cycles-web.webp?v=v142-20261206",
+    "sha256": "edacbc86f91ce4b5fc6fb60caf8b7fb31700574015411eb5f8d427b163b6ea32",
+    "bytes": 218120,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-all-rebirth-cycles.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-all-rebirth-cycles.png?v=v142-20261206",
+    "sha256": "9742c9772464d8a268d381d37da49e72acdded58029b7c47d264c098e627f75e",
+    "bytes": 1749626,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-fusion-chart-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-fusion-chart-web.webp?v=fusion-20261220",
+    "sha256": "4e2585149c246b60f52d83c8fa2212e900e34f943eee0d868d97a03b028f28ff",
+    "bytes": 227748,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-fusion-chart.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-fusion-chart.png?v=fusion-20261220",
+    "sha256": "20f217a22e94459d02f23450d24b4baaf0ae1ba6d3fd8e53f39d1745714bbe95",
+    "bytes": 1222650,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-fusion-income-impact-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-fusion-income-impact-web.webp?v=fusion-20261220",
+    "sha256": "f2f9d931d8a0047445871d7e8a8a9cbc982e62051253c8685e7b33ae674018a4",
+    "bytes": 76508,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-fusion-income-impact.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-fusion-income-impact.png?v=fusion-20261220",
+    "sha256": "c93bf8075156923042b8b81a7d1208114560b1ddb64e6a6afd90994f9b797fbf",
+    "bytes": 402022,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-fusion-preview.jpg",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-fusion-preview.jpg?v=fusion-20261220",
+    "sha256": "492d05ac079a995f008e596d37acefc3649d8cdf5c3d0a4d3f619b9515ca6207",
+    "bytes": 105626,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-logo.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-logo.png?v=v142-20261206",
+    "sha256": "f6886b2e02b0dcf048885f70fd845b4ea570e34591b3b812694cd8b8d2735212",
+    "bytes": 94817,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-rebirth-chart-preview.jpg",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-rebirth-chart-preview.jpg?v=v142-20261206",
+    "sha256": "9671170c7c0dc5b73fe5c87d43bebf793e6feece548064b9548b442630014c7b",
+    "bytes": 170285,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-upgrade-chip-costs-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-upgrade-chip-costs-web.webp?v=v142-20261206",
+    "sha256": "dcd6f15e724dc122c870fce6ce23a4f59b7bc35df192a1df0aa0933d75fe4f1a",
+    "bytes": 37898,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/droid-advisor-upgrade-chip-costs.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/droid-advisor-upgrade-chip-costs.png?v=v142-20261206",
+    "sha256": "434c00efe1d51f1fea9022edf009427a324efbb3b17e7c7b0e632448aa14528e",
+    "bytes": 115288,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/fusion-kyber.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/fusion-kyber.json?v=fusion-20261220",
+    "sha256": "6616836d7daa04744952e736f86db09322e2b907ab2bdf6db440d7e16e58dbee",
+    "bytes": 2062,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/fusion-profitability.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/fusion-profitability.json?v=fusion-20261220",
+    "sha256": "be4dfedfdeeedc29282dd2cd180679c28b6564af1c49bfb9fad71691c1092747",
+    "bytes": 92541,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/fusion-recipes.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/fusion-recipes.json?v=fusion-20261220",
+    "sha256": "8a9febd7ab50ef5188e6b6db03ed71d9d617a2d1e4057736e05a91b380b04a05",
+    "bytes": 26007,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-1-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-1-web.webp?v=v142-20261206",
+    "sha256": "0eb1126893cb005041c1ce3f9a44bb426c4a0e950b55aa60684703e869280201",
+    "bytes": 233046,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-1.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-1.png?v=v142-20261206",
+    "sha256": "71ec9b239595b17b71d01f13959f8e3f5c615aaae5644e9a2a636f580ee0c876",
+    "bytes": 813164,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-2-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-2-web.webp?v=v142-20261206",
+    "sha256": "334918b80c52dc56c783f2118138fcde60ede88a0090105c227b95af9bc1fd05",
+    "bytes": 231982,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-2.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-2.png?v=v142-20261206",
+    "sha256": "997df774c378df0704d5115e12a481e4975aec6aab9a1058987b989dbf912e59",
+    "bytes": 809453,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-3-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-3-web.webp?v=v142-20261206",
+    "sha256": "820da44011ec3eb319ccec115b9bdce8defcce2c0e56e746e3043cfa5d677c30",
+    "bytes": 232842,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-3.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-3.png?v=v142-20261206",
+    "sha256": "e316eb2d3dcc722554d180fb11543b245c66cdb7f677ac9839cc95806bbb5115",
+    "bytes": 812910,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-4-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-4-web.webp?v=v142-20261206",
+    "sha256": "e1bd949ef4f97df189c61ed8077c144cbce7879e45edc7b1fb2c38db28d17fc1",
+    "bytes": 232686,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-4.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-4.png?v=v142-20261206",
+    "sha256": "cfb9efa27261bfc3ae24f0b664c31547f440591d5fc99db1e4d3825eab9a142d",
+    "bytes": 813235,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-5-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-5-web.webp?v=v142-20261206",
+    "sha256": "2286c8f279bcca5e1f34a9fb7d2660d392c56f2e775cbb0ea8f9306dee74b608",
+    "bytes": 231726,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-5.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-5.png?v=v142-20261206",
+    "sha256": "32a9cb3891d54d161f3d2616aa6e45dbc63e9e2f48c4eb634bd6b06483d08720",
+    "bytes": 808030,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-6-web.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-6-web.webp?v=v142-20261206",
+    "sha256": "2a2e7602cb360afc5938a0035e9f455aa2d0f9a48ba630cd2890fb92c639b821",
+    "bytes": 228180,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-cycle-6.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-cycle-6.png?v=v142-20261206",
+    "sha256": "dc1c69fcaf707060696c7126a62dadec63addf4dce5889674774cb508c2f23fb",
+    "bytes": 787118,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-1.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-1.png?v=v142-20261206",
+    "sha256": "99d2d11636653f733f959b4c3ac2c021601a5f367433a8d328434b5a842bc807",
+    "bytes": 187027,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-2.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-2.png?v=v142-20261206",
+    "sha256": "11762848dd014e7a6005b4d24a586c795b3a197381998ba58218f8bb5147ecad",
+    "bytes": 193093,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-3.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-3.png?v=v142-20261206",
+    "sha256": "bcca3d538db2310e6d422f08da398d8a73575625382992263f35029e67ef6966",
+    "bytes": 198645,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-4.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-4.png?v=v142-20261206",
+    "sha256": "b55da0b14c6965fc11b27c7f2a71be913e643ac7c1a47ec8692010aa6ff5baa9",
+    "bytes": 198581,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-5.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-5.png?v=v142-20261206",
+    "sha256": "59fcffe80ed4fe834aa056cd96ff3f818f2cce9a744b8b7252d1fead95956bdb",
+    "bytes": 205880,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-list-cycle-6.png",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-list-cycle-6.png?v=v142-20261206",
+    "sha256": "6871c4b3bea2a4c4301e28311c2d17107c7779fbcafd49d90b0a5b14846056ca",
+    "bytes": 187150,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/rebirth-quick-lists.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/rebirth-quick-lists.json?v=v142-20261206",
+    "sha256": "3c7b2968628be27ef9f42e94834e1c4824dfec9147c6ca16fb8f5c0d8ee29ac5",
+    "bytes": 55760,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/upgrade-chip-costs.json",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/upgrade-chip-costs.json?v=fusion-20261220",
+    "sha256": "667dc0392a51df4043e8214ba4896319808c34aa9ca267b0f74b41e901907ff5",
+    "bytes": 869,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/2bb.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/2bb.webp?v=20261220",
+    "sha256": "c632bff9efaa687095cc1d60a78a25d17df887eb31e0e241f6020fddb1c0aad6",
+    "bytes": 31082,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/a-lt.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/a-lt.webp?v=20261220",
+    "sha256": "5b6a679256be39053c9cddd513a296b3a46e860d2bdce52fc5a871016a2377c5",
+    "bytes": 27930,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/arg.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/arg.webp?v=20261220",
+    "sha256": "40c3ace3a3f27b010d41e49e4a460410dd4a3c6168427f192125e5f8cf490727",
+    "bytes": 31670,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/arm-core.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/arm-core.webp?v=20261220",
+    "sha256": "279879daf286d80a0ff7e6173a927ea4e400346f929682b5ec7f5da8f3321cb4",
+    "bytes": 39800,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ax-l.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ax-l.webp?v=20261220",
+    "sha256": "ab8db8212045ffe62a180d9dfc38a504d2c27100fce820bbcdfb2995b225e9dc",
+    "bytes": 52618,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/axi-pod.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/axi-pod.webp?v=20261220",
+    "sha256": "882f135fb8de18321e2e5e378f18340144f346c4731819be1e05df882fc8d5f7",
+    "bytes": 35206,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b-u4d.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b-u4d.webp?v=20261220",
+    "sha256": "8a52a9fdbb9d6d1467056876ae068d4918a4eb1da61b6e9dbb50c1707b381d79",
+    "bytes": 39396,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b1-battle.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b1-battle.webp?v=20261220",
+    "sha256": "88189d3ae3b2191854b282f4c1d7035195617b5e24b49dab30c1a25acfab185b",
+    "bytes": 39480,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b1-heavy.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b1-heavy.webp?v=20261220",
+    "sha256": "630ff333204b940a1a9b55511051a828b8e4eaf8b38d65a4915360a18b439f6a",
+    "bytes": 38614,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b2-heavy.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b2-heavy.webp?v=20261220",
+    "sha256": "4ed9b8464b05f8e4c2b962a18cb93c36f8cf0780d723280d93ac901507920ce2",
+    "bytes": 40430,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b2-rp.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b2-rp.webp?v=20261220",
+    "sha256": "f7112e787afac3da6a43c387011109fc00c1fa0c16a9fca76a6316c4bb006ab9",
+    "bytes": 42060,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/b2-super.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/b2-super.webp?v=20261220",
+    "sha256": "3a21181b30208425ec3d987ef1b39179d10cf394b818f1096f738738d5e8b508",
+    "bytes": 46400,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/bb.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/bb.webp?v=20261220",
+    "sha256": "fc409dc7d400df88dc7b8ef4f4f3c73996c1241c9201d903a89c16b0e6b56695",
+    "bytes": 30008,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/bb9.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/bb9.webp?v=20261220",
+    "sha256": "1d786ead6c7b36a2cea2ad0d1927a43ecd60f3024e5a360b0cb746ca7d6e529e",
+    "bytes": 33494,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/bdx-explorer.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/bdx-explorer.webp?v=20261220",
+    "sha256": "b38f251ad3823b192d24c5e07d3c00d5f8fd1df554de7db2f9b9c4ebf7b3c43a",
+    "bytes": 23842,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/bi-bit.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/bi-bit.webp?v=20261220",
+    "sha256": "c8eda4f9989d2649ab44b2a5aa38a9a35d8e907256cd39d7c8a5407e6267f67b",
+    "bytes": 35052,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/btl-r.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/btl-r.webp?v=20261220",
+    "sha256": "14bbe4345e063b43b05307b108f56272b0a8009250131079554932c136b1bb4f",
+    "bytes": 38924,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/cb.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/cb.webp?v=20261220",
+    "sha256": "664a05a756d1a7fb0108b3ff05af9809859c9e6d9f1af0c768b1ba481771c9ce",
+    "bytes": 26410,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ecg.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ecg.webp?v=20261220",
+    "sha256": "82eecd37aef9c091259d797c92cebbc7c3f44c54f58523fe80f7d25e5b1587b3",
+    "bytes": 33370,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/egl.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/egl.webp?v=20261220",
+    "sha256": "7140e4f90a0c427c5ccd0153d7c36f9ddd973ebda694a56b46a67f6ab53be3a0",
+    "bytes": 26412,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/fus-3.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/fus-3.webp?v=20261220",
+    "sha256": "94f47966ac3cd085d9084d9b61e67bbdd607f0afe3f921754c8ac010ad5eb52f",
+    "bytes": 34318,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/gonk.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/gonk.webp?v=20261220",
+    "sha256": "d37694c965a331e7f211deb9de116439d8717b482365c2df220dc7d4e3f47dac",
+    "bytes": 20958,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/groundmech.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/groundmech.webp?v=20261220",
+    "sha256": "8adaeaab5ca1744e5725f4f0388abf34ec09f54f2aa996244d7dca4af4b48acc",
+    "bytes": 25530,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/gunrunner.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/gunrunner.webp?v=20261220",
+    "sha256": "0841b4335a037f518682897c643bacce6262271205692f0cb1df44246d6c6691",
+    "bytes": 34832,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/hv-ee.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/hv-ee.webp?v=20261220",
+    "sha256": "4e15c520aca3de318d76a4f7737230f96950949da2346e8fd23c2847cc900803",
+    "bytes": 22124,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/id10.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/id10.webp?v=20261220",
+    "sha256": "6186c6aef74282cc09c20b38da011a345a0071e19783d3a39bb858b9d4311161",
+    "bytes": 34526,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ig.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ig.webp?v=20261220",
+    "sha256": "69fd46bb3625a797e895b000eb844cb38e4cb687496160222d3c92d5159c44da",
+    "bytes": 56128,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/imperial-probe.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/imperial-probe.webp?v=20261220",
+    "sha256": "6fa256eaf7d77247f5b3e9f467ac858abdc0824d56ffb012f1c27189fcdc64d2",
+    "bytes": 36556,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ion-probe.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ion-probe.webp?v=20261220",
+    "sha256": "89086e51f74e0e6a7412c9fe10dc52e1fc5f63dcdc136c2bfeacdb135c28b65f",
+    "bytes": 37634,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/jo9-4mn.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/jo9-4mn.webp?v=20261220",
+    "sha256": "86b74179f38fc93fb14920984e17524da770665b510aefa325fd8a3511d7e2ec",
+    "bytes": 44524,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/kl-nk.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/kl-nk.webp?v=20261220",
+    "sha256": "2ecb086e48f6fb7f6664e9b45b6d74c661bbd365b32623578ff28f985abe7f52",
+    "bytes": 32890,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/kt.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/kt.webp?v=20261220",
+    "sha256": "443a802e29addd363e63b4d06e9e99916d3304922a8c37a230578eeb9070f3cd",
+    "bytes": 30878,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/kx.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/kx.webp?v=20261220",
+    "sha256": "2ce61eec49d5d783be91a61568c3e142ed36477199a2ae9b14a0d7766944dd6c",
+    "bytes": 31560,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/lft-3r.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/lft-3r.webp?v=20261220",
+    "sha256": "e1b42f3f09e05eff94c61ba05048ba5408f52d88f170c7fc9aa02b5d046e62d3",
+    "bytes": 46466,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/loadlifter.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/loadlifter.webp?v=20261220",
+    "sha256": "44788cc9c686fd09430bf4d67dae402cd460f4c8492f0bf26b908a2ec51910cc",
+    "bytes": 51616,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/low-mo.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/low-mo.webp?v=20261220",
+    "sha256": "992c0b27717f71ba6180e9bcc668c062e5be33dfe6275c85369f8aca6cb72f1c",
+    "bytes": 19714,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/lug-g.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/lug-g.webp?v=20261220",
+    "sha256": "1bde601eae894b3f936f42f6ad61dd8a880edf4bf36d8be6de3dddea6e805a33",
+    "bytes": 53826,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/mo-tro.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/mo-tro.webp?v=20261220",
+    "sha256": "6300464f60863e02feb6ca1cee2e96f51238a0603fd8ccffbce627d620a657e2",
+    "bytes": 44200,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/mouse.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/mouse.webp?v=20261220",
+    "sha256": "b108c3b1336a11d29e678c71e933c9ba76f7cd53c8546f6cc2af9c7eec90b448",
+    "bytes": 18760,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/mph.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/mph.webp?v=20261220",
+    "sha256": "443db0ffbc103fddba49ef1fb48af89888fa28c5d9b9bbca9c2f425c10fc7179",
+    "bytes": 23570,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/n-ul.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/n-ul.webp?v=20261220",
+    "sha256": "b2cbfe7f57033f72f433fcf28b14a7725a03304dad3d08dca12cee89bcadf3a2",
+    "bytes": 39260,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/opt-ar.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/opt-ar.webp?v=20261220",
+    "sha256": "ceaa559cf0c5de83762474130959856ee8b142d6c059859864cdbb9d00793740",
+    "bytes": 48944,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/orb-xl.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/orb-xl.webp?v=20261220",
+    "sha256": "32e6efb77c61c1b40214eded2b2dde11aa560e846d3ec0f86549bebb39a395c7",
+    "bytes": 39034,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/pit.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/pit.webp?v=20261220",
+    "sha256": "bc42f5d1b6a9f00414cf744dfce244e593e7e2e2ada7277bbd5a4eb90d76a36a",
+    "bytes": 30866,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/pz.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/pz.webp?v=20261220",
+    "sha256": "642672f0b97e3b3faef5b7b5cc259f0f6e7befbb1db74dca03d9f97927805aa7",
+    "bytes": 33936,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/qik-bit.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/qik-bit.webp?v=20261220",
+    "sha256": "2ca6f3104723d447e7ada1be164f7f06c00db02e493cd35fafd467eadaf3ac90",
+    "bytes": 28086,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/quad-sentry.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/quad-sentry.webp?v=20261220",
+    "sha256": "b33129090fd49ed63b21d45b8a1f45f295156f8441d54fe73b819cf3f53774f2",
+    "bytes": 30866,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/r2.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/r2.webp?v=20261220",
+    "sha256": "876f5bc179451c466c5ddff677cbf152593891bf2dee6ff389b197409084da2a",
+    "bytes": 35486,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/r5.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/r5.webp?v=20261220",
+    "sha256": "618d226557b8696b45d60aa92780b57807a7cefb41281ed478b0add33d28c3c0",
+    "bytes": 36938,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/r6.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/r6.webp?v=20261220",
+    "sha256": "fb8356d093a4cf3f1f85bea3f1ca830aacef174a4c086db43b0af411cf236dbd",
+    "bytes": 39140,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/r7.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/r7.webp?v=20261220",
+    "sha256": "7ae6ed1652f2eb97e14123d7207baaea7a8089dcbe95dbf1018ffc418549f519",
+    "bytes": 47774,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/r9.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/r9.webp?v=20261220",
+    "sha256": "77a53c83c49828d7a5cd3ff1a6706847733ca2d15318025083180103ff8dc0bd",
+    "bytes": 42748,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ric-1200.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ric-1200.webp?v=20261220",
+    "sha256": "fdd20f5e70ee4f695c128a4fa0930c2e33a41cc5894a8b00f45adb548db9e923",
+    "bytes": 44366,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ric.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ric.webp?v=20261220",
+    "sha256": "252e032006a69ef2c2d04be466a221bb62121ad9e0f7face5d52e0c3a1ff62fd",
+    "bytes": 36588,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/riv-3t.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/riv-3t.webp?v=20261220",
+    "sha256": "91465057e5ebab93c595eaa74bf3f3b2285c4cb74239ef62e13da326b0b72c27",
+    "bytes": 45534,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/ro-tor.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/ro-tor.webp?v=20261220",
+    "sha256": "224bd2c0764b779f3ac3cdb870f7011486acecd99ccd26833df3985625b05b23",
+    "bytes": 42592,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/scrp-r.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/scrp-r.webp?v=20261220",
+    "sha256": "438606c8e617c199cde37783c513a05e0137c3c4cbfa201b59e955694bcb50c2",
+    "bytes": 22812,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/senate-hovercam.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/senate-hovercam.webp?v=20261220",
+    "sha256": "b7bf919eabc065300eb8df724513a97b0454bed42bbf23ebaae266eef65ce793",
+    "bytes": 22330,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/skm-mr.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/skm-mr.webp?v=20261220",
+    "sha256": "36567bc92f9c8bc0ab557c596f24d77cf9916195e48812f996c0b634548e395d",
+    "bytes": 39118,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/snow-mouse.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/snow-mouse.webp?v=20261220",
+    "sha256": "6dfd89f5e354af61f75fdf6016accaebb846aaaca7c22bf3460679d2575ea872",
+    "bytes": 30946,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/srv-o.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/srv-o.webp?v=20261220",
+    "sha256": "34fa63ecaed5890b80ed0c9efefb024b01c7dc603138462ace898c7ef665bd97",
+    "bytes": 50388,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/strd-3.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/strd-3.webp?v=20261220",
+    "sha256": "04b38f73eed9a4b7ca806021568d40a9270628f063aa403cb97de4badad1e09b",
+    "bytes": 30252,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/tor-q.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/tor-q.webp?v=20261220",
+    "sha256": "a0eecc8d9d1814ce08099e56e63acb8a205c042a36269bfa59ee81f804ff875a",
+    "bytes": 63996,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/whl-ex.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/whl-ex.webp?v=20261220",
+    "sha256": "fdbc3b52451294b851c6f5c9ea2b9902ed196209393c002df34d18ff2df10419",
+    "bytes": 27324,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/x-onk.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/x-onk.webp?v=20261220",
+    "sha256": "8518aac9a8e3003dfcff986d1ed10815ee8d4dd7c932fcd4b1a3fdb2644f9c12",
+    "bytes": 31610,
+    "code": 200,
+    "match": true
+  },
+  {
+    "file": "assets/portraits/zro-tec.webp",
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/assets/portraits/zro-tec.webp?v=20261220",
+    "sha256": "6d0e7355e99f4220c443a7bf5653c4a970a73bcffe4f03cd95bed3212f664e1e",
+    "bytes": 21948,
+    "code": 200,
+    "match": true
+  }
+]

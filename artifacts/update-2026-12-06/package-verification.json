@@ -1,0 +1,12 @@
+{
+  "cycles": 6,
+  "max_rebirth": 50,
+  "recipes": 28,
+  "color_checks": true,
+  "final_advice_present": true,
+  "card_hashes_matched": 300,
+  "installer_bytes": 89031607,
+  "sha256": "a43eea4068fc5529226f94f7525452746b29b3c2647fea535d27ef5359cc5afc",
+  "runtime_health_exit": 0,
+  "file_version": "1.5.0"
+}

@@ -1,0 +1,74 @@
+{
+  "base": "https://droid-advisor-rebirth-chart.vercel.app/",
+  "devices": [
+    {
+      "width": 1440,
+      "hashReopens": 2,
+      "slots": {
+        "work": 7,
+        "companion": 5,
+        "mission": 2,
+        "all": 14
+      },
+      "searches": 5,
+      "step": "passed",
+      "verifiedPortraits": 14,
+      "verifiedTraits": 14,
+      "preview": "hover and keyboard",
+      "guide": [
+        "11 tiered / 5 Rainbow",
+        "8 tiered / 2 Rainbow on Iconics"
+      ],
+      "sticky": true,
+      "path4": true,
+      "incomeRows": 14
+    },
+    {
+      "width": 390,
+      "hashReopens": 2,
+      "slots": {
+        "work": 7,
+        "companion": 5,
+        "mission": 2,
+        "all": 14
+      },
+      "searches": 5,
+      "step": "passed",
+      "verifiedPortraits": 14,
+      "verifiedTraits": 14,
+      "preview": "tap",
+      "guide": [
+        "11 tiered / 5 Rainbow",
+        "8 tiered / 2 Rainbow on Iconics"
+      ],
+      "sticky": true,
+      "path4": true,
+      "incomeRows": 14
+    }
+  ],
+  "widths": [
+    900,
+    1024,
+    1280,
+    1440,
+    1600,
+    1920,
+    320,
+    360,
+    375,
+    390,
+    430,
+    600,
+    768
+  ],
+  "screenshots": [
+    "1440-iconic.png",
+    "1440-r2-preview.png",
+    "1440-guide.png",
+    "390-iconic.png",
+    "390-r2-preview.png",
+    "390-guide.png"
+  ],
+  "errors": [],
+  "passed": true
+}

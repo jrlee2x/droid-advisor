@@ -1,6 +1,7 @@
-"""Deterministic rebirth-cycle matching and sell/keep decisions."""
+"""Deterministic rebirth path matching and sell/keep decisions."""
 
 import re
+from collections import Counter
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from functools import lru_cache
@@ -29,26 +30,88 @@ def canonical(name: str) -> str:
 
 ALL_DROIDS = sorted({name for rows in CYCLES.values() for row in rows for name in row}
                     | {r["output"] for r in FUSION_RECIPES})
+_RECIPES = {canonical(r["output"]): r for r in FUSION_RECIPES}
+_INPUT_COUNTS = {
+    recipe["output"]: Counter(map(canonical, recipe["ingredients"])) for recipe in FUSION_RECIPES
+}
 
 
 @lru_cache(maxsize=2048)
 def rebirth_uses(cycle: int, droid: str, include_ingredients: bool = True) -> tuple[tuple[int, str, str | None], ...]:
-    """Direct uses, component coverage by owned fusions, and future recipe stock."""
+    """Named targets and, optionally, inputs to a required fusion recipe."""
     target = canonical(droid)
-    owned_recipe = next((r for r in FUSION_RECIPES if canonical(r["output"]) == target), None)
-    covers = {target} | ({canonical(n) for n in owned_recipe["ingredients"]} if owned_recipe else set())
-    recipes = {canonical(r["output"]): r for r in FUSION_RECIPES}
     requirements = quality_table()[str(cycle)]
     uses = []
     for rb, names in enumerate(CYCLES[cycle], 1):
         for name, quality in zip(names, requirements[str(rb)]):
-            if canonical(name) in covers:
+            if canonical(name) == target:
                 uses.append((rb, quality, None))
             elif include_ingredients:
-                recipe = recipes.get(canonical(name))
-                if recipe and target in {canonical(n) for n in recipe["ingredients"]}:
+                recipe = _RECIPES.get(canonical(name))
+                if recipe and target in _INPUT_COUNTS[recipe["output"]]:
                     uses.append((rb, quality, recipe["output"]))
     return tuple(sorted(uses, key=lambda use: (use[0], use[2] is not None)))
+
+
+@dataclass(frozen=True)
+class CoverageUse:
+    """A named component an owned fusion can substitute for at this minimum."""
+
+    rank: int
+    name: str
+    quality: str
+
+    def label(self, finish: str | None = None) -> str:
+        if self.quality == "BASE":
+            minimum = "any variant"
+        elif self.quality.startswith("KYBER_"):
+            minimum = f"{self.quality.removeprefix('KYBER_').title()} Kyber or higher"
+        else:
+            minimum = f"{self.quality.title()} or higher"
+        status = ""
+        if finish:
+            status = " · this copy qualifies" if quality_covers(finish, self.quality) else " · this copy falls short"
+        return f"{self.name} at RB{self.rank} · {minimum}{status}"
+
+
+@lru_cache(maxsize=2048)
+def coverage_uses(cycle: int, droid: str) -> tuple[CoverageUse, ...]:
+    """Optional substitutions, ordered by rank and then by target slot."""
+    recipe = _RECIPES.get(canonical(droid))
+    if not recipe:
+        return ()
+    components = _INPUT_COUNTS[recipe["output"]]
+    requirements = quality_table()[str(cycle)]
+    return tuple(
+        CoverageUse(rank, name, quality)
+        for rank, names in enumerate(CYCLES[cycle], 1)
+        for name, quality in zip(names, requirements[str(rank)])
+        if canonical(name) in components
+    )
+
+
+@dataclass(frozen=True)
+class FusionUse:
+    """A required output, its variant, and copies of this input per craft."""
+
+    rank: int
+    output: str
+    quantity: int
+    quality: str
+
+    def label(self, ingredient: str) -> str:
+        return f"{self.quantity}× {ingredient} → {self.output} (RB{self.rank})"
+
+
+@lru_cache(maxsize=2048)
+def fusion_uses(cycle: int, droid: str) -> tuple[FusionUse, ...]:
+    """Return only recipes whose outputs appear on the selected path."""
+    target = canonical(droid)
+    return tuple(
+        FusionUse(rank, output, _INPUT_COUNTS[output][target], quality)
+        for rank, quality, output in rebirth_uses(cycle, droid)
+        if output is not None
+    )
 
 
 @dataclass(frozen=True)
@@ -61,49 +124,81 @@ class Advice:
     quality: str | None = None
     next_required_quality: str | None = None
     fusion_for: str | None = None
+    next_direct: int | None = None
+    fusions: tuple[FusionUse, ...] = ()
+    coverage: tuple[CoverageUse, ...] = ()
+
+    @property
+    def fusion_only(self) -> bool:
+        return bool(self.fusions) and self.next_direct is None
+
+    @property
+    def coverage_only(self) -> bool:
+        return bool(self.coverage) and self.next_needed is None
 
     @property
     def message(self) -> str:
-        if self.quality == "SCOURGE" and self.next_needed is None:
-            return "CHECK SCOURGEDEX / FUSION BEFORE SELLING: NO MORE REBIRTH USE THIS CYCLE"
+        if self.quality == "SCOURGE" and self.next_needed is None and not self.coverage:
+            return "CHECK SCOURGEDEX / FUSION BEFORE SELLING: NO MORE REBIRTH USE ON THIS PATH"
         if self.safe_to_sell:
-            suffix = f"LAST NEEDED AT RB{self.last_needed}" if self.last_needed else "NOT USED IN THIS CYCLE"
+            suffix = f"LAST NEEDED AT RB{self.last_needed}" if self.last_needed else "NOT USED ON THIS PATH"
             return f"SAFE TO SELL: {suffix}"
-        if self.fusion_for:
-            return f"KEEP FOR FUSION: {self.fusion_for} FOR RB{self.next_needed}; CHECK INPUT VARIANTS AND QUANTITIES"
+        lines = []
+        if self.next_direct is not None:
+            lines.append(self._direct_message())
+        elif self.fusion_only:
+            lines.append("KEEP FOR FUSION IF NEEDED")
+        lines.extend(f"Fusion option: {use.label(self.droid)}" for use in self.fusions)
+        # An early owned fusion can match many components. Keep the banner
+        # brief while preserving all future substitutions in the data.
+        lines.extend(f"Optional substitute for {use.label(self.quality)}" for use in self.coverage[:2])
+        if len(self.coverage) > 2:
+            lines.append(f"+{len(self.coverage) - 2} more optional substitutions")
+        if self.coverage_only and self.quality == "SCOURGE":
+            lines.append("CHECK SCOURGEDEX / FUSION BEFORE SELLING")
+        return "\n".join(lines)
+
+    def _direct_message(self) -> str:
         if (
             self.quality
             and self.next_required_quality
             and not quality_covers(self.quality, self.next_required_quality)
         ):
             if self.next_required_quality.startswith("KYBER_") and self.quality == "SCOURGE":
-                return f"KEEP: NEED {self.next_required_quality} OR HIGHER FOR RB{self.next_needed}; SCOURGE DOES NOT COVER KYBER COLOURS"
+                return f"KEEP: NEED {self.next_required_quality} OR HIGHER FOR RB{self.next_direct}. SCOURGE DOES NOT COVER KYBER COLOURS"
             action = "ROLL" if self.next_required_quality.startswith("KYBER_") else "UPGRADE"
             if action == "ROLL" and not self.quality.startswith("KYBER"):
-                return f"KEEP: UPGRADE TO KYBER, THEN ROLL {self.next_required_quality} FOR RB{self.next_needed}"
-            return f"KEEP: {action} TO {self.next_required_quality} FOR RB{self.next_needed}"
-        return f"KEEP: NEEDED AT RB{self.next_needed}"
+                return f"KEEP: UPGRADE TO KYBER, THEN ROLL {self.next_required_quality} FOR RB{self.next_direct}"
+            return f"KEEP: {action} TO {self.next_required_quality} FOR RB{self.next_direct}"
+        return f"KEEP: NEEDED AT RB{self.next_direct}"
 
 
 def advise(cycle: int, completed_rebirth: int, droid: str, quality: str | None = None) -> Advice:
     normalized_quality = quality.upper() if quality and quality.upper() in QUALITY_ORDER else None
     appearances = rebirth_uses(cycle, droid)
     future = [use for use in appearances if use[0] > completed_rebirth]
-    next_future = min(future, default=None, key=lambda item: item[0])
+    coverage = tuple(use for use in coverage_uses(cycle, droid) if use.rank > completed_rebirth)
+    next_future = future[0] if future else None
+    # A recipe's required finish belongs to the output. Don't tell players
+    # to upgrade an ingredient to it or hide a separate, later direct use.
+    next_direct = next((use for use in future if use[2] is None), None)
     return Advice(
         droid=droid,
-        safe_to_sell=not future and normalized_quality != "SCOURGE",
+        safe_to_sell=not future and not coverage and normalized_quality != "SCOURGE",
         completed_rebirth=completed_rebirth,
         next_needed=next_future[0] if next_future else None,
         last_needed=max((use[0] for use in appearances), default=None),
         quality=normalized_quality,
-        next_required_quality=next_future[1] if next_future else None,
+        next_required_quality=next_direct[1] if next_direct else None,
         fusion_for=next_future[2] if next_future else None,
+        next_direct=next_direct[0] if next_direct else None,
+        fusions=tuple(use for use in fusion_uses(cycle, droid) if use.rank > completed_rebirth),
+        coverage=coverage,
     )
 
 
 def safe_to_sell_droids(cycle: int, completed_rebirth: int) -> list[Advice]:
-    """Return previously required droids with no remaining use in this cycle."""
+    """Return previously required droids with no remaining use on this path."""
     return [
         result
         for name in ALL_DROIDS
@@ -113,6 +208,32 @@ def safe_to_sell_droids(cycle: int, completed_rebirth: int) -> list[Advice]:
             and result.last_needed <= completed_rebirth
         )
     ]
+
+
+def fusion_candidates(cycle: int, completed_rebirth: int) -> list[tuple[str, FusionUse]]:
+    """Show past targets now useful only as ingredients, one row per craft."""
+    return sorted(
+        (
+            (name, use)
+            for name in ALL_DROIDS
+            if (direct := rebirth_uses(cycle, name, include_ingredients=False))
+            and direct[-1][0] <= completed_rebirth
+            for use in fusion_uses(cycle, name)
+            if use.rank > completed_rebirth
+        ),
+        key=lambda item: (item[1].rank, item[1].output, item[0]),
+    )
+
+
+def coverage_candidates(cycle: int, completed_rebirth: int) -> list[tuple[str, CoverageUse]]:
+    """Past targets that could still stand in for a named component."""
+    options = []
+    for recipe in FUSION_RECIPES:
+        name = recipe["output"]
+        targets = rebirth_uses(cycle, name, include_ingredients=False)
+        if targets and targets[-1][0] <= completed_rebirth:
+            options.extend((name, use) for use in coverage_uses(cycle, name) if use.rank > completed_rebirth)
+    return sorted(options, key=lambda item: (item[1].rank, item[1].name, item[0]))
 
 
 def match_droid(text: str, threshold: float = 0.72) -> tuple[str | None, float]:

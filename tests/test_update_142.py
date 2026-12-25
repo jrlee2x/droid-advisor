@@ -69,7 +69,10 @@ def test_owned_fusion_covers_its_components_with_color_checks(tmp_path):
     assert ledger.assess(3, 48, 'KX').covered
     ledger.set('X-ONK', 1, 'SCOURGE')
     assert not ledger.assess(3, 48, 'KX').covered
-    assert advise(3, 48, 'X-ONK').next_needed == 50
+    result = advise(3, 48, 'X-ONK')
+    assert result.next_needed is None and result.next_direct is None
+    assert result.coverage_only and not result.safe_to_sell
+    assert "Optional substitute for KX at RB50" in result.message
 
 
 def test_groundmech_is_reserved_for_required_scrp_r():

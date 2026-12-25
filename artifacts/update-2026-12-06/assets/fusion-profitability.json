@@ -1,0 +1,2634 @@
+{
+  "variants": [
+    "BASIC",
+    "GOLD",
+    "DIAMOND",
+    "RAINBOW",
+    "BESKAR",
+    "GALACTIC",
+    "STELLAR",
+    "KYBER",
+    "SCOURGE"
+  ],
+  "comparisons": [
+    {
+      "output": "RIV-3T",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "KX",
+        "IG",
+        "RIC"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 18100.0,
+          "output_income_per_second": 12600.0,
+          "net_income_per_second": -5500.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2750.0
+        },
+        "GOLD": {
+          "input_income_per_second": 36200.0,
+          "output_income_per_second": 25200.0,
+          "net_income_per_second": -11000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 5500.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 72400.0,
+          "output_income_per_second": 50400.0,
+          "net_income_per_second": -22000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 11000.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 144800.0,
+          "output_income_per_second": 100800.0,
+          "net_income_per_second": -44000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 22000.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 289600.0,
+          "output_income_per_second": 201600.0,
+          "net_income_per_second": -88000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 44000.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 796400.0,
+          "output_income_per_second": 554400.0,
+          "net_income_per_second": -242000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 121000.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 2262500.0,
+          "output_income_per_second": 1575000.0,
+          "net_income_per_second": -687500.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 343750.0
+        },
+        "KYBER": {
+          "input_income_per_second": 2488750.0,
+          "output_income_per_second": 1732500.0,
+          "net_income_per_second": -756250.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 378125.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 2027200.0,
+          "output_income_per_second": 1411200,
+          "net_income_per_second": -616000.0,
+          "retained_ratio": 0.6961325966850829,
+          "change_percent": -30.386740331491712,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 308000.0
+        }
+      }
+    },
+    {
+      "output": "LUG-G",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "LOADLIFTER",
+        "ID10",
+        "R5"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 7207.0,
+          "output_income_per_second": 11400.0,
+          "net_income_per_second": 4193.0,
+          "retained_ratio": 1.581795476619953,
+          "change_percent": 58.17954766199528,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 14414.0,
+          "output_income_per_second": 22800.0,
+          "net_income_per_second": 8386.0,
+          "retained_ratio": 1.581795476619953,
+          "change_percent": 58.17954766199528,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 28828.0,
+          "output_income_per_second": 45600.0,
+          "net_income_per_second": 16772.0,
+          "retained_ratio": 1.581795476619953,
+          "change_percent": 58.17954766199528,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 57656.0,
+          "output_income_per_second": 91200.0,
+          "net_income_per_second": 33544.0,
+          "retained_ratio": 1.581795476619953,
+          "change_percent": 58.17954766199528,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 115284.0,
+          "output_income_per_second": 182400.0,
+          "net_income_per_second": 67116.0,
+          "retained_ratio": 1.582179660664099,
+          "change_percent": 58.21796606640991,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 316968.0,
+          "output_income_per_second": 501600.0,
+          "net_income_per_second": 184632.0,
+          "retained_ratio": 1.58249413189975,
+          "change_percent": 58.24941318997501,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 900224.0,
+          "output_income_per_second": 1425000.0,
+          "net_income_per_second": 524776.0,
+          "retained_ratio": 1.5829393573155126,
+          "change_percent": 58.29393573155126,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 990246.4,
+          "output_income_per_second": 1567500.0,
+          "net_income_per_second": 577253.6,
+          "retained_ratio": 1.5829393573155126,
+          "change_percent": 58.29393573155125,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 806601.6,
+          "output_income_per_second": 1276800,
+          "net_income_per_second": 470198.4,
+          "retained_ratio": 1.5829375989336,
+          "change_percent": 58.29375989336,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "X-ONK",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "KX",
+        "KX",
+        "GONK"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 14404.0,
+          "output_income_per_second": 12000.0,
+          "net_income_per_second": -2404.0,
+          "retained_ratio": 0.8331019161344071,
+          "change_percent": -16.68980838655929,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1202.0
+        },
+        "GOLD": {
+          "input_income_per_second": 28808.0,
+          "output_income_per_second": 24000.0,
+          "net_income_per_second": -4808.0,
+          "retained_ratio": 0.8331019161344071,
+          "change_percent": -16.68980838655929,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2404.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 57616.0,
+          "output_income_per_second": 48000.0,
+          "net_income_per_second": -9616.0,
+          "retained_ratio": 0.8331019161344071,
+          "change_percent": -16.68980838655929,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 4808.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 115232.0,
+          "output_income_per_second": 96000.0,
+          "net_income_per_second": -19232.0,
+          "retained_ratio": 0.8331019161344071,
+          "change_percent": -16.68980838655929,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 9616.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 230448.0,
+          "output_income_per_second": 192000.0,
+          "net_income_per_second": -38448.0,
+          "retained_ratio": 0.8331597583836701,
+          "change_percent": -16.684024161632994,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 19224.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 633696.0,
+          "output_income_per_second": 528000.0,
+          "net_income_per_second": -105696.0,
+          "retained_ratio": 0.8332070898348735,
+          "change_percent": -16.67929101651265,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 52848.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 1800128.0,
+          "output_income_per_second": 1500000.0,
+          "net_income_per_second": -300128.0,
+          "retained_ratio": 0.8332740782877662,
+          "change_percent": -16.67259217122338,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 150064.0
+        },
+        "KYBER": {
+          "input_income_per_second": 1980140.8,
+          "output_income_per_second": 1650000.0,
+          "net_income_per_second": -330140.80000000005,
+          "retained_ratio": 0.8332740782877662,
+          "change_percent": -16.672592171223382,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 165070.40000000002
+        },
+        "SCOURGE": {
+          "input_income_per_second": 1612915.2,
+          "output_income_per_second": 1344000,
+          "net_income_per_second": -268915.19999999995,
+          "retained_ratio": 0.8332738137752066,
+          "change_percent": -16.672618622479344,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 134457.59999999998
+        }
+      }
+    },
+    {
+      "output": "SRV-O",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "RIC-1200",
+        "B1 HEAVY",
+        "B1 HEAVY"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 7000.0,
+          "output_income_per_second": 11400.0,
+          "net_income_per_second": 4400.0,
+          "retained_ratio": 1.6285714285714286,
+          "change_percent": 62.857142857142854,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 14000.0,
+          "output_income_per_second": 22800.0,
+          "net_income_per_second": 8800.0,
+          "retained_ratio": 1.6285714285714286,
+          "change_percent": 62.857142857142854,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 28000.0,
+          "output_income_per_second": 45600.0,
+          "net_income_per_second": 17600.0,
+          "retained_ratio": 1.6285714285714286,
+          "change_percent": 62.857142857142854,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 56000.0,
+          "output_income_per_second": 91200.0,
+          "net_income_per_second": 35200.0,
+          "retained_ratio": 1.6285714285714286,
+          "change_percent": 62.857142857142854,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 133600.0,
+          "output_income_per_second": 182400.0,
+          "net_income_per_second": 48800.0,
+          "retained_ratio": 1.3652694610778444,
+          "change_percent": 36.52694610778443,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 317600.0,
+          "output_income_per_second": 501600.0,
+          "net_income_per_second": 184000.0,
+          "retained_ratio": 1.579345088161209,
+          "change_percent": 57.93450881612091,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 821000.0,
+          "output_income_per_second": 1425000.0,
+          "net_income_per_second": 604000.0,
+          "retained_ratio": 1.7356881851400732,
+          "change_percent": 73.5688185140073,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 903100.0,
+          "output_income_per_second": 1567500.0,
+          "net_income_per_second": 664400.0,
+          "retained_ratio": 1.7356881851400732,
+          "change_percent": 73.5688185140073,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 736000.0,
+          "output_income_per_second": 1276800,
+          "net_income_per_second": 540800.0,
+          "retained_ratio": 1.7347826086956522,
+          "change_percent": 73.47826086956522,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "AXI-POD",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "RIC",
+        "BDX EXPLORER",
+        "R7"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 6615.0,
+          "output_income_per_second": 12000.0,
+          "net_income_per_second": 5385.0,
+          "retained_ratio": 1.8140589569160999,
+          "change_percent": 81.40589569160997,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 13230.0,
+          "output_income_per_second": 24000.0,
+          "net_income_per_second": 10770.0,
+          "retained_ratio": 1.8140589569160999,
+          "change_percent": 81.40589569160997,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 26460.0,
+          "output_income_per_second": 48000.0,
+          "net_income_per_second": 21540.0,
+          "retained_ratio": 1.8140589569160999,
+          "change_percent": 81.40589569160997,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 52920.0,
+          "output_income_per_second": 96000.0,
+          "net_income_per_second": 43080.0,
+          "retained_ratio": 1.8140589569160999,
+          "change_percent": 81.40589569160997,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 117780.0,
+          "output_income_per_second": 192000.0,
+          "net_income_per_second": 74220.0,
+          "retained_ratio": 1.6301579215486501,
+          "change_percent": 63.015792154865004,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 314760.0,
+          "output_income_per_second": 528000.0,
+          "net_income_per_second": 213240.0,
+          "retained_ratio": 1.677468547464735,
+          "change_percent": 67.7468547464735,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 862980.0,
+          "output_income_per_second": 1500000.0,
+          "net_income_per_second": 637020.0,
+          "retained_ratio": 1.7381631092261698,
+          "change_percent": 73.81631092261698,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 949278.0,
+          "output_income_per_second": 1650000.0,
+          "net_income_per_second": 700722.0,
+          "retained_ratio": 1.7381631092261698,
+          "change_percent": 73.81631092261698,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 774132.0,
+          "output_income_per_second": 1344000,
+          "net_income_per_second": 569868.0,
+          "retained_ratio": 1.7361380229728263,
+          "change_percent": 73.61380229728263,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "LOW-MO",
+      "rarity": "MYTHIC",
+      "role": "WORKER",
+      "ingredients": [
+        "A-LT",
+        "A-LT",
+        "LOADLIFTER"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 7272.0,
+          "output_income_per_second": 11700.0,
+          "net_income_per_second": 4428.0,
+          "retained_ratio": 1.608910891089109,
+          "change_percent": 60.89108910891089,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 14544.0,
+          "output_income_per_second": 23400.0,
+          "net_income_per_second": 8856.0,
+          "retained_ratio": 1.608910891089109,
+          "change_percent": 60.89108910891089,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 29088.0,
+          "output_income_per_second": 46800.0,
+          "net_income_per_second": 17712.0,
+          "retained_ratio": 1.608910891089109,
+          "change_percent": 60.89108910891089,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 58176.0,
+          "output_income_per_second": 93600.0,
+          "net_income_per_second": 35424.0,
+          "retained_ratio": 1.608910891089109,
+          "change_percent": 60.89108910891089,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 116064.0,
+          "output_income_per_second": 187200.0,
+          "net_income_per_second": 71136.0,
+          "retained_ratio": 1.6129032258064515,
+          "change_percent": 61.29032258064516,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 318528.0,
+          "output_income_per_second": 514800.0,
+          "net_income_per_second": 196272.0,
+          "retained_ratio": 1.6161844484629295,
+          "change_percent": 61.61844484629295,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 902304.0,
+          "output_income_per_second": 1462500.0,
+          "net_income_per_second": 560196.0,
+          "retained_ratio": 1.620850622406639,
+          "change_percent": 62.0850622406639,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 992534.4,
+          "output_income_per_second": 1608750.0,
+          "net_income_per_second": 616215.6,
+          "retained_ratio": 1.620850622406639,
+          "change_percent": 62.0850622406639,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 808473.6,
+          "output_income_per_second": 1310400,
+          "net_income_per_second": 501926.4,
+          "retained_ratio": 1.620832145910516,
+          "change_percent": 62.083214591051586,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "RO-TOR",
+      "rarity": "LEGENDARY",
+      "role": "WORKER",
+      "ingredients": [
+        "BB9",
+        "PIT",
+        "B1 BATTLE"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1307.0,
+          "output_income_per_second": 2250.0,
+          "net_income_per_second": 943.0,
+          "retained_ratio": 1.7214996174445294,
+          "change_percent": 72.14996174445295,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 2614.0,
+          "output_income_per_second": 4500.0,
+          "net_income_per_second": 1886.0,
+          "retained_ratio": 1.7214996174445294,
+          "change_percent": 72.14996174445295,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 5228.0,
+          "output_income_per_second": 9000.0,
+          "net_income_per_second": 3772.0,
+          "retained_ratio": 1.7214996174445294,
+          "change_percent": 72.14996174445295,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 10456.0,
+          "output_income_per_second": 18000.0,
+          "net_income_per_second": 7544.0,
+          "retained_ratio": 1.7214996174445294,
+          "change_percent": 72.14996174445295,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 31284.0,
+          "output_income_per_second": 54000.0,
+          "net_income_per_second": 22716.0,
+          "retained_ratio": 1.7261219792865363,
+          "change_percent": 72.61219792865361,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 78168.0,
+          "output_income_per_second": 135000.0,
+          "net_income_per_second": 56832.0,
+          "retained_ratio": 1.7270494319926313,
+          "change_percent": 72.70494319926313,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 195224.0,
+          "output_income_per_second": 337500.0,
+          "net_income_per_second": 142276.0,
+          "retained_ratio": 1.7287833463098798,
+          "change_percent": 72.878334630988,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 214746.4,
+          "output_income_per_second": 371250.0,
+          "net_income_per_second": 156503.6,
+          "retained_ratio": 1.72878334630988,
+          "change_percent": 72.878334630988,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 175701.6,
+          "output_income_per_second": 303750,
+          "net_income_per_second": 128048.4,
+          "retained_ratio": 1.7287833463098798,
+          "change_percent": 72.87833463098798,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "FUS-3",
+      "rarity": "LEGENDARY",
+      "role": "WORKER",
+      "ingredients": [
+        "R7",
+        "B-U4D",
+        "B-U4D"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1616.0,
+          "output_income_per_second": 2400.0,
+          "net_income_per_second": 784.0,
+          "retained_ratio": 1.4851485148514851,
+          "change_percent": 48.51485148514851,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 3232.0,
+          "output_income_per_second": 4800.0,
+          "net_income_per_second": 1568.0,
+          "retained_ratio": 1.4851485148514851,
+          "change_percent": 48.51485148514851,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 6464.0,
+          "output_income_per_second": 9600.0,
+          "net_income_per_second": 3136.0,
+          "retained_ratio": 1.4851485148514851,
+          "change_percent": 48.51485148514851,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 12928.0,
+          "output_income_per_second": 19200.0,
+          "net_income_per_second": 6272.0,
+          "retained_ratio": 1.4851485148514851,
+          "change_percent": 48.51485148514851,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 37392.0,
+          "output_income_per_second": 57600.0,
+          "net_income_per_second": 20208.0,
+          "retained_ratio": 1.5404364569961488,
+          "change_percent": 54.04364569961489,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 92784.0,
+          "output_income_per_second": 144000.0,
+          "net_income_per_second": 51216.0,
+          "retained_ratio": 1.5519917227108122,
+          "change_percent": 55.199172271081224,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 228712.0,
+          "output_income_per_second": 360000.0,
+          "net_income_per_second": 131288.0,
+          "retained_ratio": 1.574031970338242,
+          "change_percent": 57.40319703382419,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 251583.2,
+          "output_income_per_second": 396000.0,
+          "net_income_per_second": 144416.8,
+          "retained_ratio": 1.574031970338242,
+          "change_percent": 57.40319703382419,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 205840.8,
+          "output_income_per_second": 324000,
+          "net_income_per_second": 118159.20000000001,
+          "retained_ratio": 1.5740319703382422,
+          "change_percent": 57.403197033824206,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "ORB-XL",
+      "rarity": "LEGENDARY",
+      "role": "BATTLE",
+      "ingredients": [
+        "CB",
+        "GUNRUNNER",
+        "B2-RP"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1967.0,
+          "output_income_per_second": 2400.0,
+          "net_income_per_second": 433.0,
+          "retained_ratio": 1.2201321809862735,
+          "change_percent": 22.013218098627352,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 3934.0,
+          "output_income_per_second": 4800.0,
+          "net_income_per_second": 866.0,
+          "retained_ratio": 1.2201321809862735,
+          "change_percent": 22.013218098627352,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 7868.0,
+          "output_income_per_second": 9600.0,
+          "net_income_per_second": 1732.0,
+          "retained_ratio": 1.2201321809862735,
+          "change_percent": 22.013218098627352,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 15736.0,
+          "output_income_per_second": 19200.0,
+          "net_income_per_second": 3464.0,
+          "retained_ratio": 1.2201321809862735,
+          "change_percent": 22.013218098627352,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 53772.0,
+          "output_income_per_second": 57600.0,
+          "net_income_per_second": 3828.0,
+          "retained_ratio": 1.0711894666369115,
+          "change_percent": 7.1189466636911405,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 112632.0,
+          "output_income_per_second": 144000.0,
+          "net_income_per_second": 31368.0,
+          "retained_ratio": 1.2784998934583423,
+          "change_percent": 27.84998934583422,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 248496.0,
+          "output_income_per_second": 360000.0,
+          "net_income_per_second": 111504.0,
+          "retained_ratio": 1.4487154722812439,
+          "change_percent": 44.8715472281244,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 273345.6,
+          "output_income_per_second": 396000.0,
+          "net_income_per_second": 122654.40000000002,
+          "retained_ratio": 1.448715472281244,
+          "change_percent": 44.871547228124406,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 223646.4,
+          "output_income_per_second": 324000,
+          "net_income_per_second": 100353.6,
+          "retained_ratio": 1.448715472281244,
+          "change_percent": 44.8715472281244,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "QIK-BIT",
+      "rarity": "LEGENDARY",
+      "role": "ASTRO",
+      "ingredients": [
+        "GROUNDMECH",
+        "GROUNDMECH",
+        "BB9"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1540.0,
+          "output_income_per_second": 2400.0,
+          "net_income_per_second": 860.0,
+          "retained_ratio": 1.5584415584415585,
+          "change_percent": 55.84415584415584,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 3080.0,
+          "output_income_per_second": 4800.0,
+          "net_income_per_second": 1720.0,
+          "retained_ratio": 1.5584415584415585,
+          "change_percent": 55.84415584415584,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 6160.0,
+          "output_income_per_second": 9600.0,
+          "net_income_per_second": 3440.0,
+          "retained_ratio": 1.5584415584415585,
+          "change_percent": 55.84415584415584,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 12320.0,
+          "output_income_per_second": 19200.0,
+          "net_income_per_second": 6880.0,
+          "retained_ratio": 1.5584415584415585,
+          "change_percent": 55.84415584415584,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 39360.0,
+          "output_income_per_second": 57600.0,
+          "net_income_per_second": 18240.0,
+          "retained_ratio": 1.4634146341463414,
+          "change_percent": 46.34146341463415,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 90480.0,
+          "output_income_per_second": 144000.0,
+          "net_income_per_second": 53520.0,
+          "retained_ratio": 1.5915119363395225,
+          "change_percent": 59.15119363395226,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 214200.0,
+          "output_income_per_second": 360000.0,
+          "net_income_per_second": 145800.0,
+          "retained_ratio": 1.680672268907563,
+          "change_percent": 68.0672268907563,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 235620.0,
+          "output_income_per_second": 396000.0,
+          "net_income_per_second": 160380.0,
+          "retained_ratio": 1.680672268907563,
+          "change_percent": 68.0672268907563,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 192780.0,
+          "output_income_per_second": 324000,
+          "net_income_per_second": 131220.0,
+          "retained_ratio": 1.680672268907563,
+          "change_percent": 68.0672268907563,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "N-UL",
+      "rarity": "EPIC",
+      "role": "WORKER",
+      "ingredients": [
+        "B1 HEAVY",
+        "GUNRUNNER",
+        "BB"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1410.0,
+          "output_income_per_second": 1080.0,
+          "net_income_per_second": -330.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 165.0
+        },
+        "GOLD": {
+          "input_income_per_second": 2820.0,
+          "output_income_per_second": 2160.0,
+          "net_income_per_second": -660.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 330.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 5640.0,
+          "output_income_per_second": 4320.0,
+          "net_income_per_second": -1320.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 660.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 11280.0,
+          "output_income_per_second": 8640.0,
+          "net_income_per_second": -2640.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1320.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 47940.0,
+          "output_income_per_second": 36720.0,
+          "net_income_per_second": -11220.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 5610.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 73320.0,
+          "output_income_per_second": 56160.0,
+          "net_income_per_second": -17160.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 8580.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 112800.0,
+          "output_income_per_second": 86400.0,
+          "net_income_per_second": -26400.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 13200.0
+        },
+        "KYBER": {
+          "input_income_per_second": 124080.0,
+          "output_income_per_second": 95040.0,
+          "net_income_per_second": -29040.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 14520.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 101520.0,
+          "output_income_per_second": 77760,
+          "net_income_per_second": -23760.0,
+          "retained_ratio": 0.7659574468085106,
+          "change_percent": -23.404255319148938,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 11880.0
+        }
+      }
+    },
+    {
+      "output": "SCRP-R",
+      "rarity": "EPIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "GONK",
+        "GROUNDMECH",
+        "R6"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 424.0,
+          "output_income_per_second": 1080.0,
+          "net_income_per_second": 656.0,
+          "retained_ratio": 2.547169811320755,
+          "change_percent": 154.7169811320755,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 848.0,
+          "output_income_per_second": 2160.0,
+          "net_income_per_second": 1312.0,
+          "retained_ratio": 2.547169811320755,
+          "change_percent": 154.7169811320755,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 1696.0,
+          "output_income_per_second": 4320.0,
+          "net_income_per_second": 2624.0,
+          "retained_ratio": 2.547169811320755,
+          "change_percent": 154.7169811320755,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 3392.0,
+          "output_income_per_second": 8640.0,
+          "net_income_per_second": 5248.0,
+          "retained_ratio": 2.547169811320755,
+          "change_percent": 154.7169811320755,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 14328.0,
+          "output_income_per_second": 36720.0,
+          "net_income_per_second": 22392.0,
+          "retained_ratio": 2.562814070351759,
+          "change_percent": 156.28140703517587,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 21936.0,
+          "output_income_per_second": 56160.0,
+          "net_income_per_second": 34224.0,
+          "retained_ratio": 2.560175054704595,
+          "change_percent": 156.01750547045953,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 33728.0,
+          "output_income_per_second": 86400.0,
+          "net_income_per_second": 52672.0,
+          "retained_ratio": 2.5616698292220113,
+          "change_percent": 156.16698292220116,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 37100.8,
+          "output_income_per_second": 95040.0,
+          "net_income_per_second": 57939.2,
+          "retained_ratio": 2.5616698292220113,
+          "change_percent": 156.16698292220113,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 30355.2,
+          "output_income_per_second": 77760,
+          "net_income_per_second": 47404.8,
+          "retained_ratio": 2.5616698292220113,
+          "change_percent": 156.16698292220116,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "ARM-CORE",
+      "rarity": "EPIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "ARG",
+        "ARG",
+        "B2 HEAVY"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 444.0,
+          "output_income_per_second": 1035.0,
+          "net_income_per_second": 591.0,
+          "retained_ratio": 2.331081081081081,
+          "change_percent": 133.10810810810813,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 888.0,
+          "output_income_per_second": 2070.0,
+          "net_income_per_second": 1182.0,
+          "retained_ratio": 2.331081081081081,
+          "change_percent": 133.10810810810813,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 1776.0,
+          "output_income_per_second": 4140.0,
+          "net_income_per_second": 2364.0,
+          "retained_ratio": 2.331081081081081,
+          "change_percent": 133.10810810810813,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 3552.0,
+          "output_income_per_second": 8280.0,
+          "net_income_per_second": 4728.0,
+          "retained_ratio": 2.331081081081081,
+          "change_percent": 133.10810810810813,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 13248.0,
+          "output_income_per_second": 35190.0,
+          "net_income_per_second": 21942.0,
+          "retained_ratio": 2.65625,
+          "change_percent": 165.625,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 20736.0,
+          "output_income_per_second": 53820.0,
+          "net_income_per_second": 33084.0,
+          "retained_ratio": 2.595486111111111,
+          "change_percent": 159.54861111111111,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 31488.0,
+          "output_income_per_second": 82800.0,
+          "net_income_per_second": 51312.0,
+          "retained_ratio": 2.629573170731707,
+          "change_percent": 162.95731707317074,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 34636.8,
+          "output_income_per_second": 91080.0,
+          "net_income_per_second": 56443.2,
+          "retained_ratio": 2.629573170731707,
+          "change_percent": 162.9573170731707,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 28339.2,
+          "output_income_per_second": 74520,
+          "net_income_per_second": 46180.8,
+          "retained_ratio": 2.629573170731707,
+          "change_percent": 162.95731707317074,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "OPT-AR",
+      "rarity": "EPIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "R2",
+        "R2",
+        "B2 SUPER"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 1380.0,
+          "output_income_per_second": 1080.0,
+          "net_income_per_second": -300.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 150.0
+        },
+        "GOLD": {
+          "input_income_per_second": 2760.0,
+          "output_income_per_second": 2160.0,
+          "net_income_per_second": -600.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 300.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 5520.0,
+          "output_income_per_second": 4320.0,
+          "net_income_per_second": -1200.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 600.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 11040.0,
+          "output_income_per_second": 8640.0,
+          "net_income_per_second": -2400.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1200.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 46920.0,
+          "output_income_per_second": 36720.0,
+          "net_income_per_second": -10200.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 5100.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 71760.0,
+          "output_income_per_second": 56160.0,
+          "net_income_per_second": -15600.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 7800.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 110400.0,
+          "output_income_per_second": 86400.0,
+          "net_income_per_second": -24000.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 12000.0
+        },
+        "KYBER": {
+          "input_income_per_second": 121440.0,
+          "output_income_per_second": 95040.0,
+          "net_income_per_second": -26400.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 13200.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 99360.0,
+          "output_income_per_second": 77760,
+          "net_income_per_second": -21600.0,
+          "retained_ratio": 0.782608695652174,
+          "change_percent": -21.73913043478261,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 10800.0
+        }
+      }
+    },
+    {
+      "output": "WHL-EX",
+      "rarity": "RARE",
+      "role": "WORKER",
+      "ingredients": [
+        "ARG",
+        "MOUSE",
+        "MOUSE"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 46.0,
+          "output_income_per_second": 72.0,
+          "net_income_per_second": 26.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 92.0,
+          "output_income_per_second": 144.0,
+          "net_income_per_second": 52.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 184.0,
+          "output_income_per_second": 288.0,
+          "net_income_per_second": 104.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 368.0,
+          "output_income_per_second": 576.0,
+          "net_income_per_second": 208.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 552.0,
+          "output_income_per_second": 864.0,
+          "net_income_per_second": 312.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 1104.0,
+          "output_income_per_second": 1728.0,
+          "net_income_per_second": 624.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 1472.0,
+          "output_income_per_second": 2304.0,
+          "net_income_per_second": 832.0,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 1619.2,
+          "output_income_per_second": 2534.4,
+          "net_income_per_second": 915.2,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043479,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 1324.8,
+          "output_income_per_second": 2073.6,
+          "net_income_per_second": 748.8,
+          "retained_ratio": 1.565217391304348,
+          "change_percent": 56.52173913043478,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "BTL-R",
+      "rarity": "RARE",
+      "role": "BATTLE",
+      "ingredients": [
+        "R9",
+        "BDX EXPLORER",
+        "B1 BATTLE"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 74.0,
+          "output_income_per_second": 72.0,
+          "net_income_per_second": -2.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1.0
+        },
+        "GOLD": {
+          "input_income_per_second": 148.0,
+          "output_income_per_second": 144.0,
+          "net_income_per_second": -4.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 296.0,
+          "output_income_per_second": 288.0,
+          "net_income_per_second": -8.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 4.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 592.0,
+          "output_income_per_second": 576.0,
+          "net_income_per_second": -16.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 8.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 888.0,
+          "output_income_per_second": 864.0,
+          "net_income_per_second": -24.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 12.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 1776.0,
+          "output_income_per_second": 1728.0,
+          "net_income_per_second": -48.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 24.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 2368.0,
+          "output_income_per_second": 2304.0,
+          "net_income_per_second": -64.0,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027027026,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 32.0
+        },
+        "KYBER": {
+          "input_income_per_second": 2604.8,
+          "output_income_per_second": 2534.4,
+          "net_income_per_second": -70.40000000000009,
+          "retained_ratio": 0.9729729729729729,
+          "change_percent": -2.702702702702706,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 35.200000000000045
+        },
+        "SCOURGE": {
+          "input_income_per_second": 2131.2,
+          "output_income_per_second": 2073.6,
+          "net_income_per_second": -57.59999999999991,
+          "retained_ratio": 0.972972972972973,
+          "change_percent": -2.7027027027026986,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 28.799999999999955
+        }
+      }
+    },
+    {
+      "output": "ZRO-TEC",
+      "rarity": "RARE",
+      "role": "ASTRO",
+      "ingredients": [
+        "ID10",
+        "ID10",
+        "2BB"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 25.0,
+          "output_income_per_second": 72.0,
+          "net_income_per_second": 47.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 50.0,
+          "output_income_per_second": 144.0,
+          "net_income_per_second": 94.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 100.0,
+          "output_income_per_second": 288.0,
+          "net_income_per_second": 188.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 200.0,
+          "output_income_per_second": 576.0,
+          "net_income_per_second": 376.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 300.0,
+          "output_income_per_second": 864.0,
+          "net_income_per_second": 564.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 600.0,
+          "output_income_per_second": 1728.0,
+          "net_income_per_second": 1128.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 800.0,
+          "output_income_per_second": 2304.0,
+          "net_income_per_second": 1504.0,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 880.0,
+          "output_income_per_second": 2534.4,
+          "net_income_per_second": 1654.4,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 720.0,
+          "output_income_per_second": 2073.6,
+          "net_income_per_second": 1353.6,
+          "retained_ratio": 2.88,
+          "change_percent": 188.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "AX-L",
+      "rarity": "MYTHIC",
+      "role": "BATTLE",
+      "ingredients": [
+        "IG",
+        "IG",
+        "MPH"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 12290.0,
+          "output_income_per_second": 12000.0,
+          "net_income_per_second": -290.0,
+          "retained_ratio": 0.9764035801464606,
+          "change_percent": -2.3596419853539463,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 145.0
+        },
+        "GOLD": {
+          "input_income_per_second": 24580.0,
+          "output_income_per_second": 24000.0,
+          "net_income_per_second": -580.0,
+          "retained_ratio": 0.9764035801464606,
+          "change_percent": -2.3596419853539463,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 290.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 49160.0,
+          "output_income_per_second": 48000.0,
+          "net_income_per_second": -1160.0,
+          "retained_ratio": 0.9764035801464606,
+          "change_percent": -2.3596419853539463,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 580.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 98320.0,
+          "output_income_per_second": 96000.0,
+          "net_income_per_second": -2320.0,
+          "retained_ratio": 0.9764035801464606,
+          "change_percent": -2.3596419853539463,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1160.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 209060.0,
+          "output_income_per_second": 192000.0,
+          "net_income_per_second": -17060.0,
+          "retained_ratio": 0.9183966325456807,
+          "change_percent": -8.160336745431932,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 8530.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 546280.0,
+          "output_income_per_second": 528000.0,
+          "net_income_per_second": -18280.0,
+          "retained_ratio": 0.9665373068755949,
+          "change_percent": -3.3462693124405063,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 9140.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 1505200.0,
+          "output_income_per_second": 1500000.0,
+          "net_income_per_second": -5200.0,
+          "retained_ratio": 0.9965453095934095,
+          "change_percent": -0.34546904065904865,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2600.0
+        },
+        "KYBER": {
+          "input_income_per_second": 1655720.0,
+          "output_income_per_second": 1650000.0,
+          "net_income_per_second": -5720.0,
+          "retained_ratio": 0.9965453095934095,
+          "change_percent": -0.34546904065904865,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2860.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 1348880.0,
+          "output_income_per_second": 1344000.0,
+          "net_income_per_second": -4880.0,
+          "retained_ratio": 0.9963821837376193,
+          "change_percent": -0.3617816262380642,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 2440.0
+        }
+      }
+    },
+    {
+      "output": "BI-BIT",
+      "rarity": "EPIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "EGL",
+        "R9",
+        "R9"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 408.0,
+          "output_income_per_second": 960.0,
+          "net_income_per_second": 552.0,
+          "retained_ratio": 2.3529411764705883,
+          "change_percent": 135.29411764705884,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 816.0,
+          "output_income_per_second": 1920.0,
+          "net_income_per_second": 1104.0,
+          "retained_ratio": 2.3529411764705883,
+          "change_percent": 135.29411764705884,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 1632.0,
+          "output_income_per_second": 3840.0,
+          "net_income_per_second": 2208.0,
+          "retained_ratio": 2.3529411764705883,
+          "change_percent": 135.29411764705884,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 3264.0,
+          "output_income_per_second": 7680.0,
+          "net_income_per_second": 4416.0,
+          "retained_ratio": 2.3529411764705883,
+          "change_percent": 135.29411764705884,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 11496.0,
+          "output_income_per_second": 32640.0,
+          "net_income_per_second": 21144.0,
+          "retained_ratio": 2.8392484342379958,
+          "change_percent": 183.9248434237996,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 18192.0,
+          "output_income_per_second": 49920.0,
+          "net_income_per_second": 31728.0,
+          "retained_ratio": 2.7440633245382586,
+          "change_percent": 174.40633245382585,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 27456.0,
+          "output_income_per_second": 76800.0,
+          "net_income_per_second": 49344.0,
+          "retained_ratio": 2.797202797202797,
+          "change_percent": 179.72027972027973,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 30201.6,
+          "output_income_per_second": 84480.0,
+          "net_income_per_second": 54278.4,
+          "retained_ratio": 2.7972027972027975,
+          "change_percent": 179.72027972027973,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 24710.4,
+          "output_income_per_second": 69120.0,
+          "net_income_per_second": 44409.6,
+          "retained_ratio": 2.797202797202797,
+          "change_percent": 179.7202797202797,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "HV-EE",
+      "rarity": "LEGENDARY",
+      "role": "ASTRO",
+      "ingredients": [
+        "JO9-4MN",
+        "BB9",
+        "BB9"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 3900.0,
+          "output_income_per_second": 2250.0,
+          "net_income_per_second": -1650.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 825.0
+        },
+        "GOLD": {
+          "input_income_per_second": 7800.0,
+          "output_income_per_second": 4500.0,
+          "net_income_per_second": -3300.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 1650.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 15600.0,
+          "output_income_per_second": 9000.0,
+          "net_income_per_second": -6600.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 3300.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 31200.0,
+          "output_income_per_second": 18000.0,
+          "net_income_per_second": -13200.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 6600.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 93600.0,
+          "output_income_per_second": 54000.0,
+          "net_income_per_second": -39600.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 19800.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 234000.0,
+          "output_income_per_second": 135000.0,
+          "net_income_per_second": -99000.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 49500.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 585000.0,
+          "output_income_per_second": 337500.0,
+          "net_income_per_second": -247500.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 123750.0
+        },
+        "KYBER": {
+          "input_income_per_second": 643500.0,
+          "output_income_per_second": 371250.0,
+          "net_income_per_second": -272250.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 136125.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 526500.0,
+          "output_income_per_second": 303750.0,
+          "net_income_per_second": -222750.0,
+          "retained_ratio": 0.5769230769230769,
+          "change_percent": -42.30769230769231,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 111375.0
+        }
+      }
+    },
+    {
+      "output": "MO-TRO",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "ECG",
+        "A-LT",
+        "A-LT"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 6272.0,
+          "output_income_per_second": 11700.0,
+          "net_income_per_second": 5428.0,
+          "retained_ratio": 1.8654336734693877,
+          "change_percent": 86.54336734693877,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 12544.0,
+          "output_income_per_second": 23400.0,
+          "net_income_per_second": 10856.0,
+          "retained_ratio": 1.8654336734693877,
+          "change_percent": 86.54336734693877,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 25088.0,
+          "output_income_per_second": 46800.0,
+          "net_income_per_second": 21712.0,
+          "retained_ratio": 1.8654336734693877,
+          "change_percent": 86.54336734693877,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 50176.0,
+          "output_income_per_second": 93600.0,
+          "net_income_per_second": 43424.0,
+          "retained_ratio": 1.8654336734693877,
+          "change_percent": 86.54336734693877,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 100064.0,
+          "output_income_per_second": 187200.0,
+          "net_income_per_second": 87136.0,
+          "retained_ratio": 1.8708026862807803,
+          "change_percent": 87.08026862807803,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 274528.0,
+          "output_income_per_second": 514800.0,
+          "net_income_per_second": 240272.0,
+          "retained_ratio": 1.8752185569413684,
+          "change_percent": 87.52185569413685,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 777304.0,
+          "output_income_per_second": 1462500.0,
+          "net_income_per_second": 685196.0,
+          "retained_ratio": 1.8815032471208175,
+          "change_percent": 88.15032471208177,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 855034.4,
+          "output_income_per_second": 1608750.0,
+          "net_income_per_second": 753715.6,
+          "retained_ratio": 1.8815032471208175,
+          "change_percent": 88.15032471208175,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 696473.6,
+          "output_income_per_second": 1310400.0,
+          "net_income_per_second": 613926.4,
+          "retained_ratio": 1.8814783503638903,
+          "change_percent": 88.14783503638904,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "KL-NK",
+      "rarity": "MYTHIC",
+      "role": "PROTOCOL",
+      "ingredients": [
+        "RIC",
+        "PZ",
+        "PZ"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 6900.0,
+          "output_income_per_second": 7000.0,
+          "net_income_per_second": 100.0,
+          "retained_ratio": 1.0144927536231885,
+          "change_percent": 1.4492753623188406,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 13800.0,
+          "output_income_per_second": 14000.0,
+          "net_income_per_second": 200.0,
+          "retained_ratio": 1.0144927536231885,
+          "change_percent": 1.4492753623188406,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 27600.0,
+          "output_income_per_second": 28000.0,
+          "net_income_per_second": 400.0,
+          "retained_ratio": 1.0144927536231885,
+          "change_percent": 1.4492753623188406,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 55200.0,
+          "output_income_per_second": 56000.0,
+          "net_income_per_second": 800.0,
+          "retained_ratio": 1.0144927536231885,
+          "change_percent": 1.4492753623188406,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 124800.0,
+          "output_income_per_second": 112000.0,
+          "net_income_per_second": -12800.0,
+          "retained_ratio": 0.8974358974358975,
+          "change_percent": -10.256410256410255,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 6400.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 332400.0,
+          "output_income_per_second": 308000.0,
+          "net_income_per_second": -24400.0,
+          "retained_ratio": 0.9265944645006017,
+          "change_percent": -7.3405535499398304,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 12200.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 907500.0,
+          "output_income_per_second": 875000.0,
+          "net_income_per_second": -32500.0,
+          "retained_ratio": 0.9641873278236914,
+          "change_percent": -3.581267217630854,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 16250.0
+        },
+        "KYBER": {
+          "input_income_per_second": 998250.0,
+          "output_income_per_second": 962500.0,
+          "net_income_per_second": -35750.0,
+          "retained_ratio": 0.9641873278236914,
+          "change_percent": -3.581267217630854,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 17875.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 814200.0,
+          "output_income_per_second": 784000.0,
+          "net_income_per_second": -30200.0,
+          "retained_ratio": 0.9629083763203145,
+          "change_percent": -3.7091623679685584,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 15100.0
+        }
+      }
+    },
+    {
+      "output": "SKM-MR",
+      "rarity": "MYTHIC",
+      "role": "ASTRO",
+      "ingredients": [
+        "SNOW MOUSE",
+        "A-LT",
+        "A-LT"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 4472.0,
+          "output_income_per_second": 11100.0,
+          "net_income_per_second": 6628.0,
+          "retained_ratio": 2.4821109123434706,
+          "change_percent": 148.21109123434707,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 8944.0,
+          "output_income_per_second": 22200.0,
+          "net_income_per_second": 13256.0,
+          "retained_ratio": 2.4821109123434706,
+          "change_percent": 148.21109123434707,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 17888.0,
+          "output_income_per_second": 44400.0,
+          "net_income_per_second": 26512.0,
+          "retained_ratio": 2.4821109123434706,
+          "change_percent": 148.21109123434707,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 35776.0,
+          "output_income_per_second": 88800.0,
+          "net_income_per_second": 53024.0,
+          "retained_ratio": 2.4821109123434706,
+          "change_percent": 148.21109123434707,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 71264.0,
+          "output_income_per_second": 177600.0,
+          "net_income_per_second": 106336.0,
+          "retained_ratio": 2.492141894925909,
+          "change_percent": 149.21418949259092,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 195328.0,
+          "output_income_per_second": 488400.0,
+          "net_income_per_second": 293072.0,
+          "retained_ratio": 2.5004095674967233,
+          "change_percent": 150.04095674967235,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 552304.0,
+          "output_income_per_second": 1387500.0,
+          "net_income_per_second": 835196.0,
+          "retained_ratio": 2.5122034242011644,
+          "change_percent": 151.22034242011645,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 607534.4,
+          "output_income_per_second": 1526250.0,
+          "net_income_per_second": 918715.6,
+          "retained_ratio": 2.5122034242011644,
+          "change_percent": 151.22034242011642,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 494873.6,
+          "output_income_per_second": 1243200.0,
+          "net_income_per_second": 748326.4,
+          "retained_ratio": 2.512156639594434,
+          "change_percent": 151.2156639594434,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "TOR-Q",
+      "rarity": "LEGENDARY",
+      "role": "BATTLE",
+      "ingredients": [
+        "B2-RP",
+        "KT",
+        "KT"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 2204.0,
+          "output_income_per_second": 2160.0,
+          "net_income_per_second": -44.0,
+          "retained_ratio": 0.9800362976406534,
+          "change_percent": -1.9963702359346642,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 22.0
+        },
+        "GOLD": {
+          "input_income_per_second": 4408.0,
+          "output_income_per_second": 4320.0,
+          "net_income_per_second": -88.0,
+          "retained_ratio": 0.9800362976406534,
+          "change_percent": -1.9963702359346642,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 44.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 8816.0,
+          "output_income_per_second": 8640.0,
+          "net_income_per_second": -176.0,
+          "retained_ratio": 0.9800362976406534,
+          "change_percent": -1.9963702359346642,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 88.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 17632.0,
+          "output_income_per_second": 17280.0,
+          "net_income_per_second": -352.0,
+          "retained_ratio": 0.9800362976406534,
+          "change_percent": -1.9963702359346642,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 176.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 61896.0,
+          "output_income_per_second": 51840.0,
+          "net_income_per_second": -10056.0,
+          "retained_ratio": 0.8375339278790229,
+          "change_percent": -16.246607212097715,
+          "outcome": "loss",
+          "break_even_per_freed_slot": 5028.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 125040.0,
+          "output_income_per_second": 129600.0,
+          "net_income_per_second": 4560.0,
+          "retained_ratio": 1.036468330134357,
+          "change_percent": 3.6468330134357005,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 267600.0,
+          "output_income_per_second": 324000.0,
+          "net_income_per_second": 56400.0,
+          "retained_ratio": 1.210762331838565,
+          "change_percent": 21.076233183856502,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 294360.0,
+          "output_income_per_second": 356400.0,
+          "net_income_per_second": 62040.0,
+          "retained_ratio": 1.210762331838565,
+          "change_percent": 21.076233183856502,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 240840.0,
+          "output_income_per_second": 291600.0,
+          "net_income_per_second": 50760.0,
+          "retained_ratio": 1.210762331838565,
+          "change_percent": 21.076233183856502,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "STRD-3",
+      "rarity": "EPIC",
+      "role": "WORKER",
+      "ingredients": [
+        "MPH",
+        "SENATE HOVERCAM",
+        "SENATE HOVERCAM"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 782.0,
+          "output_income_per_second": 1000.0,
+          "net_income_per_second": 218.0,
+          "retained_ratio": 1.278772378516624,
+          "change_percent": 27.877237851662407,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 1564.0,
+          "output_income_per_second": 2000.0,
+          "net_income_per_second": 436.0,
+          "retained_ratio": 1.278772378516624,
+          "change_percent": 27.877237851662407,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 3128.0,
+          "output_income_per_second": 4000.0,
+          "net_income_per_second": 872.0,
+          "retained_ratio": 1.278772378516624,
+          "change_percent": 27.877237851662407,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 6256.0,
+          "output_income_per_second": 8000.0,
+          "net_income_per_second": 1744.0,
+          "retained_ratio": 1.278772378516624,
+          "change_percent": 27.877237851662407,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 24564.0,
+          "output_income_per_second": 34000.0,
+          "net_income_per_second": 9436.0,
+          "retained_ratio": 1.384139390978668,
+          "change_percent": 38.413939097866795,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 38088.0,
+          "output_income_per_second": 52000.0,
+          "net_income_per_second": 13912.0,
+          "retained_ratio": 1.3652593992858644,
+          "change_percent": 36.52593992858643,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 58144.0,
+          "output_income_per_second": 80000.0,
+          "net_income_per_second": 21856.0,
+          "retained_ratio": 1.3758943313153549,
+          "change_percent": 37.5894331315355,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 63958.4,
+          "output_income_per_second": 88000.0,
+          "net_income_per_second": 24041.6,
+          "retained_ratio": 1.3758943313153549,
+          "change_percent": 37.58943313153549,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 52329.6,
+          "output_income_per_second": 72000.0,
+          "net_income_per_second": 19670.4,
+          "retained_ratio": 1.375894331315355,
+          "change_percent": 37.58943313153551,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "LFT-3R",
+      "rarity": "COMMON",
+      "role": "BATTLE",
+      "ingredients": [
+        "GONK",
+        "IMPERIAL PROBE",
+        "IMPERIAL PROBE"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 16.0,
+          "output_income_per_second": 18.0,
+          "net_income_per_second": 2.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 32.0,
+          "output_income_per_second": 36.0,
+          "net_income_per_second": 4.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 64.0,
+          "output_income_per_second": 72.0,
+          "net_income_per_second": 8.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 128.0,
+          "output_income_per_second": 144.0,
+          "net_income_per_second": 16.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 192.0,
+          "output_income_per_second": 216.0,
+          "net_income_per_second": 24.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 384.0,
+          "output_income_per_second": 432.0,
+          "net_income_per_second": 48.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 512.0,
+          "output_income_per_second": 576.0,
+          "net_income_per_second": 64.0,
+          "retained_ratio": 1.125,
+          "change_percent": 12.5,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 563.2,
+          "output_income_per_second": 633.6,
+          "net_income_per_second": 70.39999999999998,
+          "retained_ratio": 1.125,
+          "change_percent": 12.499999999999995,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 460.8,
+          "output_income_per_second": 518.4,
+          "net_income_per_second": 57.599999999999966,
+          "retained_ratio": 1.125,
+          "change_percent": 12.499999999999991,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "ION PROBE",
+      "rarity": "COMMON",
+      "role": "WORKER",
+      "ingredients": [
+        "MOUSE",
+        "MOUSE",
+        "ID10"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 8.0,
+          "output_income_per_second": 16.0,
+          "net_income_per_second": 8.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 16.0,
+          "output_income_per_second": 32.0,
+          "net_income_per_second": 16.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 32.0,
+          "output_income_per_second": 64.0,
+          "net_income_per_second": 32.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 64.0,
+          "output_income_per_second": 128.0,
+          "net_income_per_second": 64.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 96.0,
+          "output_income_per_second": 192.0,
+          "net_income_per_second": 96.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 192.0,
+          "output_income_per_second": 384.0,
+          "net_income_per_second": 192.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 256.0,
+          "output_income_per_second": 512.0,
+          "net_income_per_second": 256.0,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 281.6,
+          "output_income_per_second": 563.2,
+          "net_income_per_second": 281.6,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 230.4,
+          "output_income_per_second": 460.8,
+          "net_income_per_second": 230.4,
+          "retained_ratio": 2.0,
+          "change_percent": 100.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    },
+    {
+      "output": "QUAD SENTRY",
+      "rarity": "COMMON",
+      "role": "ASTRO",
+      "ingredients": [
+        "R5",
+        "R5",
+        "ID10"
+      ],
+      "variants": {
+        "BASIC": {
+          "input_income_per_second": 10.0,
+          "output_income_per_second": 17.0,
+          "net_income_per_second": 7.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GOLD": {
+          "input_income_per_second": 20.0,
+          "output_income_per_second": 34.0,
+          "net_income_per_second": 14.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "DIAMOND": {
+          "input_income_per_second": 40.0,
+          "output_income_per_second": 68.0,
+          "net_income_per_second": 28.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "RAINBOW": {
+          "input_income_per_second": 80.0,
+          "output_income_per_second": 136.0,
+          "net_income_per_second": 56.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "BESKAR": {
+          "input_income_per_second": 120.0,
+          "output_income_per_second": 204.0,
+          "net_income_per_second": 84.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "GALACTIC": {
+          "input_income_per_second": 240.0,
+          "output_income_per_second": 408.0,
+          "net_income_per_second": 168.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "STELLAR": {
+          "input_income_per_second": 320.0,
+          "output_income_per_second": 544.0,
+          "net_income_per_second": 224.0,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "KYBER": {
+          "input_income_per_second": 352.0,
+          "output_income_per_second": 598.4,
+          "net_income_per_second": 246.39999999999998,
+          "retained_ratio": 1.7,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        },
+        "SCOURGE": {
+          "input_income_per_second": 288.0,
+          "output_income_per_second": 489.6,
+          "net_income_per_second": 201.60000000000002,
+          "retained_ratio": 1.7000000000000002,
+          "change_percent": 70.0,
+          "outcome": "gain",
+          "break_even_per_freed_slot": 0.0
+        }
+      }
+    }
+  ],
+  "totals": {
+    "recipes": 28,
+    "variant_comparisons": 252,
+    "gain": 179,
+    "loss": 73,
+    "even": 0,
+    "undocumented": 0
+  },
+  "recipe_results": {
+    "gain": 19,
+    "loss": 7,
+    "mixed": 2,
+    "undocumented": 0
+  },
+  "method": "Output income minus all three ingredients at the same variant. Scourge is raw income without Hive Mind; consuming three placed Scourge also changes the base-wide bonus. Mixed Scourge recipes need a separate comparison. Kyber is inactive."
+}

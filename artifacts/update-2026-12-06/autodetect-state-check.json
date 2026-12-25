@@ -1,0 +1,13 @@
+{
+  "cycle": 6,
+  "completed_rebirth": 38,
+  "paused": false,
+  "requirements_overlay_visible": true,
+  "initial_paused": true,
+  "initial_overlay_visible": false,
+  "expected_target_rank": 38,
+  "expected_completed_rank": 37,
+  "autodetect_confirmed": false,
+  "live_screen_access": false,
+  "diagnostic_report_requested": true
+}

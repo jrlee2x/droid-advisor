@@ -1,6 +1,6 @@
 # Droid Advisor
 
-An offline, passive Windows companion for **Droid Tycoon**. It watches the game window, reads an open droid panel, and overlays a sell/keep recommendation based on the selected rebirth cycle and completed rebirth level. It never clicks or sends input to the game.
+An offline, passive Windows companion for **Droid Tycoon**. It watches the game window, reads an open droid panel, and overlays a sell/keep recommendation based on the selected rebirth path and completed rebirth level. It never clicks or sends input to the game.
 
 ## Install
 
@@ -20,12 +20,14 @@ Double-click `droid_advisor\run.cmd`, or run:
 .\droid_advisor\run.cmd
 ```
 
-Choose RBC1–RBC6 and enter the number of rebirths already completed. For example, completed `22` means you are working on RB23. The settings persist in `%APPDATA%\DroidAdvisor\config.json`. Ordinary droid screens never overwrite that level from a guessed on-screen number; only a verified View Rebirth match can update it automatically.
+Choose Path 1 through Path 6 and enter the number of rebirths already completed. For example, completed `22` means you are working on RB23. The settings persist in `%APPDATA%\DroidAdvisor\config.json`. Only a verified View Rebirth match can update progress automatically.
 
-The app continuously watches a visible Fortnite/Droid Tycoon window. When a droid panel is open, it reads the droid name and completed rebirth indicator and shows one of:
+When a droid panel is open, the advisor checks the remaining ranks on your path. Press **Ctrl+Shift+Z** to see separate lists for fusion ingredients, optional substitutes and droids with no remaining use.
 
-- `SAFE TO SELL: LAST NEEDED AT RB##`
-- `KEEP: NEEDED AT RB##`
+- **Keep** appears in red when a later rank can use the droid directly. The banner also lists any future recipes that use it.
+- **Keep for fusion if needed** appears in amber when only recipes remain. On Path 5, B2 Heavy has its final direct use at RB15. One B2 Heavy and two ARG can make ARM-CORE for RB47. If you already have the required ARM-CORE, you can skip that craft. Quantities are per recipe. Check the machine preview for the output variant and color.
+- **Optional substitute** appears in mint when a fusion could fill a later slot for one of its ingredients. On Path 4, SCRP-R is a target at RB44. A Blue Kyber or higher SCRP-R can stand in for R6 at RB46. If R6 already qualifies, you can skip the substitution.
+- **Safe to sell** appears in green when the advisor sees a known, non-Scourge variant and finds no later use on this path. Check other plans before selling.
 
 When a held blueprint pickup screen displays `TOSS BLUEPRINT ON CRAFTING STATION`, the app separately reads the blueprint droid and any legible finish/rarity label. It shows the same future-rebirth decision only while that pickup screen is visible; ordinary world droid labels cannot trigger it.
 
@@ -52,11 +54,11 @@ does not invent duplicate quantities when the same card is seen repeatedly.
 
 Press **Ctrl+Shift+Home** or choose **Reset overlay positions** from the tray menu to move every overlay back onto the primary display. The advisor also detects monitor connection changes and automatically recovers a saved overlay when its monitor is disconnected.
 
-The draggable top-right **Rebirth Targets** overlay shows the complete guide card for the rebirth currently being worked and the following rebirth, including required droids, finish, rarity, credit cost, crystals, credit multiplier, and XP multiplier when provided by the guide. Press **Ctrl+Shift+R** or use the tray menu to show or hide it. Its screen position and visibility persist. At RB40, the second row previews RB1 of the next cycle. Kyber is the highest variant. Inventory records inactive, green, blue, and purple Kyber separately for income. Community sources disagree on inactive Kyber eligibility for rebirth; check the in-game requirement checkmarks.
+The draggable top-right **Rebirth Targets** overlay shows the current and following rebirth, including required droids, finish, rarity, credit cost, crystals, credit multiplier, and XP multiplier when provided by the guide. Press **Ctrl+Shift+R** or use the tray menu to show or hide it. Its screen position and visibility persist. At RB50, the second row previews RB1 of the next path. Inventory tracks inactive, green, blue, purple, and yellow Kyber separately for income. Check the in-game requirement checkmarks before using an inactive Kyber droid.
 
 The optional **Sandcrawler alerts + sound** setting watches the left-side spawn notification only. Choose a minimum variant from Default through Scourge and a minimum rarity from Common through Mythic. A notification must meet or exceed both selected minimums before the large visual alert and non-blocking sound appear. Choose Droid Chime, Scanner Ping, Urgent Pulse, the Windows tone, or a custom WAV in Settings and use Preview to hear it. Custom WAV files must be 16-bit mono or stereo PCM, no larger than 10 MB, and no longer than 30 seconds. Droid Advisor copies the chosen file into its AppData folder so it remains available if the original moves and through application updates. The saved 0-100% slider controls bundled and custom sounds; Windows Tone follows the Windows system volume. Identical text is deduplicated until the original notification disappears.
 
-## Automatic RBC detection
+## Automatic path detection
 
 When the View Rebirth menu is visible, the watcher reads its target rank, PATH label and three required droid names. All must agree with one of the six paths before progress changes. A readable PATH label resolves shared triples. When that label is unavailable, the three-droid match must be globally unique and agree with the target rank. Slow OCR remains valid only while the exact menu lettering is still visible in fresh captures. Path 6 uses the revised v1.35 requirements from October 17, 2026.
 
@@ -85,4 +87,4 @@ For updates, distribute a newer installer and run it normally over the existing 
 
 Copyright © 2026 Swag Studios.
 
-Scourge is supported in recognition, alerts and inventory. It covers any rebirth variant of the same droid. Check Scourgedex/fusion plans before selling it, even after its last rebirth use. Raw income excludes Hive Mind. Scourge Prime is a separate Default-only Iconic Protocol droid. See `../docs/scourge-update-2026-11-01.md`.
+Scourge is supported in recognition, alerts and inventory. It covers ordinary variant requirements, including plain Kyber. A specific Kyber color still requires that active color or higher. Check Scourgedex and fusion plans before selling Scourge, even after its last rebirth use. Raw income excludes Hive Mind. Scourge Prime is a separate Default-only Iconic Protocol droid. See `../docs/scourge-update-2026-11-01.md`.

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "BB-8",
+    "file": "iconic-bb-8.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/BB-8_DEFAULT.png",
+    "hash": "a531a8cfb76759fd1cfe76a2295c2adec19b435e6f1db05fe41eae4be332ad78",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 152260,
+    "webBytes": 26804
+  },
+  {
+    "name": "CB-23",
+    "file": "iconic-cb-23.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/CB-23_DEFAULT.png",
+    "hash": "25bf2ddf466e692752b2038cf5f71e264d3967358545303390a0e04219b28609",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 140706,
+    "webBytes": 24724
+  },
+  {
+    "name": "R2-D2",
+    "file": "iconic-r2-d2.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R2-D2_DEFAULT.png",
+    "hash": "ed1d193fe197b99d4c15f9eecf063f4b38c47abc94775ae0cd9d2e6754e9ba5e",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 137789,
+    "webBytes": 33728
+  },
+  {
+    "name": "MISTER BONES",
+    "file": "iconic-mister-bones.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/MISTER_BONES_DEFAULT.png",
+    "hash": "27f814debc6c98b21057cab876c50ff138277f31cf06076961065ed83d0937d2",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 149029,
+    "webBytes": 38208
+  },
+  {
+    "name": "IG-11 MARSHAL",
+    "file": "iconic-ig-11-marshal.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/IG-11_MARSHAL_DEFAULT.png",
+    "hash": "c5d465d7d1474242d00eab00ca8d96663282173971f9687a8f3f87b973980509",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 156497,
+    "webBytes": 29308
+  },
+  {
+    "name": "DJ R-3X",
+    "file": "iconic-dj-r-3x.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/DJ_R-3X_DEFAULT.png",
+    "hash": "00f0450aea22bca6d9e3c6410e6da3bf14db3e38f898624060d1bcbaefeb04c4",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 163096,
+    "webBytes": 44950
+  },
+  {
+    "name": "C-3PO",
+    "file": "iconic-c-3po.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/C-3PO_DEFAULT.png",
+    "hash": "e1d7fcaee4edb5134386a3b4ea0cf0871bd2e2baf3c72609e4fea49bf2a39135",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 188483,
+    "webBytes": 36230
+  },
+  {
+    "name": "CHOPPER",
+    "file": "iconic-chopper.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/CHOPPER_DEFAULT.png",
+    "hash": "4cc3f0483812dd56a06b1caa6b97086d9ba2d339be9d07b96cc436f637dbfa87",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 134701,
+    "webBytes": 32002
+  },
+  {
+    "name": "D-O",
+    "file": "iconic-d-o.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/D-O_DEFAULT.png",
+    "hash": "5c5d3a42538de913491339ab62adb9126fdeae9e504c8b3ffea836080b01108e",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 131085,
+    "webBytes": 26150
+  },
+  {
+    "name": "WG-22",
+    "file": "iconic-wg-22.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/WG-22_DEFAULT.png",
+    "hash": "6741c01c6abce54c005c48982cc9cbe1f372d068bf5a223d620b0235fe64300f",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 175169,
+    "webBytes": 25676
+  },
+  {
+    "name": "SCOURGE PRIME",
+    "file": "iconic-scourge-prime.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/SCOURGE_PRIME_DEFAULT.png",
+    "hash": "87816a8b9ba88a2bb630ffc58c8d0ff47dfd61aba7b584bfd453f73e23117e4a",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 117937,
+    "webBytes": 46902
+  },
+  {
+    "name": "B2EMO",
+    "file": "iconic-b2emo.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/winter-2026/B2EMO.png",
+    "hash": "86c5215e2cf521834d3f1ff16fc6fd15c9c47d67a9a283ed9c9d295c4df59cfa",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 81026,
+    "webBytes": 21622
+  },
+  {
+    "name": "B1 MERCENARY",
+    "file": "iconic-b1-mercenary.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/winter-2026/B1_MERCENARY.png",
+    "hash": "153d714588f41c0e4bced4088776c5b9795dfa8d6c3c2f324cebcf750f722ade",
+    "width": 512,
+    "height": 512,
+    "originalBytes": 287137,
+    "webBytes": 67884
+  },
+  {
+    "name": "BOSS B9",
+    "file": "iconic-boss-b9.webp",
+    "source": "https://droidarchives.co.uk/assets/droids/syndicate-2026/BOSS_B9.png",
+    "hash": "b1f00bfd9aa7e079d7ec53ebd9c415cfbac0b774ca666a6bbf529b42b1eaaf1e",
+    "width": 1024,
+    "height": 1024,
+    "originalBytes": 394183,
+    "webBytes": 70842
+  }
+]

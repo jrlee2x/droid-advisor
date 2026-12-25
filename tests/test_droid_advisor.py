@@ -254,7 +254,10 @@ def test_rbc4_gold_ric_1200_is_kept_for_future_diamond_requirement():
     assert result.safe_to_sell is False
     assert result.next_needed == 27
     assert result.next_required_quality == "DIAMOND"
-    assert result.message == "KEEP: UPGRADE TO DIAMOND FOR RB27"
+    assert result.message.splitlines() == [
+        "KEEP: UPGRADE TO DIAMOND FOR RB27",
+        "Fusion option: 1× RIC-1200 → SRV-O (RB49)",
+    ]
 
 
 def test_safe_to_sell_list_uses_current_cycle_and_completed_level():
@@ -980,7 +983,7 @@ def test_stellar_graphic_uses_warm_orbital_treatment():
 
 
 def test_every_generated_rebirth_card_uses_screen_safe_dimensions():
-    for cycle in range(1, 6):
+    for cycle in CYCLES:
         for rank in range(1, MAX_REBIRTH + 1):
             expected_height = 219 if rank >= 12 else 125
             assert render_card(cycle, rank).size == (DISPLAY_WIDTH, expected_height)

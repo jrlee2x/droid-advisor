@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .cycles import CYCLES
-from .engine import canonical
+from .engine import CoverageUse, FusionUse, canonical, coverage_uses, fusion_uses
 from .fusion_recipes import FUSION_RECIPES
 from .qualities import QUALITY_ORDER, quality_covers, quality_table
 
@@ -96,11 +96,22 @@ class InventoryAssessment:
     next_required_quality: str | None
     required_quality: str | None
     covered: bool
+    fusions: tuple[FusionUse, ...] = ()
+    coverage: tuple[CoverageUse, ...] = ()
 
     @property
     def message(self) -> str:
+        if self.fusions or self.coverage:
+            lines = [f"Fusion option: {use.label(self.droid)}" for use in self.fusions]
+            lines.extend(f"Optional substitute for {use.label()}" for use in self.coverage)
+            if self.next_needed is not None:
+                lines.insert(0, f"COVERED FOR RB{self.next_needed}" if self.covered else self._direct_message())
+            return "\n".join(lines)
+        return self._direct_message()
+
+    def _direct_message(self) -> str:
         if self.next_needed is None:
-            return "NOT NEEDED AGAIN THIS CYCLE"
+            return "NOT NEEDED AGAIN ON THIS PATH"
         if self.covered and self.quantity <= 0:
             return f"COVERED BY OWNED FUSION FOR RB{self.next_needed}"
         if self.quantity <= 0:
@@ -430,6 +441,10 @@ class InventoryLedger:
 
     def assess(self, cycle: int, completed_rebirth: int, droid: str) -> InventoryAssessment:
         target = canonical(droid)
+        # Coverage describes direct targets. A matching recipe is useful
+        # independently of whether the target itself is already covered.
+        fusions = tuple(use for use in fusion_uses(cycle, droid) if use.rank > completed_rebirth)
+        coverage = tuple(use for use in coverage_uses(cycle, droid) if use.rank > completed_rebirth)
         qualities = quality_table()[str(cycle)]
         future = []
         for rb, required in enumerate(CYCLES[cycle], start=1):
@@ -440,7 +455,8 @@ class InventoryLedger:
                     future.append((rb, qualities[str(rb)][slot]))
         entry = self.get(droid)
         if not future:
-            return InventoryAssessment(droid, entry.quantity if entry else 0, entry.quality if entry else None, None, None, None, True)
+            return InventoryAssessment(droid, entry.quantity if entry else 0, entry.quality if entry else None,
+                                       None, None, None, True, fusions, coverage)
         next_rb = min(rb for rb, _ in future)
         next_quality = next(quality for rb, quality in future if rb == next_rb)
         max_quality = max((quality for _, quality in future), key=QUALITY_ORDER.get)
@@ -459,4 +475,6 @@ class InventoryLedger:
             next_required_quality=next_quality,
             required_quality=max_quality,
             covered=covered,
+            fusions=fusions,
+            coverage=coverage,
         )

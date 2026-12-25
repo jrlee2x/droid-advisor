@@ -1,0 +1,370 @@
+[
+  [
+    "1",
+    42,
+    {
+      "name": "HV-EE",
+      "quality": "STELLAR",
+      "rarity": "LEGENDARY",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "JO9-4MN": 1,
+        "BB9": 2
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "JO9-4MN",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "1",
+    43,
+    {
+      "name": "ARM-CORE",
+      "quality": "STELLAR",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "ARG": 2,
+        "B2 HEAVY": 1
+      },
+      "coverage": [
+        {
+          "rank": 45,
+          "name": "B2 HEAVY",
+          "quality": "KYBER_BLUE"
+        }
+      ]
+    }
+  ],
+  [
+    "1",
+    45,
+    {
+      "name": "SRV-O",
+      "quality": "STELLAR",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "RIC-1200": 1,
+        "B1 HEAVY": 2
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "RIC-1200",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "2",
+    42,
+    {
+      "name": "QIK-BIT",
+      "quality": "STELLAR",
+      "rarity": "LEGENDARY",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "GROUNDMECH": 2,
+        "BB9": 1
+      },
+      "coverage": [
+        {
+          "rank": 48,
+          "name": "GROUNDMECH",
+          "quality": "KYBER_PURPLE"
+        }
+      ]
+    }
+  ],
+  [
+    "2",
+    47,
+    {
+      "name": "N-UL",
+      "quality": "KYBER_BLUE",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "B1 HEAVY": 1,
+        "GUNRUNNER": 1,
+        "BB": 1
+      },
+      "coverage": [
+        {
+          "rank": 49,
+          "name": "B1 HEAVY",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "2",
+    48,
+    {
+      "name": "AX-L",
+      "quality": "KYBER_BLUE",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "IG": 2,
+        "MPH": 1
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "MPH",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "2",
+    49,
+    {
+      "name": "STRD-3",
+      "quality": "KYBER_PURPLE",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "MPH": 1,
+        "SENATE HOVERCAM": 2
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "MPH",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "3",
+    42,
+    {
+      "name": "STRD-3",
+      "quality": "STELLAR",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "MPH": 1,
+        "SENATE HOVERCAM": 2
+      },
+      "coverage": [
+        {
+          "rank": 44,
+          "name": "MPH",
+          "quality": "KYBER_BLUE"
+        }
+      ]
+    }
+  ],
+  [
+    "3",
+    47,
+    {
+      "name": "RIV-3T",
+      "quality": "KYBER_BLUE",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "KX": 1,
+        "IG": 1,
+        "RIC": 1
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "KX",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "3",
+    48,
+    {
+      "name": "MO-TRO",
+      "quality": "KYBER_BLUE",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "ECG": 1,
+        "A-LT": 2
+      },
+      "coverage": [
+        {
+          "rank": 49,
+          "name": "ECG",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "4",
+    41,
+    {
+      "name": "LUG-G",
+      "quality": "GALACTIC",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "LOADLIFTER": 1,
+        "ID10": 1,
+        "R5": 1
+      },
+      "coverage": [
+        {
+          "rank": 50,
+          "name": "LOADLIFTER",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "4",
+    43,
+    {
+      "name": "TOR-Q",
+      "quality": "STELLAR",
+      "rarity": "LEGENDARY",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "B2-RP": 1,
+        "KT": 2
+      },
+      "coverage": [
+        {
+          "rank": 48,
+          "name": "KT",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ],
+  [
+    "4",
+    44,
+    {
+      "name": "SCRP-R",
+      "quality": "KYBER",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "GONK": 1,
+        "GROUNDMECH": 1,
+        "R6": 1
+      },
+      "coverage": [
+        {
+          "rank": 46,
+          "name": "R6",
+          "quality": "KYBER_BLUE"
+        }
+      ]
+    }
+  ],
+  [
+    "5",
+    42,
+    {
+      "name": "N-UL",
+      "quality": "STELLAR",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "B1 HEAVY": 1,
+        "GUNRUNNER": 1,
+        "BB": 1
+      },
+      "coverage": [
+        {
+          "rank": 44,
+          "name": "B1 HEAVY",
+          "quality": "KYBER_BLUE"
+        },
+        {
+          "rank": 45,
+          "name": "GUNRUNNER",
+          "quality": "KYBER_PURPLE"
+        }
+      ]
+    }
+  ],
+  [
+    "6",
+    43,
+    {
+      "name": "RIV-3T",
+      "quality": "STELLAR",
+      "rarity": "MYTHIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "KX": 1,
+        "IG": 1,
+        "RIC": 1
+      },
+      "coverage": [
+        {
+          "rank": 45,
+          "name": "KX",
+          "quality": "KYBER_PURPLE"
+        },
+        {
+          "rank": 46,
+          "name": "RIC",
+          "quality": "KYBER_BLUE"
+        }
+      ]
+    }
+  ],
+  [
+    "6",
+    48,
+    {
+      "name": "ARM-CORE",
+      "quality": "KYBER_BLUE",
+      "rarity": "EPIC",
+      "next_use": null,
+      "next_rebirth": null,
+      "ingredients": {
+        "ARG": 2,
+        "B2 HEAVY": 1
+      },
+      "coverage": [
+        {
+          "rank": 49,
+          "name": "B2 HEAVY",
+          "quality": "KYBER_YELLOW"
+        }
+      ]
+    }
+  ]
+]
