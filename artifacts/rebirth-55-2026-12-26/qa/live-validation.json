@@ -1,0 +1,41 @@
+{
+  "base": "https://droid-advisor-rebirth-chart.vercel.app/",
+  "paths": 6,
+  "cards": 330,
+  "red": 24,
+  "capRows": 13212,
+  "devices": [],
+  "coverageTests": [],
+  "protocolChecks": [],
+  "earned": 264,
+  "rankRows": 990,
+  "rankFusionRows": 326,
+  "directNext": 539,
+  "coverageRows": 30,
+  "coverageTargets": 36,
+  "quickCoverageRows": 293,
+  "quickCoverageTargets": 355,
+  "limits": 330,
+  "quickRows": 13212,
+  "beyondLimitRecipes": 4500,
+  "matchedRecipes": 6621,
+  "widths": [],
+  "screenshots": [
+    "1440-path5-51-55.png",
+    "1440-path5-rb55.png"
+  ],
+  "downloads": [],
+  "errors": [],
+  "ingredientFilters": 330,
+  "filteredRows": 4726,
+  "launch": {
+    "timezone": "Asia/Tokyo",
+    "observed": [
+      "2026-12-26T20:59:59.999Z",
+      "2026-12-26T21:00:00.000Z"
+    ],
+    "after24HourEvent": "2026-12-27T23:00:00.000Z"
+  },
+  "passed": false,
+  "failure": "page.waitForFunction: Timeout 120000ms exceeded.\n    at capture (C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\rebirth-55-2026-12-26\\qa\\check-rebirth.cjs:217:14)\n    at demo (C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\rebirth-55-2026-12-26\\qa\\check-rebirth.cjs:480:9)\n    at async C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\rebirth-55-2026-12-26\\qa\\check-rebirth.cjs:540:36"
+}

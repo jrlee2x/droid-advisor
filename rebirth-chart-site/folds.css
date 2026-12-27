@@ -1,0 +1,77 @@
+/* Keep the reference and rarity sections consistent with the Rebirth chart. */
+.fold-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.fold-tools button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #28536f;
+  border-radius: 8px;
+  background: #0c243a;
+  color: var(--cyan);
+  font: 700 .81rem Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+.fold-tools button:hover:enabled { border-color: var(--cyan); background: #103450; }
+.fold-tools button:disabled { background: transparent; border-color: var(--line); color: #8aa0b5; cursor: default; }
+:is(details.reference, details.fusion-group) { margin: 0 0 8px; scroll-margin-top: 6px; }
+:is(details.reference, details.fusion-group) > summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 52px;
+  padding: 8px 18px 8px 16px;
+  border-radius: 11px;
+  border: 1px solid #254561;
+  color: var(--white);
+  background: #0a1b2d;
+  list-style: none;
+  cursor: pointer;
+}
+:is(details.reference, details.fusion-group) > summary::-webkit-details-marker { display: none; }
+:is(details.reference, details.fusion-group) > summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border: solid var(--cyan);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+:is(details.reference, details.fusion-group)[open] > summary {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: #10314d;
+  border-color: #3184a6;
+  margin-bottom: 10px;
+  box-shadow: 0 5px 12px #050f1e66;
+}
+:is(details.reference, details.fusion-group)[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+:is(details.reference, details.fusion-group) > summary:is(:hover, :focus-visible) { background: #123552; border-color: var(--cyan); }
+details.reference > summary h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex: 1;
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.3;
+  letter-spacing: 0;
+  text-transform: none;
+}
+details.reference > summary h2 span { color: #b4cbe1; font-size: .83rem; text-align: right; font-weight: 500; }
+details.reference :is(button,input,select,a), .fusion-group button { scroll-margin-top: 70px; }
+summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+@media (max-width: 600px) {
+  :is(details.reference, details.fusion-group) > summary { padding-inline: 12px 15px; gap: 12px; }
+  details.reference > summary h2 { font-size: .94rem; }
+  details.reference > summary h2 span { font-size: .75rem; }
+  .fold-tools { gap: 6px; }
+  .fold-tools button { padding-inline: 9px; font-size: .77rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

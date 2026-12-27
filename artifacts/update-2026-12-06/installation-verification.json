@@ -1,0 +1,15 @@
+﻿{
+    "Version":  "1.5.0",
+    "RegistryVersion":  "1.5.0",
+    "InstallerExit":  0,
+    "HealthExit":  0,
+    "ExeMatchesPackage":  true,
+    "PreservedFiles":  [
+                           "config.json",
+                           "inventory.json"
+                       ],
+    "ProcessId":  36112,
+    "Responding":  true,
+    "Backup":  "C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\update-2026-12-06\\install-20261206-155943",
+    "LiveScreenAccess":  false
+}

@@ -139,4 +139,11 @@ def test_every_revised_path_six_requirement_and_last_use_matches_reviewed_refere
     for name in {slot['droid'] for slots in reference.values() for slot in slots}:
         last = max(int(rank) for rank, slots in reference.items() if any(s['droid'] == name for s in slots))
         assert not advise(6, last - 1, name).safe_to_sell
-        assert advise(6, 50, name).safe_to_sell
+        assert advise(6, 55, name).safe_to_sell
+
+
+def test_path_six_keeps_r5_for_lug_g_across_the_old_cap():
+    advice = advise(6, 50, "R5")
+    assert not advice.safe_to_sell
+    assert advice.fusion_for == "LUG-G" and advice.next_needed == 51
+    assert advise(6, 51, "R5").safe_to_sell

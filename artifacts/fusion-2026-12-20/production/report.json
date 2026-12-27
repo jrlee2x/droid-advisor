@@ -1,0 +1,17 @@
+{
+  "widths": [
+    1440,
+    390
+  ],
+  "errors": [],
+  "scope": "production",
+  "outputs": 28,
+  "ingredients": 38,
+  "recipePortraits": 112,
+  "verifiedValuesPerPeriod": 168,
+  "periods": [
+    "second",
+    "hour"
+  ],
+  "activeChecks": 264
+}

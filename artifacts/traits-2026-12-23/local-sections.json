@@ -1,0 +1,65 @@
+{
+  "base": "http://127.0.0.1:8765/",
+  "devices": [
+    {
+      "width": 1440,
+      "hashOpens": 8,
+      "quickRows": 214,
+      "quickFilters": 5,
+      "step": "passed",
+      "collapsedHeight": 292,
+      "sticky": true,
+      "expandedHeight": 8549,
+      "allCards": 300
+    },
+    {
+      "width": 390,
+      "hashOpens": 8,
+      "quickRows": 214,
+      "quickFilters": 5,
+      "step": "passed",
+      "collapsedHeight": 292,
+      "sticky": true,
+      "expandedHeight": 19499,
+      "allCards": 300
+    }
+  ],
+  "widths": [
+    1440,
+    1024,
+    1280,
+    1600,
+    1920,
+    390,
+    320,
+    360,
+    430,
+    600,
+    768
+  ],
+  "screenshots": [
+    "1440-collapsed.png",
+    "1440-nested-recipe.png",
+    "1440-quick.png",
+    "390-collapsed.png",
+    "390-nested-recipe.png",
+    "390-quick-tiers.png",
+    "390-quick.png"
+  ],
+  "downloads": [
+    {
+      "name": "1440-rebirth-ingredients-path-5-rb38.png",
+      "bytes": 402005,
+      "width": 3504,
+      "height": 852
+    },
+    {
+      "name": "390-rebirth-ingredients-path-5-rb38.png",
+      "bytes": 402005,
+      "width": 3504,
+      "height": 852
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

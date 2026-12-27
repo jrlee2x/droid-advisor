@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from collections import Counter
 
+from .qualities import ACTIVE_KYBER
+
 
 FUSION_RECIPES = ({'ingredients': ('KX', 'IG', 'RIC'), 'output': 'RIV-3T', 'rarity': 'MYTHIC', 'role': 'WORKER'},
  {'ingredients': ('LOADLIFTER', 'ID10', 'R5'), 'output': 'LUG-G', 'rarity': 'MYTHIC', 'role': 'WORKER'},
@@ -66,7 +68,7 @@ def recipe_fusion_variant(finishes: tuple[str, str, str]) -> str | None:
         return None
     normalized = tuple(
         "DEFAULT" if value.upper() in {"BASE", "BASIC"} else
-        "KYBER" if value.upper() in {"KYBER_GREEN", "KYBER_BLUE", "KYBER_PURPLE", "KYBER_YELLOW"} else value.upper()
+        "KYBER" if value.upper() in ACTIVE_KYBER else value.upper()
         for value in finishes
     )
     if any(value not in FUSION_VARIANTS for value in normalized):

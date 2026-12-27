@@ -9,13 +9,14 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from .cycles import CYCLES, MAX_REBIRTH
-from .engine import rebirth_uses
-from .qualities import quality_table
+from .engine import coverage_uses, fusion_uses, rebirth_uses
+from .qualities import ACTIVE_KYBER, quality_table
 from .rebirth_metadata import CREDIT_COSTS, REGULAR_REBIRTH_NOVA, SUPER_REBIRTH_REWARDS, rarity_for
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "assets" / "rebirth_tiles"
 WIDTH = 430
+REWARD_CARD_HEIGHT = 219
 
 QUALITY_COLORS = {
     "BASE": "#aeb7c0",
@@ -33,6 +34,7 @@ QUALITY_COLORS = {
     "KYBER_BLUE": "#55baff",
     "KYBER_PURPLE": "#bf7bff",
     "KYBER_YELLOW": "#ffe16b",
+    "KYBER_RED": "#ff838a",
     "SCOURGE": "#dc78ff",
 }
 RARITY_COLORS = {
@@ -58,10 +60,24 @@ FONT_SMALL = font("arialbd.ttf", 8)
 FONT_COST = font("arialbd.ttf", 15)
 FONT_BADGE = font("arialbd.ttf", 9)
 FONT_REWARD = font("arialbd.ttf", 17)
+FUSION_AMBER = "#ffc361"
+COVERAGE_MINT = "#72e7ce"
+
+
+def short_finish(quality: str) -> str:
+    if quality in ACTIVE_KYBER:
+        suffix = "" if quality == ACTIVE_KYBER[-1] else "+"
+        return quality.removeprefix("KYBER_").title() + suffix
+    return quality.title()
 
 
 def next_use(cycle: int, rank: int, droid: str) -> int | None:
     return min((rb for rb, _, _ in rebirth_uses(cycle, droid) if rb > rank), default=None)
+
+
+def next_rebirth(cycle: int, rank: int, droid: str) -> int | None:
+    """The next rank naming this exact droid, excluding optional substitutions."""
+    return next((rb for rb, _, _ in rebirth_uses(cycle, droid, False) if rb > rank), None)
 
 
 def stellar_icon(size: int, seed: int) -> Image.Image:
@@ -137,7 +153,7 @@ def quality_icon(
 
 def render_card(cycle: int, rank: int) -> Image.Image:
     rewards = SUPER_REBIRTH_REWARDS.get(rank)
-    height = 219 if rewards else 125
+    height = REWARD_CARD_HEIGHT if rewards else 125
     image = Image.new("RGB", (WIDTH, height), "#07111f")
     draw = ImageDraw.Draw(image)
     # Seeded randomness makes the decorative star field reproducible.
@@ -159,7 +175,7 @@ def render_card(cycle: int, rank: int) -> Image.Image:
     draw.text(((100 - (cost_box[2] - cost_box[0])) / 2, 95), cost, font=FONT_COST, fill="white")
 
     qualities = quality_table()[str(cycle)][str(rank)]
-    for slot, (droid, quality) in enumerate(zip(CYCLES[cycle][rank - 1], qualities)):
+    for slot, (droid, quality) in enumerate(zip(CYCLES[cycle][rank - 1], qualities, strict=True)):
         top = 9 + slot * 37
         draw.rounded_rectangle((99, top, 350, top + 33), radius=16, fill="#020407", outline=accent, width=3)
         quality_icon(
@@ -170,17 +186,49 @@ def render_card(cycle: int, rank: int) -> Image.Image:
             cycle * 10000 + rank * 10 + slot,
         )
         draw.text((136, top + 2), droid, font=FONT_NAME, fill="white")
-        draw.text((136, top + 17), quality, font=FONT_SMALL, fill=QUALITY_COLORS[quality])
+        finish = f"KYBER {short_finish(quality).upper()}" if quality in ACTIVE_KYBER else quality
+        draw.text((136, top + 17), finish, font=FONT_SMALL, fill=QUALITY_COLORS[quality])
         rarity = rarity_for(droid)
-        quality_width = draw.textlength(quality, font=FONT_SMALL)
+        quality_width = draw.textlength(finish, font=FONT_SMALL)
         draw.text((141 + quality_width, top + 17), rarity, font=FONT_SMALL, fill=RARITY_COLORS[rarity])
 
-        draw.rounded_rectangle((354, top, 427, top + 33), radius=16, fill="#020407", outline=accent, width=3)
-        future = next_use(cycle, rank, droid)
-        label = "SELL" if future is None else f"RB{future}"
-        label_box = draw.textbbox((0, 0), label, font=FONT_BADGE)
-        label_x = 390 - (label_box[2] - label_box[0]) / 2
-        draw.text((label_x, top + 11), label, font=FONT_BADGE, fill="white")
+        direct = next_rebirth(cycle, rank, droid)
+        recipes = [use for use in fusion_uses(cycle, droid) if use.rank > rank]
+        coverage = [use for use in coverage_uses(cycle, droid) if use.rank > rank]
+        draw.rounded_rectangle((354, top, 427, top + 33), radius=13,
+                               fill="#392810" if recipes else "#09342f" if coverage else "#020407",
+                               outline=accent, width=3)
+        if recipes:
+            title = f"RB{direct}" if direct else "FUSION"
+            ranks = list(dict.fromkeys(use.rank for use in recipes))
+            detail = ", ".join(f"RB{rb}" for rb in ranks)
+            if direct:
+                detail = "FUSE " + (detail if len(ranks) == 1 else ", ".join(map(str, ranks)))
+            if FONT_BADGE.getlength(detail) > 60:
+                detail = f"F{ranks[0]} + more"
+            draw.text((391, top + 11), title, anchor="mm", font=FONT_BADGE, fill="white")
+            draw.text((391, top + 22), detail, anchor="mm", font=FONT_BADGE, fill=FUSION_AMBER)
+        elif coverage and not direct:
+            draw.text((391, top + 11), "OPTIONAL", anchor="mm", font=FONT_BADGE, fill="white")
+            draw.text((391, top + 22), "SUBSTITUTE", anchor="mm", font=FONT_BADGE, fill=COVERAGE_MINT)
+            if len(coverage) == 1:
+                use = coverage[0]
+                prefix = "Kyber " if use.quality.startswith("KYBER_") else ""
+                lines = [f"RB{use.rank} · {use.name}", prefix + short_finish(use.quality)]
+            else:
+                lines = [f"RB{use.rank} · {use.name} · {short_finish(use.quality)}" for use in coverage]
+            # A fusion can cover all three ingredients later on the same path
+            # (RIV-3T at RB43 on Path 6). Keep all three in the same target row.
+            positions = (8, 17, 26) if len(lines) == 3 else (11, 22)
+            for index, (line, offset) in enumerate(zip(lines, positions, strict=True)):
+                left_end = (141 + quality_width + draw.textlength(rarity, font=FONT_SMALL)
+                            if index else 136 + draw.textlength(droid, font=FONT_NAME))
+                fits = len(lines) == 2 and left_end + 6 + FONT_BADGE.getlength(line) <= 338
+                draw.text((338, top + offset), line, anchor="rm",
+                          font=FONT_BADGE if fits else FONT_SMALL, fill=COVERAGE_MINT)
+        else:
+            draw.text((391, top + 17), f"RB{direct}" if direct else "SELL",
+                      anchor="mm", font=FONT_BADGE, fill="white")
 
     if rewards:
         crystals, credit_percent, xp_percent = rewards

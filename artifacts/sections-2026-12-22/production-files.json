@@ -1,0 +1,17 @@
+{
+  "index.html": {
+    "status": 200,
+    "match": true,
+    "sha256": "e345d681007ce3b39c60118c706cb219eac8247e8ba139005c4005eeb260a9b2"
+  },
+  "rebirth.css": {
+    "status": 200,
+    "match": true,
+    "sha256": "9c8730174bd4d1d56bdb726fa058d6a778d2db16773799c3c01832e38d2f0ce9"
+  },
+  "script.js": {
+    "status": 200,
+    "match": true,
+    "sha256": "bae6ce7e66500dfd7b1c48aaa8845d6069af19df3cde0dc8d0ae22f917270f34"
+  }
+}

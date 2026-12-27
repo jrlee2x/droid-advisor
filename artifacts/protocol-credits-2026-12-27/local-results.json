@@ -1,0 +1,41 @@
+{
+  "origin": "http://127.0.0.1:8927/",
+  "label": "local",
+  "widths": [
+    1440,
+    320,
+    350,
+    375,
+    390,
+    414,
+    460,
+    540,
+    600,
+    650,
+    760,
+    761,
+    800,
+    980,
+    1080,
+    1081,
+    1120,
+    1250,
+    1320,
+    1366,
+    1390,
+    1470,
+    1536,
+    1920
+  ],
+  "comparisons": {
+    "companions": 70,
+    "stations": 72
+  },
+  "folds": true,
+  "search": true,
+  "deepLinks": true,
+  "imageBytes": 875420,
+  "leaks": [],
+  "errors": [],
+  "passed": true
+}

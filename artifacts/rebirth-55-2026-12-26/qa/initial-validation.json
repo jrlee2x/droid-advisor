@@ -1,0 +1,154 @@
+{
+  "base": "http://127.0.0.1:8849/",
+  "paths": 6,
+  "cards": 330,
+  "red": 24,
+  "capRows": 13212,
+  "devices": [
+    {
+      "width": 1440,
+      "touch": false,
+      "searchRanks": [
+        "RB51",
+        "RB52",
+        "RB53",
+        "RB54",
+        "RB55"
+      ],
+      "redSearches": 3,
+      "downloads": 2,
+      "folds": true,
+      "ingredientLink": true
+    },
+    {
+      "width": 390,
+      "touch": true,
+      "searchRanks": [
+        "RB51",
+        "RB52",
+        "RB53",
+        "RB54",
+        "RB55"
+      ],
+      "redSearches": 3,
+      "downloads": 2,
+      "folds": true,
+      "ingredientLink": true
+    }
+  ],
+  "coverageTests": [],
+  "protocolChecks": [
+    {
+      "width": 1440,
+      "novaRows": 44,
+      "summaryChecks": 14,
+      "matrixChecks": [
+        {
+          "level": 0,
+          "linked": false,
+          "points": 72
+        },
+        {
+          "level": 23,
+          "linked": true,
+          "points": 72
+        }
+      ],
+      "unlocks": 6
+    },
+    {
+      "width": 390,
+      "novaRows": 44,
+      "summaryChecks": 14,
+      "matrixChecks": [
+        {
+          "level": 0,
+          "linked": false,
+          "points": 72
+        },
+        {
+          "level": 23,
+          "linked": true,
+          "points": 72
+        }
+      ],
+      "unlocks": 6
+    }
+  ],
+  "earned": 264,
+  "rankRows": 990,
+  "rankFusionRows": 326,
+  "directNext": 539,
+  "coverageRows": 30,
+  "coverageTargets": 36,
+  "quickCoverageRows": 293,
+  "quickCoverageTargets": 355,
+  "limits": 330,
+  "quickRows": 13212,
+  "beyondLimitRecipes": 4500,
+  "matchedRecipes": 6621,
+  "widths": [
+    1440,
+    900,
+    1024,
+    1280,
+    1600,
+    1920,
+    390,
+    320,
+    360,
+    375,
+    420,
+    560,
+    600,
+    768
+  ],
+  "screenshots": [
+    "1440-path5-51-55.png",
+    "1440-path5-rb55.png",
+    "1440-path5-b2-heavy.png",
+    "1440-protocol-red.png",
+    "390-path5-51-55.png",
+    "390-path5-rb55.png",
+    "390-path5-b2-heavy.png",
+    "390-protocol-red.png"
+  ],
+  "downloads": [
+    {
+      "name": "1440-rebirth-quick-list-path-5-rb54.png",
+      "bytes": 1101856,
+      "width": 3504,
+      "height": 2154
+    },
+    {
+      "name": "1440-rebirth-ingredients-path-5-rb55.png",
+      "bytes": 599100,
+      "width": 3504,
+      "height": 1137
+    },
+    {
+      "name": "390-rebirth-quick-list-path-5-rb54.png",
+      "bytes": 1101856,
+      "width": 3504,
+      "height": 2154
+    },
+    {
+      "name": "390-rebirth-ingredients-path-5-rb55.png",
+      "bytes": 599100,
+      "width": 3504,
+      "height": 1137
+    }
+  ],
+  "errors": [],
+  "ingredientFilters": 330,
+  "filteredRows": 4726,
+  "launch": {
+    "timezone": "Asia/Tokyo",
+    "observed": [
+      "2026-12-26T20:59:59.999Z",
+      "2026-12-26T21:00:00.000Z"
+    ],
+    "after24HourEvent": "2026-12-27T23:00:00.000Z"
+  },
+  "passed": true
+}

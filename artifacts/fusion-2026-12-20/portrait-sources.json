@@ -1,0 +1,728 @@
+[
+  {
+    "name": "RIV-3T",
+    "file": "riv-3t.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/RIV-3T_DEFAULT.png",
+    "size": 181286,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "bd369e899eea960ffc14f6fd7e8e86268a0ff375642c5a882f9aec42e28fb75a"
+  },
+  {
+    "name": "LUG-G",
+    "file": "lug-g.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/LUG-G_DEFAULT.png",
+    "size": 164447,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c52c915963e6ec30fe521631a95dbe6c66331cec1fa3d83e09cae0b726389aaa"
+  },
+  {
+    "name": "X-ONK",
+    "file": "x-onk.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/X-ONK_DEFAULT.png",
+    "size": 99843,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "3cd15e61d2fc4c12bbcf829bf39c635683b6ec0c81702d0eb5aa92de27676fd0"
+  },
+  {
+    "name": "SRV-O",
+    "file": "srv-o.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/SRV-O_DEFAULT.png",
+    "size": 151580,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "08cd4b8d1398f081a56b040164f1f68c5523ddbff207c833a391734b5f11d7e4"
+  },
+  {
+    "name": "AXI-POD",
+    "file": "axi-pod.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/AXI-POD_DEFAULT.png",
+    "size": 107987,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "4261fda03fab2a4410def35f571324d6fa2c3f68e1cd5494e6a9b3d79df2c231"
+  },
+  {
+    "name": "LOW-MO",
+    "file": "low-mo.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/LOW-MO_DEFAULT.png",
+    "size": 85326,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6e743a3cdd01cd0a4ccb3b75dc0524d1599254fbcf289a05e8249db4490e039f"
+  },
+  {
+    "name": "RO-TOR",
+    "file": "ro-tor.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/RO-TOR_DEFAULT.png",
+    "size": 137119,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "394408c55473be9e1771b4464acf756d4ec6d3fc6dee79f8d8dc19a5604084ed"
+  },
+  {
+    "name": "FUS-3",
+    "file": "fus-3.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/FUS-3_DEFAULT.png",
+    "size": 123608,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "bbfc8a54efb59b53b29d8b51ba2c4fb3ea99a0e343dce89bdfef7218fe1a107a"
+  },
+  {
+    "name": "ORB-XL",
+    "file": "orb-xl.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ORB-XL_DEFAULT.png",
+    "size": 152029,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "9e69f414ab615f081b646659ccb9d3e5d59902cb901dcaf1f36d982c58b9ce43"
+  },
+  {
+    "name": "QIK-BIT",
+    "file": "qik-bit.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/QIK-BIT_DEFAULT.png",
+    "size": 108581,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "39615120e80fe08b0c1d6f6bd6898cf6680fdf50fdb98093f2351ebfc845940a"
+  },
+  {
+    "name": "N-UL",
+    "file": "n-ul.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/N-UL_DEFAULT.png",
+    "size": 129066,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "5fc66b757fb4c177bc2bf3f13ea241f1eb2fef00418d9b47ac058bc4baa6dfa8"
+  },
+  {
+    "name": "SCRP-R",
+    "file": "scrp-r.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/SCRP-R_DEFAULT.png",
+    "size": 81996,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "f8862c5e4e11ed0bac7dddba797011e3acd90a188184c4c7e37171959bf72a76"
+  },
+  {
+    "name": "ARM-CORE",
+    "file": "arm-core.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ARM-CORE_DEFAULT.png",
+    "size": 141130,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6db08571486fd792239d89afbb77075bc7302a517b70a861ffb11897f7f76e4a"
+  },
+  {
+    "name": "OPT-AR",
+    "file": "opt-ar.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/OPT-AR_DEFAULT.png",
+    "size": 164676,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "3f4cf1e5b501f1af3dd84ee8a2f9b3b4397fe1f7b405eaacc2f0b5c4b57f12ba"
+  },
+  {
+    "name": "WHL-EX",
+    "file": "whl-ex.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/WHL-EX_DEFAULT.png",
+    "size": 96919,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c40e257fe7e529bc70101aa2f8157ffea6bc9e0c34c4b0748a3dfa829d5ab992"
+  },
+  {
+    "name": "BTL-R",
+    "file": "btl-r.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/BTL-R_DEFAULT.png",
+    "size": 137866,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "d6e9096ee2bf3a68c38d4ecb155b6ce353b21220e898605e4dd265b7037740b1"
+  },
+  {
+    "name": "ZRO-TEC",
+    "file": "zro-tec.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ZRO-TEC_DEFAULT.png",
+    "size": 95370,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "e3b9df6f98d2a32db406498cafe1e8557dae17509dfabd6407a7f9074fe5322b"
+  },
+  {
+    "name": "AX-L",
+    "file": "ax-l.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/AX-L_DEFAULT.png",
+    "size": 146797,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "46200c894f36e9f83d9ef17478964097cf4eaab9aa9273a3820623632a9365da"
+  },
+  {
+    "name": "BI-BIT",
+    "file": "bi-bit.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/BI-BIT_DEFAULT.png",
+    "size": 115010,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "ddde2052174d3db0931ff513880a8ef80ffd0fee3c7e2fe936a4ec97f67ce8a5"
+  },
+  {
+    "name": "HV-EE",
+    "file": "hv-ee.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/HV-EE_DEFAULT.png",
+    "size": 69849,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "e1737df06c1c28756f0bde6ea590afdb71236f93ab8d2fe31313fd19b02776d5"
+  },
+  {
+    "name": "MO-TRO",
+    "file": "mo-tro.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/MO-TRO_DEFAULT.png",
+    "size": 145173,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "0c6db3efa4e17e4099e1c53c4b6047b935c09ac7c53f94b82f31b8c7f7b940b3"
+  },
+  {
+    "name": "KL-NK",
+    "file": "kl-nk.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/KL-NK_DEFAULT.png",
+    "size": 106179,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "37848c45e859cef2fa010dd186d323d15eae325a5e26f3758ec8e9d30175f8f2"
+  },
+  {
+    "name": "SKM-MR",
+    "file": "skm-mr.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/SKM-MR_DEFAULT.png",
+    "size": 110506,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "f03464d38a6191d2fde1e250c49aff7e3d874f2e34805c4116ce24a40cdac984"
+  },
+  {
+    "name": "TOR-Q",
+    "file": "tor-q.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/TOR-Q_DEFAULT.png",
+    "size": 200091,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "2b2aa63c057775032a550f85b0b65f88440a29418c52dec71beadcb36781ed53"
+  },
+  {
+    "name": "STRD-3",
+    "file": "strd-3.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/STRD-3_DEFAULT.png",
+    "size": 86830,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "e5cbe64c4b6ff36b53f06db2d578396169e4b00ca8719eda451530f2fb5f0e53"
+  },
+  {
+    "name": "LFT-3R",
+    "file": "lft-3r.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/LFT-3R_DEFAULT.png",
+    "size": 139762,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "e8bb5b48bd0cd4952caa734f630091ef3efa6fc5e5eec65ca7e675aae0b00383"
+  },
+  {
+    "name": "ION PROBE",
+    "file": "ion-probe.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/ION_PROBE_DEFAULT.png",
+    "size": 100707,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6228d4d6ed3075a46e71d862aaae1003678887540846a46472abb6ba710f3dd8"
+  },
+  {
+    "name": "QUAD SENTRY",
+    "file": "quad-sentry.png",
+    "source": "https://droidarchives.co.uk/assets/droids/fusion-2026-11/QUAD_SENTRY_DEFAULT.png",
+    "size": 80306,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "9b99e0593ae0efd04cd87d451a7b5eae8762fee60978a9a9728c53c3885391d0"
+  },
+  {
+    "name": "A-LT",
+    "file": "a-lt.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/A-LT_DEFAULT.png",
+    "size": 103576,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6d79bc06be9c30916e10e13225f1eebf28819ad6fe00262859c0213338c87752"
+  },
+  {
+    "name": "ID10",
+    "file": "id10.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ID10_DEFAULT.png",
+    "size": 101868,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "823abf38eea9d9c7a05c7e09c6c6ab6a0e14c72719715516bf7973aee76625d7"
+  },
+  {
+    "name": "BB9",
+    "file": "bb9.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/BB9_DEFAULT.png",
+    "size": 131889,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "fd667d3c07da1dd39b07da10400cd3dc941b1e5d67ef7de8d009cb8b32bebde0"
+  },
+  {
+    "name": "MOUSE",
+    "file": "mouse.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/MOUSE_DEFAULT.png",
+    "size": 62613,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c66edd7216e24b4f55ad8e6f7fb53a066ff253f34dfd41b518eb51e341749a41"
+  },
+  {
+    "name": "ARG",
+    "file": "arg.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ARG_DEFAULT.png",
+    "size": 126709,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "193e05c3f1bd4b6d04255cc745ec53d4b0305d8d9483f349fc69f4b80e9d857c"
+  },
+  {
+    "name": "B1 HEAVY",
+    "file": "b1-heavy.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B1_HEAVY_DEFAULT.png",
+    "size": 128701,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "9dc36b3ab50bc6bd546d3981891d49765bf11eaf87493fe32066077004be6332"
+  },
+  {
+    "name": "GONK",
+    "file": "gonk.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/GONK_DEFAULT.png",
+    "size": 80900,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "80e007ad8441aefb7665565b2fb456f21ec870a262c5bbf3407ff962b0b26e66"
+  },
+  {
+    "name": "GROUNDMECH",
+    "file": "groundmech.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/GROUNDMECH_DEFAULT.png",
+    "size": 94149,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "51029804b711eda2a1a6ffc85b8aa18eec6cc4d623e5a8605d6245988575e1bc"
+  },
+  {
+    "name": "IG",
+    "file": "ig.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/IG_DEFAULT.png",
+    "size": 182636,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "8d4c79a0bab14d8a284479bbec5807f720d67594d895357ba29738895d01939a"
+  },
+  {
+    "name": "KX",
+    "file": "kx.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/KX_DEFAULT.png",
+    "size": 120094,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "d5a6cf600c83382c85384364821f998b86b3f456fb82957677609a383f501711"
+  },
+  {
+    "name": "R5",
+    "file": "r5.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R5_DEFAULT.png",
+    "size": 128947,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "e4f7ef01f331c8bb94f7c5f68464c52df53e0602b87894d5c9a18641b25dde13"
+  },
+  {
+    "name": "R9",
+    "file": "r9.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R9_DEFAULT.png",
+    "size": 133045,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6732c09b62afdc8baa32086bdc8b1645d827a057152d927cc842887132633cf9"
+  },
+  {
+    "name": "RIC",
+    "file": "ric.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/RIC_DEFAULT.png",
+    "size": 135737,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "6a95d80f0cf7770e7c18a355724bc9b85ada8426449aab65095f97b89722922f"
+  },
+  {
+    "name": "B-U4D",
+    "file": "b-u4d.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B-U4D_DEFAULT.png",
+    "size": 134571,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "3744a06fbc128579dffbda6baf16394ffe70755ec1e18815ceea45be82878662"
+  },
+  {
+    "name": "B1 BATTLE",
+    "file": "b1-battle.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B1_BATTLE_DEFAULT.png",
+    "size": 122536,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "a059804543fd4c83e99171127f3153670941f32e7275f3b26bd6e8920ac31fd5"
+  },
+  {
+    "name": "B2-RP",
+    "file": "b2-rp.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B2-RP_DEFAULT.png",
+    "size": 154509,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "4877bbcdadff10f2f2970b80053680b93197ba867785c9e82f3f9e0668dfa901"
+  },
+  {
+    "name": "BDX EXPLORER",
+    "file": "bdx-explorer.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/BDX_EXPLORER_DEFAULT.png",
+    "size": 78385,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "904fc19e278441f286de98005cfa0064f9dbb675ed0b45268b12d7450c44c90e"
+  },
+  {
+    "name": "GUNRUNNER",
+    "file": "gunrunner.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/GUNRUNNER_DEFAULT.png",
+    "size": 132053,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "f38bde888eadba694dc673848dcab67e767230e0d0e34460670acad50cddbc47"
+  },
+  {
+    "name": "IMPERIAL PROBE",
+    "file": "imperial-probe.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/IMPERIAL_PROBE_DEFAULT.png",
+    "size": 120260,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "3620cf6f29d73d16246fef24b688b3083b8eef8a43812704f55b48b109c0a8d7"
+  },
+  {
+    "name": "KT",
+    "file": "kt.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/KT_DEFAULT.png",
+    "size": 117262,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c7aa104c3a55bff38f2f1879647dffc3c9d7ea7d91d86e92e3918c25f7f48b30"
+  },
+  {
+    "name": "LOADLIFTER",
+    "file": "loadlifter.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/LOADLIFTER_DEFAULT.png",
+    "size": 179136,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "2459a9b1ef5b063773948fe8d98f781f24f15620b189d277ba725d3ca35ce7c7"
+  },
+  {
+    "name": "MPH",
+    "file": "mph.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/MPH_DEFAULT.png",
+    "size": 92815,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "082809fa8571a9d0522884cbf53884b093576fbaef422a2ebada995a13d70c56"
+  },
+  {
+    "name": "PZ",
+    "file": "pz.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/PZ_DEFAULT.png",
+    "size": 132510,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "21629bc1565b8ad05adc118b5b87f67d79e1a56f6d6e309685cb8e8c19bfa4fd"
+  },
+  {
+    "name": "R2",
+    "file": "r2.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R2_DEFAULT.png",
+    "size": 123213,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "4e7f39f8979f647ef2a750e9217a9bfc3b3b2cd1f262bbdd88868b74d9b6bdcc"
+  },
+  {
+    "name": "R7",
+    "file": "r7.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R7_DEFAULT.png",
+    "size": 170272,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "9563bcc9d6252883553ea03d74049d8fb4bbb1ea3adf8b9c5fc417d6aada94bd"
+  },
+  {
+    "name": "SENATE HOVERCAM",
+    "file": "senate-hovercam.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/SENATE_HOVERCAM_DEFAULT.png",
+    "size": 85375,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "415aeca9efc611098732f6853b8c62d283a388852a5c9e9dc6e16b7bd94b4701"
+  },
+  {
+    "name": "2BB",
+    "file": "2bb.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/2BB_DEFAULT.png",
+    "size": 144738,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "99a734a80f151853a965ab8f889d7f4299c2a07bbf3a4f475829052f7406cd59"
+  },
+  {
+    "name": "B2 HEAVY",
+    "file": "b2-heavy.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B2_HEAVY_DEFAULT.png",
+    "size": 173760,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "2e35fa00dc229414d268d57e874f2952ee40d108daa2acfe765a578485127b4d"
+  },
+  {
+    "name": "B2 SUPER",
+    "file": "b2-super.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/B2_SUPER_DEFAULT.png",
+    "size": 181095,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "43235bf10b6c4a18c14f042e8763b69c1fdec1300939ca28d6011b874bc64915"
+  },
+  {
+    "name": "BB",
+    "file": "bb.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/BB_DEFAULT.png",
+    "size": 135473,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "ef66095360c6149871b5763345c64c0617b542386684508184fabc9268dc472c"
+  },
+  {
+    "name": "CB",
+    "file": "cb.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/CB_DEFAULT.png",
+    "size": 116413,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c18ce87b3a0076fae50747fbc61f1164a4f68ac1f89fea41ccb44ae5c50d5359"
+  },
+  {
+    "name": "ECG",
+    "file": "ecg.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/ECG_DEFAULT.png",
+    "size": 131144,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "05f61044a02b7e690860c5807395c30b1d0e534bdfa8baa55a4818d14370fd82"
+  },
+  {
+    "name": "EGL",
+    "file": "egl.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/EGL_DEFAULT.png",
+    "size": 105238,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "4f32254fc539e1e369601067401293369000f2d2e745ffd167b8141aa0bdfa4c"
+  },
+  {
+    "name": "JO9-4MN",
+    "file": "jo9-4mn.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/JO9-4MN_DEFAULT.png",
+    "size": 151113,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "beaf0e688fdb58e09ebb9a5f372f06b1dda74c22227f5ef04c76bd50435d4d67"
+  },
+  {
+    "name": "PIT",
+    "file": "pit.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/PIT_DEFAULT.png",
+    "size": 86919,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "cab283bf035a39bce38428b45e0e4754969fbb30fc8bfd47b5cf6a94da945784"
+  },
+  {
+    "name": "R6",
+    "file": "r6.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/R6_DEFAULT.png",
+    "size": 130983,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "87aca115791f2cdef281448d89ad72a2ec07b971def80894f32e5a65dc021f44"
+  },
+  {
+    "name": "RIC-1200",
+    "file": "ric-1200.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/RIC-1200_DEFAULT.png",
+    "size": 144957,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "c3db8afe5e822726139bdf5642dfffdc265f8cf9a7a8ad4eb8b254ded3b66000"
+  },
+  {
+    "name": "SNOW MOUSE",
+    "file": "snow-mouse.png",
+    "source": "https://droidarchives.co.uk/assets/droids/rendered-v3/SNOW_MOUSE_DEFAULT.png",
+    "size": 110913,
+    "dimensions": [
+      512,
+      512
+    ],
+    "hash": "29779f0e2a024f1129c92e627dbf174084f4f10d6c35e7a7f78ce639e78a936a"
+  }
+]

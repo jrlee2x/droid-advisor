@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "widths": [
+    320,
+    375,
+    390,
+    640,
+    768,
+    1024,
+    1080,
+    1280,
+    1440
+  ],
+  "clips": [
+    {
+      "name": "Droid-Advisor-Update.png",
+      "digest": "1c724fbd85e9ed63c891ebdb09d49b757d684191e2dfe2d9722908e5979b2fdf"
+    },
+    {
+      "name": "01-Rebirth-RB53-55.png",
+      "digest": "0366b3ebf663542b62fd9c8502ebfaa22da492a2604266a6d43ddd87d2382ca3"
+    },
+    {
+      "name": "02-Scourgedex.png",
+      "digest": "d94bb5cf254fc2dd8e5400ec106fae900d0103ea41e9e5e9ae3b62da39041c30"
+    },
+    {
+      "name": "03-Protocol-Stations.png",
+      "digest": "154715df5af2dee0966228f1139db5edcbc43c2ceb07e1609cdc3e30be9b8c21"
+    },
+    {
+      "name": "04-Iconic-Traits.png",
+      "digest": "2aae7b3d2af1db186025e7d31f33b3d369ee7dd329ac0cc8449cc2f0c1cbc3cb"
+    },
+    {
+      "name": "05-Fusion-Recipes.png",
+      "digest": "c3cfa789130289f2471d406ea47bcc5d6ade55a5e237929b949c83b98b4ee114"
+    },
+    {
+      "name": "06-Blueprints.png",
+      "digest": "d9aabe95e94e522dcb095728c0d97bba5454b1d8e938afd66c6f79aa8ba73f9d"
+    }
+  ],
+  "links": [
+    "https://droid-advisor-rebirth-chart.vercel.app/?path=all&search=RB51-55",
+    "https://droid-advisor-rebirth-chart.vercel.app/#quick-lists",
+    "https://droid-advisor-rebirth-chart.vercel.app/scourge",
+    "https://droid-advisor-rebirth-chart.vercel.app/#protocol-stations",
+    "https://droid-advisor-rebirth-chart.vercel.app/#iconic-traits",
+    "https://droid-advisor-rebirth-chart.vercel.app/fusion",
+    "https://droid-advisor-rebirth-chart.vercel.app/fusion#fusion-impact",
+    "https://droid-advisor-rebirth-chart.vercel.app/droids"
+  ],
+  "count": 1745,
+  "passed": true
+}

@@ -1,0 +1,15 @@
+# 🤖 Droid Advisor | Protocol credit multipliers
+
+That **2,800%** on a Red Kyber **KL-NK** is its companion perk. Here’s what happens in each slot.
+
+🟢 **Companion • Overall multiplier**
+Each 100% adds 1×. That’s **+28×**, so a 100× multiplier becomes **128×**. The Overclocked trait doubles that droid’s bonus to +56×.
+
+🟡 **Credits slot • One bay**
+The same KL-NK gives that bay **×3.25**. A bay earning 100K/s goes up to **325K/s**.
+
+> **Iconic tip** • Station a Yellow or Red Kyber KL-NK in a credits slot to boost C-3PO and Scourge Prime from **×3.00 to ×3.70** in other bays’ credits slots.
+
+📊 **[Open the full multiplier chart](<https://droid-advisor-rebirth-chart.vercel.app/#credit-multipliers>)** • [Crafting speed and station unlocks](<https://droid-advisor-rebirth-chart.vercel.app/#protocol-stations>)
+
+We’ve marked the Scourge and inactive Kyber companion perks where guides disagree. If you have one, a screenshot of its perk would help us check the numbers.

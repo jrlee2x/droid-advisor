@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 from collections import Counter
-from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -36,7 +35,7 @@ ACCENTS = {
     "Blue": QUALITY_COLORS["KYBER_BLUE"],
     "Purple": QUALITY_COLORS["KYBER_PURPLE"],
     "Yellow": QUALITY_COLORS["KYBER_YELLOW"],
-    "Red": "#ff757f",
+    "Red": QUALITY_COLORS["KYBER_RED"],
 }
 
 TITLE = font("ariblk.ttf", 72)
@@ -154,11 +153,6 @@ def _shopping_list(image, draw, payload, data, bottom):
         draw.text((right - 19, center), f"×{item['quantity']}", font=NAME, fill=ORANGE, anchor="rm")
 
 
-def _projection_note(data):
-    release = date.fromisoformat(data["projected"]["Red"])
-    return f"* Red Kyber is projected for {release:%b %d, %Y}."
-
-
 def render_chart(payload: dict[str, object]) -> Image.Image:
     data = json.loads((ASSETS / "fusion-kyber.json").read_text(encoding="utf-8"))
     image = starfield((WIDTH, HEIGHT), 240826)
@@ -173,7 +167,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
               font=INGREDIENT, fill=INK_SOFT, anchor="lm")
     draw.text((WIDTH - MARGIN, 61), f"{totals['recipes']} RECIPES   /   {totals['unique_droids']} INGREDIENTS",
               font=HEAD, fill=CYAN, anchor="rm")
-    draw.text((WIDTH - MARGIN, 111), _projection_note(data), font=INGREDIENT, fill=ACCENTS["Red"], anchor="rm")
+    draw.text((WIDTH - MARGIN, 111), "Red Kyber meets every color minimum.", font=INGREDIENT, fill=ACCENTS["Red"], anchor="rm")
     draw.line((MARGIN, 160, WIDTH - MARGIN, 160), fill=ORANGE, width=4)
 
     y = TOP
@@ -185,8 +179,6 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
         draw.text((MARGIN + 24, y + 35), rarity, font=HEAD, fill=INK, anchor="lm")
         draw.text((MARGIN + 342, y + 35), "INGREDIENTS", font=LABEL, fill=INK_SOFT, anchor="lm")
         for left, right, label, accent, multiplier in _columns(data):
-            if label in data["projected"]:
-                label += "*"
             draw.text((right, y + 22), label.upper(), font=LABEL, fill=accent, anchor="rm")
             detail = f"Kyber  {multiplier}×" if multiplier else "Raw" if label == "Scourge" else "Base"
             draw.text((right, y + 49), detail, font=META, fill=INK_SOFT, anchor="rm")
@@ -209,7 +201,7 @@ def render_chart(payload: dict[str, object]) -> Image.Image:
               font=LABEL, fill=INK_SOFT, anchor="lm")
     draw.text((WIDTH - MARGIN, bottom + 55), "droid-advisor-rebirth-chart.vercel.app/fusion",
               font=LABEL, fill=CYAN, anchor="rm")
-    draw.text((WIDTH - MARGIN, bottom + 97), "Droid Tycoon 1.43   /   Dec 20, 2026",
+    draw.text((WIDTH - MARGIN, bottom + 97), "Droid Tycoon 1.43   /   Dec 26, 2026",
               font=LABEL, fill=MUTED, anchor="rm")
     return image
 
@@ -236,9 +228,7 @@ def _social_preview(payload):
     draw.text((44, 548), f"{recipe['output']} KYBER", font=LABEL, fill=CYAN, anchor="lm")
     draw.text((44, 585), "Credits per second", font=META, fill=MUTED, anchor="lm")
     for index, (label, accent) in enumerate(ACCENTS.items()):
-        if label in data["projected"]:
-            continue
-        x = 380 + index * 181
+        x = 310 + index * 159
         base = Decimal(str(recipe["income_per_second"]["KYBER"]))
         value = base * Decimal(str(data["multipliers"][label]))
         draw.text((x, 548), label.upper(), font=LABEL, fill=accent, anchor="mm")

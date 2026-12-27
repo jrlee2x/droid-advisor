@@ -14,7 +14,7 @@ from .aa_ui import ViewportTransform, blend_color, render_orb_badge, render_soft
 from .base_map import DESIGN_HEIGHT, DESIGN_WIDTH, SLOT_BY_ID, SLOTS, MapSlot
 from .droid_catalog import droid_metadata, income_per_second, known_droid_names
 from .inventory import InventoryLedger, InventoryUnit, UNASSIGNED
-from .qualities import INVENTORY_RARITIES
+from .qualities import INVENTORY_RARITIES, QUALITY_ORDER, variant_label
 
 
 PALETTE = {
@@ -49,6 +49,8 @@ FINISH_COLORS = {
     "KYBER_GREEN": "#63df84",
     "KYBER_BLUE": "#56bfff",
     "KYBER_PURPLE": "#b482ff",
+    "KYBER_YELLOW": "#ffe16b",
+    "KYBER_RED": "#ff838a",
     "SCOURGE": "#dc78ff",
 }
 
@@ -68,8 +70,10 @@ RARITY_COLORS = {
     "ICONIC": "#ffd36a",
 }
 
-FINISHES = ("BASE", "GOLD", "DIAMOND", "RAINBOW", "BESKAR", "GALACTIC", "STELLAR", "KYBER", "KYBER_GREEN", "KYBER_BLUE", "KYBER_PURPLE", "SCOURGE")
-DISPLAY_FINISH = {"BASE": "Default", "KYBER": "Kyber (inactive)", "KYBER_GREEN": "Kyber Green", "KYBER_BLUE": "Kyber Blue", "KYBER_PURPLE": "Kyber Purple"}
+FINISHES = tuple(QUALITY_ORDER)
+DISPLAY_FINISH = {finish: variant_label(finish) for finish in FINISHES}
+DISPLAY_FINISH.update(BASE="Default", KYBER="Kyber (inactive)")
+FINISH_BY_LABEL = {label: finish for finish, label in DISPLAY_FINISH.items()}
 
 
 def inventory_card_colors(unit: InventoryUnit) -> tuple[str, str, str]:
@@ -927,7 +931,7 @@ class InventoryMapWindow:
         dialog.grab_set()
 
         name_var = tk.StringVar(value=unit.droid if unit else "")
-        finish_var = tk.StringVar(value=unit.finish if unit else "BASE")
+        finish_var = tk.StringVar(value=DISPLAY_FINISH[unit.finish if unit else "BASE"])
         rarity_var = tk.StringVar(value=unit.rarity if unit else "")
         role_var = tk.StringVar(value=unit.role if unit else "")
         quantity_var = tk.IntVar(value=1)
@@ -936,7 +940,7 @@ class InventoryMapWindow:
         form.pack(fill="both", expand=True, padx=12, pady=12)
         fields = (
             ("Droid", name_var, known_droid_names(), False),
-            ("Finish", finish_var, FINISHES, True),
+            ("Finish", finish_var, tuple(FINISH_BY_LABEL), True),
             ("Rarity", rarity_var, ("",) + INVENTORY_RARITIES, True),
             ("Type", role_var, ("", "WORKER", "ASTRO", "BATTLE", "PROTOCOL"), True),
         )
@@ -988,7 +992,7 @@ class InventoryMapWindow:
                 role_var.set(metadata.role)
                 rarity_var.set(metadata.rarity)
                 if metadata.kind == "ICONIC":
-                    finish_var.set("BASE")
+                    finish_var.set(DISPLAY_FINISH["BASE"])
                     iconic_hint.set(f"ICONIC DROID  •  {metadata.perk}")
                 else:
                     iconic_hint.set("")
@@ -1004,7 +1008,7 @@ class InventoryMapWindow:
             if not name:
                 messagebox.showerror("Base Inventory", "Choose or enter a droid name.", parent=dialog)
                 return
-            finish = finish_var.get()
+            finish = FINISH_BY_LABEL[finish_var.get()]
             rarity = rarity_var.get()
             role = role_var.get()
             income = income_per_second(name, finish)

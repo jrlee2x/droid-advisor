@@ -1,0 +1,600 @@
+{
+  "source": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-{cycle}.json",
+  "rewardsSource": "https://droidarchives.co.uk/data/nova-shop.json",
+  "checked": "2026-12-26",
+  "cycles": {
+    "1": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "KL-NK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "KT",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "OPTI-POD",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "RIV-3T",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "ORB-WALKER",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "LO",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "LUG-G",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "AMP WALKER",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "LOADLIFTER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "X-ONK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MO-TRAK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "OPTI-STRIKE",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "AX-L",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "RIC",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "KX",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "SCRP-R",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "R6",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "AMP WALKER",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "ARM-CORE",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "SNOW MOUSE",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "GUNRUNNER",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "ORB-XL",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "DRFT-R",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MONO-WALKER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "FUS-3",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "STRIKE-ORB",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "R2",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "RIV-3T",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "PZ",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "TRI-TEK",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "KL-NK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "SEN-TRI",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "CYCLO-GRAV",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "N-UL",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "RIC",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "LEP",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "OPT-AR",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "B2 HEAVY",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TRAK-R",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "RO-TOR",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "GROUNDMECH",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "B2 SUPER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "QIK-BIT",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "LOADLIFTER",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "DRFT-R",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "LOW-MO",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "LEP",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "B2 HEAVY",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "AX-L",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TRI-TEK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MO-TRAK",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "HV-EE",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "IG",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MONO-WALKER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "STRD-3",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TRAK-R",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "B2 SUPER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "N-UL",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "PZ",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "RIC-1200",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "SRV-O",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "HAUL-R",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "CYCLENS",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "X-ONK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "STRIKE-ORB",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TRI-TEK",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "BI-BIT",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "UTIL-TEC",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "B2 HEAVY",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "MO-TRO",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MO-TRAK",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "IG",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "SKM-MR",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TDA",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "PROTO-ROLLER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "to": 51,
+        "creditsCost": 3500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "LUG-G",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "BB",
+            "variant": "KYBER_PURPLE"
+          },
+          {
+            "droidName": "AMP WALKER",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 52,
+        "creditsCost": 5800000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "AXI-POD",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "STRIKE-ORB",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MO-TRAK",
+            "variant": "KYBER_YELLOW"
+          }
+        ]
+      },
+      {
+        "to": 53,
+        "creditsCost": 9500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "SCRP-R",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "CYCLENS",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "MECHA-DROID",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 54,
+        "creditsCost": 15500000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "ORB-XL",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "TRAK-R",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "IG",
+            "variant": "KYBER_RED"
+          }
+        ]
+      },
+      {
+        "to": 55,
+        "creditsCost": 26000000000000000000,
+        "requiredDroids": [
+          {
+            "droidName": "RO-TOR",
+            "variant": "KYBER_YELLOW"
+          },
+          {
+            "droidName": "PZ",
+            "variant": "KYBER_RED"
+          },
+          {
+            "droidName": "MONO-WALKER",
+            "variant": "KYBER_RED"
+          }
+        ]
+      }
+    ]
+  },
+  "rewards": [
+    {
+      "rebirth": 51,
+      "novaCrystals": 947,
+      "regularNovaCrystals": 500,
+      "creditMultPercent": 1894,
+      "xpMultPercent": 9470
+    },
+    {
+      "rebirth": 52,
+      "novaCrystals": 991,
+      "regularNovaCrystals": 500,
+      "creditMultPercent": 1982,
+      "xpMultPercent": 9910,
+      "critAmountPercent": 30
+    },
+    {
+      "rebirth": 53,
+      "novaCrystals": 1036,
+      "regularNovaCrystals": 550,
+      "creditMultPercent": 2072,
+      "xpMultPercent": 10360,
+      "offlineSpeedPercent": 10
+    },
+    {
+      "rebirth": 54,
+      "novaCrystals": 1082,
+      "regularNovaCrystals": 550,
+      "creditMultPercent": 2164,
+      "xpMultPercent": 10820,
+      "critAmountPercent": 30
+    },
+    {
+      "rebirth": 55,
+      "novaCrystals": 1129,
+      "regularNovaCrystals": 600,
+      "creditMultPercent": 2258,
+      "xpMultPercent": 11290,
+      "critAmountPercent": 35
+    }
+  ]
+}

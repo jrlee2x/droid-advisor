@@ -1,0 +1,25 @@
+# 🤖 Droid Advisor | The road to RB55
+🔴 **Rebirths 51–55 unlock <t:1798318800:F>**
+
+We’ve updated **all six paths**. [Open the rebirth chart](<https://droid-advisor-rebirth-chart.vercel.app/?path=all&search=RB51-55>), pick your path and search `Red` to see the **four Red Kyber droids** you’ll need.
+
+> **Path 5 tip** • B2 Heavy goes into ARM-CORE at RB47. Save a second copy for RB53, where you’ll need **Red Kyber B2 Heavy**.
+
+## What else is new?
+📋 **[Keep or sell](<https://droid-advisor-rebirth-chart.vercel.app/#quick-lists>)**
+Set your target rank and download a list showing each droid’s last use, future fusions and optional substitutes.
+
+✅ **[Scourgedex checklist](<https://droid-advisor-rebirth-chart.vercel.app/scourge>)**
+Track **101 droids** across five pages. Open **Blueprints** to reserve copies for recipes and copy a shopping list of what’s missing. Progress saves in your browser.
+
+⚙️ **[Protocol stations](<https://droid-advisor-rebirth-chart.vercel.app/#protocol-stations>)**
+Compare all **7 Protocol droids** for bay credits and crafting speed. Enter your Nova level, check unlock costs and toggle the KL-NK bonus.
+
+✨ **[Iconic traits](<https://droid-advisor-rebirth-chart.vercel.app/#iconic-traits>)**
+Explore all **14 Iconics**, their Rainbow traits, base perks, active slots and reroll costs.
+
+[28 fusion recipes](<https://droid-advisor-rebirth-chart.vercel.app/fusion>) • [Fusion gain or loss](<https://droid-advisor-rebirth-chart.vercel.app/fusion#fusion-impact>) • [Income for 115 droids](<https://droid-advisor-rebirth-chart.vercel.app/droids>)
+
+📱 **Playing on mobile?** Collapse the sections you don’t need.
+
+If anything looks different in-game, drop a screenshot with your **path and rank** so we can check it.

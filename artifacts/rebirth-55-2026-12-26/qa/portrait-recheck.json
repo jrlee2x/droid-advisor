@@ -1,0 +1,42 @@
+[
+  {
+    "width": 1440,
+    "dims": [
+      [
+        "x-onk.webp",
+        512,
+        512
+      ],
+      [
+        "strike-orb.webp",
+        512,
+        512
+      ],
+      [
+        "tri-tek.webp",
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "dims": [
+      [
+        "x-onk.webp",
+        512,
+        512
+      ],
+      [
+        "strike-orb.webp",
+        512,
+        512
+      ],
+      [
+        "tri-tek.webp",
+        512,
+        512
+      ]
+    ]
+  }
+]

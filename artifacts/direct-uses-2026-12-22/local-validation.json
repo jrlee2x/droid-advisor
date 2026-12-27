@@ -1,0 +1,60 @@
+{
+  "base": "http://127.0.0.1:8765/",
+  "paths": 6,
+  "cards": 300,
+  "rankRows": 900,
+  "rankFusionRows": 244,
+  "directNext": 484,
+  "coverageRows": 16,
+  "coverageTargets": 18,
+  "quickCoverageRows": 102,
+  "quickCoverageTargets": 119,
+  "limits": 300,
+  "quickRows": 10920,
+  "beyondLimitRecipes": 2742,
+  "matchedRecipes": 3810,
+  "widths": [
+    1440,
+    1024,
+    1280,
+    1600,
+    1920,
+    390,
+    320,
+    360,
+    420,
+    600,
+    768
+  ],
+  "screenshots": [
+    "quick-ingredients.png",
+    "1440-path4-rb44.png",
+    "1440-path4-rb46.png",
+    "1440-path4-quick44.png",
+    "1440-path5-rb15.png",
+    "1440-path5-max38.png",
+    "390-path4-rb44.png",
+    "390-path4-rb46.png",
+    "390-path4-quick44.png",
+    "390-path5-rb15.png",
+    "390-path5-max38.png"
+  ],
+  "downloads": [
+    {
+      "name": "1440-rebirth-quick-list-path-5-rb38.png",
+      "bytes": 655927,
+      "width": 3504,
+      "height": 1362
+    },
+    {
+      "name": "390-rebirth-quick-list-path-5-rb38.png",
+      "bytes": 655927,
+      "width": 3504,
+      "height": 1362
+    }
+  ],
+  "errors": [],
+  "ingredientFilters": 300,
+  "filteredRows": 3028,
+  "passed": true
+}

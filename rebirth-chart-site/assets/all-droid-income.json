@@ -1734,15 +1734,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "2x Scrap Credits (Companion); B2EMO Winter Event reward"
-    },
-    {
-      "name": "C-3PO",
-      "role": "WORKER",
-      "rarity": "ICONIC",
-      "kind": "ICONIC",
-      "income": "+25%/s",
-      "perk": "2x Droid Sell Value"
+      "perk": "2\u00d7 Scrap Credits \u00b7 B2EMO Winter Event reward"
     },
     {
       "name": "D-O",
@@ -1758,7 +1750,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "\u00d72 World Quest Rewards"
+      "perk": "2\u00d7 World Mission progress and rolled rewards from World Mission crates and Super Crates"
     },
     {
       "name": "BB-8",
@@ -1766,7 +1758,15 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "100% Upgrade Chips"
+      "perk": "2\u00d7 Upgrade Chips"
+    },
+    {
+      "name": "Boss B9",
+      "role": "ASTRO",
+      "rarity": "ICONIC",
+      "kind": "ICONIC",
+      "income": "+15%/s",
+      "perk": "2\u00d7 Syndicate Tokens from contracts"
     },
     {
       "name": "CB-23",
@@ -1782,7 +1782,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "+50% Crit Chance & Damage"
+      "perk": "+50% Critical Chance and Critical Amount"
     },
     {
       "name": "R2-D2",
@@ -1790,7 +1790,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+25%/s",
-      "perk": "2x Assigned Astromech Mission Reward"
+      "perk": "Two crates from R2-D2\u2019s Astromech Mission"
     },
     {
       "name": "B1 MERCENARY",
@@ -1798,7 +1798,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "2x Cantina Rewards (Companion); Winter Calendar day 20"
+      "perk": "2\u00d7 Kyber Crystals \u00b7 Winter Calendar day 20"
     },
     {
       "name": "IG-11 Marshal",
@@ -1806,7 +1806,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "Blueprint Shield"
+      "perk": "Blueprint Shield while carrying a blueprint"
     },
     {
       "name": "Mister Bones",
@@ -1814,7 +1814,7 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "\u00d72 Damage"
+      "perk": "2\u00d7 Damage"
     },
     {
       "name": "WG-22",
@@ -1822,22 +1822,30 @@
       "rarity": "ICONIC",
       "kind": "ICONIC",
       "income": "+15%/s",
-      "perk": "2x Flawless Chance"
+      "perk": "2\u00d7 Flawless Chance"
+    },
+    {
+      "name": "C-3PO",
+      "role": "PROTOCOL",
+      "rarity": "ICONIC",
+      "kind": "ICONIC",
+      "income": "+25%/s",
+      "perk": "2\u00d7 Droid Sell Value"
     },
     {
       "name": "Scourge Prime",
       "role": "PROTOCOL",
       "rarity": "ICONIC",
       "kind": "ICONIC",
-      "income": "Protocol / Hive Mind",
-      "perk": "Hive Mind Master; +5 Hive Mind count while working; Default only"
+      "income": "+15%/s",
+      "perk": "Extends Hive Mind to non-Iconics in its bay in the Credits Protocol slot"
     }
   ],
   "totals": {
-    "all": 114,
+    "all": 115,
     "standard": 73,
     "fusion": 28,
-    "iconic": 13,
+    "iconic": 14,
     "documented_fixed_values": 909,
     "missing_fixed_values": 0
   }

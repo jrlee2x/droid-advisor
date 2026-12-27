@@ -1,0 +1,551 @@
+{
+  "01-Rebirth-RB53-55": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/?path=5&search=Red",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1360,
+      "height": 815
+    },
+    "images": [
+      "droid-advisor-logo.png",
+      "bi-bit.webp",
+      "util-tec.webp",
+      "b2-heavy.webp",
+      "mo-tro.webp",
+      "mo-trak.webp",
+      "ig.webp",
+      "skm-mr.webp",
+      "tda.webp",
+      "proto-roller.webp"
+    ],
+    "subrects": {
+      ".rank-card": [
+        [
+          47.6,
+          422.3,
+          410.9,
+          380
+        ],
+        [
+          474.5,
+          422.3,
+          410.9,
+          380
+        ],
+        [
+          901.5,
+          422.3,
+          410.9,
+          380
+        ]
+      ],
+      ".rank-card > header": [
+        [
+          48.6,
+          423.3,
+          408.9,
+          50
+        ],
+        [
+          475.5,
+          423.3,
+          408.9,
+          50
+        ],
+        [
+          902.5,
+          423.3,
+          408.9,
+          50
+        ]
+      ],
+      ".target": [
+        [
+          48.6,
+          473.3,
+          408.9,
+          89
+        ],
+        [
+          48.6,
+          562.3,
+          408.9,
+          89
+        ],
+        [
+          48.6,
+          651.3,
+          408.9,
+          89
+        ],
+        [
+          475.5,
+          473.3,
+          408.9,
+          89
+        ],
+        [
+          475.5,
+          562.3,
+          408.9,
+          89
+        ],
+        [
+          475.5,
+          651.3,
+          408.9,
+          89
+        ],
+        [
+          902.5,
+          473.3,
+          408.9,
+          89
+        ],
+        [
+          902.5,
+          562.3,
+          408.9,
+          89
+        ],
+        [
+          902.5,
+          651.3,
+          408.9,
+          89
+        ]
+      ],
+      ".rewards": [
+        [
+          48.6,
+          740.3,
+          408.9,
+          61
+        ],
+        [
+          475.5,
+          740.3,
+          408.9,
+          61
+        ],
+        [
+          902.5,
+          740.3,
+          408.9,
+          61
+        ]
+      ]
+    }
+  },
+  "02-Scourgedex": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/scourge",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 944
+    },
+    "images": [
+      "droid-advisor-logo.png",
+      "mouse.webp",
+      "pit.webp",
+      "gonk.webp",
+      "ion-probe.webp",
+      "cb.webp",
+      "r3.webp",
+      "r5.webp",
+      "r8.webp",
+      "quad-sentry.webp",
+      "imperial-probe.webp",
+      "b1-battle.webp",
+      "drk-1-probe.webp",
+      "id10.webp",
+      "lft-3r.webp",
+      "bdx-explorer.webp",
+      "arg.webp",
+      "senate-hovercam.webp",
+      "b-u4d.webp",
+      "bal-core.webp",
+      "roll-r.webp",
+      "whl-ex.webp"
+    ],
+    "subrects": {
+      ".book-cards": [
+        [
+          51.4,
+          471.3,
+          1337.2,
+          461.9
+        ]
+      ],
+      ".book-page[open] .row": [
+        [
+          61.4,
+          481.3,
+          323.3,
+          66
+        ],
+        [
+          392.7,
+          481.3,
+          323.3,
+          66
+        ],
+        [
+          724,
+          481.3,
+          323.3,
+          66
+        ],
+        [
+          1055.3,
+          481.3,
+          323.3,
+          66
+        ],
+        [
+          61.4,
+          555.3,
+          323.3,
+          66
+        ],
+        [
+          392.7,
+          555.3,
+          323.3,
+          66
+        ],
+        [
+          724,
+          555.3,
+          323.3,
+          66
+        ],
+        [
+          1055.3,
+          555.3,
+          323.3,
+          66
+        ],
+        [
+          61.4,
+          629.3,
+          323.3,
+          66
+        ]
+      ],
+      "#tracker header": [
+        [
+          50.4,
+          112,
+          1339.2,
+          83.3
+        ]
+      ],
+      ".planner-tabs": [
+        [
+          50.4,
+          195.3,
+          1339.2,
+          62
+        ]
+      ]
+    }
+  },
+  "06-Blueprints": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/scourge",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 899
+    },
+    "images": [
+      "droid-advisor-logo.png",
+      "a-lt.webp",
+      "b1-heavy.webp"
+    ],
+    "subrects": {
+      ".part[open]": [
+        [
+          61.4,
+          607.3,
+          654.6,
+          285.1
+        ],
+        [
+          724,
+          607.3,
+          654.6,
+          243
+        ]
+      ]
+    }
+  },
+  "03-Protocol-Stations": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/#protocol-stations",
+    "clip": {
+      "x": 0,
+      "y": 434,
+      "width": 1340,
+      "height": 876
+    },
+    "images": [
+      "sa-5.webp",
+      "lom.webp",
+      "pz.webp",
+      "tda.webp",
+      "kl-nk.webp",
+      "iconic-c-3po.webp",
+      "iconic-scourge-prime.webp"
+    ],
+    "subrects": {
+      ".protocol-head": [
+        [
+          71.9,
+          244.8,
+          763.5,
+          40
+        ]
+      ],
+      ".protocol-row": [
+        [
+          71.9,
+          290.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          365.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          440.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          515.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          590.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          665.8,
+          763.5,
+          69
+        ],
+        [
+          71.9,
+          740.8,
+          763.5,
+          69
+        ]
+      ],
+      ".protocol-compare": [
+        [
+          71.9,
+          244.8,
+          763.5,
+          565
+        ]
+      ],
+      ".protocol-controls": [
+        [
+          71.9,
+          129.8,
+          763.5,
+          101
+        ]
+      ]
+    }
+  },
+  "04-Iconic-Traits": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/#iconic-traits",
+    "clip": {
+      "x": 0,
+      "y": 2,
+      "width": 1460,
+      "height": 783
+    },
+    "images": [
+      "iconic-b1-mercenary.webp",
+      "iconic-b2emo.webp",
+      "iconic-bb-8.webp",
+      "iconic-boss-b9.webp",
+      "iconic-c-3po.webp",
+      "iconic-cb-23.webp",
+      "iconic-chopper.webp",
+      "iconic-d-o.webp"
+    ],
+    "subrects": {
+      ".iconic-card": [
+        [
+          76.1,
+          360.5,
+          317.9,
+          201.8
+        ],
+        [
+          406,
+          360.5,
+          318,
+          201.8
+        ],
+        [
+          736,
+          360.5,
+          318,
+          201.8
+        ],
+        [
+          1065.9,
+          360.5,
+          318,
+          201.8
+        ],
+        [
+          76.1,
+          574.3,
+          317.9,
+          201.8
+        ],
+        [
+          406,
+          574.3,
+          318,
+          201.8
+        ],
+        [
+          736,
+          574.3,
+          318,
+          201.8
+        ],
+        [
+          1065.9,
+          574.3,
+          318,
+          201.8
+        ],
+        [
+          76.1,
+          788.2,
+          317.9,
+          201.8
+        ]
+      ],
+      "#iconic-results > summary": [
+        [
+          76.1,
+          298.5,
+          1307.8,
+          52
+        ]
+      ]
+    }
+  },
+  "05-Fusion-Recipes": {
+    "url": "https://droid-advisor-rebirth-chart.vercel.app/fusion",
+    "clip": {
+      "x": 0,
+      "y": 0,
+      "width": 1456,
+      "height": 863
+    },
+    "images": [
+      "droid-advisor-logo.png",
+      "riv-3t.webp",
+      "lug-g.webp",
+      "x-onk.webp",
+      "srv-o.webp",
+      "axi-pod.webp",
+      "low-mo.webp",
+      "ax-l.webp",
+      "mo-tro.webp",
+      "kl-nk.webp",
+      "skm-mr.webp",
+      "riv-3t.webp",
+      "kx.webp",
+      "ig.webp",
+      "ric.webp",
+      "lug-g.webp",
+      "loadlifter.webp",
+      "id10.webp",
+      "r5.webp",
+      "x-onk.webp",
+      "kx.webp",
+      "kx.webp",
+      "gonk.webp"
+    ],
+    "subrects": {
+      ".fusion-recipe-card": [
+        [
+          52,
+          524.5,
+          1352.1,
+          111.4
+        ],
+        [
+          52,
+          635.9,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          748.3,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          860.6,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          973,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          1085.3,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          1197.7,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          1310,
+          1352.1,
+          112.4
+        ],
+        [
+          52,
+          1422.4,
+          1352.1,
+          112.4
+        ]
+      ]
+    }
+  }
+}

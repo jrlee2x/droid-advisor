@@ -1,0 +1,110 @@
+{
+  "roster": {
+    "all": 115,
+    "standard": 73,
+    "fusion": 28,
+    "iconic": 14,
+    "documented_fixed_values": 909,
+    "missing_fixed_values": 0
+  },
+  "source": "https://droidarchives.co.uk/data/droids.json",
+  "verified_iconic_role_and_income": {
+    "B2EMO": [
+      "WORKER",
+      "+15%/s",
+      "2× Scrap Credits · B2EMO Winter Event reward"
+    ],
+    "D-O": [
+      "WORKER",
+      "+15%/s",
+      "Half Fusion Time"
+    ],
+    "DJ R-3X": [
+      "WORKER",
+      "+15%/s",
+      "2× World Mission progress and rolled rewards from World Mission crates and Super Crates"
+    ],
+    "BB-8": [
+      "ASTRO",
+      "+15%/s",
+      "2× Upgrade Chips"
+    ],
+    "Boss B9": [
+      "ASTRO",
+      "+15%/s",
+      "2× Syndicate Tokens from contracts"
+    ],
+    "CB-23": [
+      "ASTRO",
+      "+15%/s",
+      "Secret Astromech Mission"
+    ],
+    "Chopper": [
+      "ASTRO",
+      "+15%/s",
+      "+50% Critical Chance and Critical Amount"
+    ],
+    "R2-D2": [
+      "ASTRO",
+      "+25%/s",
+      "Two crates from R2-D2’s Astromech Mission"
+    ],
+    "B1 MERCENARY": [
+      "BATTLE",
+      "+15%/s",
+      "2× Kyber Crystals · Winter Calendar day 20"
+    ],
+    "IG-11 Marshal": [
+      "BATTLE",
+      "+15%/s",
+      "Blueprint Shield while carrying a blueprint"
+    ],
+    "Mister Bones": [
+      "BATTLE",
+      "+15%/s",
+      "2× Damage"
+    ],
+    "WG-22": [
+      "BATTLE",
+      "+15%/s",
+      "2× Flawless Chance"
+    ],
+    "C-3PO": [
+      "PROTOCOL",
+      "+25%/s",
+      "2× Droid Sell Value"
+    ],
+    "Scourge Prime": [
+      "PROTOCOL",
+      "+15%/s",
+      "Extends Hive Mind to non-Iconics in its bay in the Credits Protocol slot"
+    ]
+  },
+  "unchanged_fixed_rows": 101,
+  "images": {
+    "droid-advisor-all-droid-income-preview.jpg": {
+      "dimensions": [
+        1200,
+        630
+      ],
+      "bytes": 151310,
+      "sha256": "f9ee5bec74be15b37c6d6d46e420cba6549981767e9f0ee0c6e44612aa813bd9"
+    },
+    "droid-advisor-all-droid-income-web.webp": {
+      "dimensions": [
+        1047,
+        2400
+      ],
+      "bytes": 197264,
+      "sha256": "e1f32adb7461524b090ac176523a5ad74a8639ec1aac243aa21d0c268a51b634"
+    },
+    "droid-advisor-all-droid-income.png": {
+      "dimensions": [
+        2700,
+        6189
+      ],
+      "bytes": 1006093,
+      "sha256": "f50ee600d67d6934bd015301e98c8da249ad13fa7b2ad9a0cd5d369f755d75d5"
+    }
+  }
+}

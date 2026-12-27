@@ -21,19 +21,19 @@ def key(name):
     return re.sub("[^A-Z0-9]", "", name.upper())
 
 
-def test_chart_credits_and_projection():
+def test_chart_credits_at_every_kyber_color():
     data = read("fusion-kyber.json")
     rates = data["multipliers"]
     assert list(rates) == ["Inactive", "Green", "Blue", "Purple", "Yellow", "Red"]
     assert rates["Inactive"] == 1 and rates["Red"] == 4.8
-    assert data["projected"] == {"Red": "2026-12-26"}
+    assert not data.get("projected")
     recipes = read("fusion-recipes.json")
     assert recipes == recipe_payload()
     comparisons = {r["output"]: r for r in read("fusion-profitability.json")["comparisons"]}
     assert len(recipes["recipes"]) == len(comparisons) == 28
     for name in data["portraits"]:
         recorded = KYBER_INCOME[key(name)]
-        for color in ("Green", "Blue", "Purple", "Yellow"):
+        for color in ("Green", "Blue", "Purple", "Yellow", "Red"):
             expected = Decimal(str(recorded["KYBER"])) * Decimal(str(rates[color]))
             assert expected == Decimal(str(recorded["KYBER_" + color.upper()])), (name, color)
     for recipe in recipes["recipes"]:

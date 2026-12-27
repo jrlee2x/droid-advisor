@@ -1,0 +1,26 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 390,
+      "period": "second",
+      "matched": 28
+    },
+    {
+      "width": 390,
+      "period": "hour",
+      "matched": 28
+    },
+    {
+      "width": 1440,
+      "period": "second",
+      "matched": 28
+    },
+    {
+      "width": 1440,
+      "period": "hour",
+      "matched": 28
+    }
+  ],
+  "passed": true
+}

@@ -112,9 +112,9 @@ def test_iconic_droids_are_first_class_inventory_options():
     c3po = droid_metadata("C-3PO")
     assert c3po is not None
     assert c3po.kind == "ICONIC"
-    assert c3po.role == "WORKER"
+    assert c3po.role == "PROTOCOL"
     assert c3po.rarity == "ICONIC"
-    assert c3po.perk == "2x Droid Sell Value"
+    assert c3po.perk == "2× Droid Sell Value"
     assert "ICONIC" in INVENTORY_RARITIES
 
     d_o = droid_metadata("D-O")
@@ -127,7 +127,7 @@ def test_iconic_droids_are_first_class_inventory_options():
 
 def test_iconic_inventory_card_uses_gold_badge_treatment(tmp_path):
     ledger = InventoryLedger(tmp_path / "inventory.json")
-    unit = ledger.add_unit("C-3PO", rarity="ICONIC", role="WORKER")
+    unit = ledger.add_unit("D-O", rarity="ICONIC", role="WORKER")
     assert inventory_card_colors(unit) == ("#7f91a8", "#53f57b", "#ffd36a")
 
 

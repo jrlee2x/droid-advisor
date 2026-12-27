@@ -1,4 +1,4 @@
-"""Shared display metadata for Droid Tycoon update 1.32 rebirth cards."""
+"""Shared display metadata for Droid Tycoon rebirth cards."""
 
 from __future__ import annotations
 
@@ -79,6 +79,15 @@ def rarity_for(droid: str) -> str:
 CREDIT_COSTS.update({41: '25Qa', 42: '42Qa', 43: '70Qa', 44: '115Qa', 45: '190Qa', 46: '310Qa', 47: '500Qa', 48: '800Qa', 49: '1.3Qi', 50: '2.1Qi'})
 REGULAR_REBIRTH_NOVA.update({41: 350, 42: 350, 43: 350, 44: 350, 45: 400, 46: 400, 47: 400, 48: 400, 49: 450, 50: 500})
 SUPER_REBIRTH_REWARDS.update({41: (562, 1124, 5620), 42: (596, 1192, 5960), 43: (631, 1262, 6310), 44: (667, 1334, 6670), 45: (704, 1408, 7040), 46: (742, 1484, 7420), 47: (781, 1562, 7810), 48: (821, 1642, 8210), 49: (862, 1724, 8620), 50: (904, 1808, 9040)})
+
+# v1.43, December 26. Keep Qi for quintillions as on RB49 and RB50.
+CREDIT_COSTS.update({51: "3.5Qi", 52: "5.8Qi", 53: "9.5Qi", 54: "15.5Qi", 55: "26Qi"})
+REGULAR_REBIRTH_NOVA.update({51: 500, 52: 500, 53: 550, 54: 550, 55: 600})
+SUPER_REBIRTH_REWARDS.update({
+    51: (947, 1894, 9470), 52: (991, 1982, 9910), 53: (1036, 2072, 10360),
+    54: (1082, 2164, 10820), 55: (1129, 2258, 11290),
+})
+
 DROID_RARITIES.update({'2BB': 'RARE',
  'A-LT': 'RARE',
  'AMP WALKER': 'EPIC',

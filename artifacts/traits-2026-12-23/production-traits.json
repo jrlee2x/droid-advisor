@@ -1,0 +1,50 @@
+{
+  "base": "https://droid-advisor-rebirth-chart.vercel.app/",
+  "devices": [
+    {
+      "width": 1440,
+      "hashReopens": 2,
+      "slots": {
+        "work": 7,
+        "companion": 5,
+        "mission": 2,
+        "all": 14
+      },
+      "searches": 5,
+      "step": "passed",
+      "verifiedPortraits": 14,
+      "verifiedTraits": 14,
+      "preview": "hover and keyboard",
+      "guide": [
+        "11 tiered / 5 Rainbow",
+        "8 tiered / 2 Rainbow on Iconics"
+      ],
+      "sticky": true,
+      "path4": true,
+      "incomeRows": 14
+    },
+    {
+      "width": 390,
+      "hashReopens": 0,
+      "slots": {},
+      "searches": 0,
+      "step": "direct link and 14 portraits"
+    }
+  ],
+  "widths": [
+    900,
+    1024,
+    1280,
+    1440,
+    1600,
+    1920
+  ],
+  "screenshots": [
+    "1440-iconic.png",
+    "1440-r2-preview.png",
+    "1440-guide.png"
+  ],
+  "errors": [],
+  "passed": false,
+  "failure": "page.waitForFunction: Timeout 90000ms exceeded.\n    at verifyCards (C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\traits-2026-12-23\\check_traits.cjs:168:14)\n    at async demo (C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\traits-2026-12-23\\check_traits.cjs:283:3)\n    at async C:\\Users\\JoshuaLee\\AI Projects\\Droid Advisor\\artifacts\\traits-2026-12-23\\check_traits.cjs:383:36"
+}

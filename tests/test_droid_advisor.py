@@ -214,8 +214,8 @@ def test_fusion_income_and_corrected_names_match_current_references():
     assert FUSION_INCOME_PER_SECOND["AXI-POD"][FUSION_VARIANTS.index("STELLAR")] == 1_500_000
 
 
-def test_update_132_extends_every_cycle_and_wraps_after_cycle_six():
-    assert MAX_REBIRTH == 50
+def test_update_143_extends_every_cycle_and_wraps_after_cycle_six():
+    assert MAX_REBIRTH == 55
     assert set(CYCLES) == {1, 2, 3, 4, 5, 6}
     assert all(len(rows) == MAX_REBIRTH for rows in CYCLES.values())
     assert next_cycle(4) == 5
@@ -254,7 +254,10 @@ def test_rbc4_gold_ric_1200_is_kept_for_future_diamond_requirement():
     assert result.safe_to_sell is False
     assert result.next_needed == 27
     assert result.next_required_quality == "DIAMOND"
-    assert result.message == "KEEP: UPGRADE TO DIAMOND FOR RB27"
+    assert result.message.splitlines() == [
+        "KEEP: UPGRADE TO DIAMOND FOR RB27",
+        "Fusion option: 1× RIC-1200 → SRV-O (RB49)",
+    ]
 
 
 def test_safe_to_sell_list_uses_current_cycle_and_completed_level():
@@ -728,10 +731,11 @@ def test_blueprint_finish_and_rarity_are_optional_context():
     assert blueprint_details([_token("STELLAR", 10, 10), _token("MYTHIC", 20, 20)]) == ("STELLAR", "MYTHIC")
 
 
-def test_rebirth_rank_accepts_update_132_range_only():
+def test_rebirth_rank_accepts_update_143_range_only():
     assert rebirth_rank([_token("Rank 35", 100, 30)]) == 35
     assert rebirth_rank([_token("Rank 40", 100, 30)]) == 40
-    assert rebirth_rank([_token("Rank 51", 100, 30)]) is None
+    assert rebirth_rank([_token("Rank 55", 100, 30)]) == 55
+    assert rebirth_rank([_token("Rank 56", 100, 30)]) is None
 
 
 def test_high_value_spawn_filter_is_strict():
@@ -980,7 +984,7 @@ def test_stellar_graphic_uses_warm_orbital_treatment():
 
 
 def test_every_generated_rebirth_card_uses_screen_safe_dimensions():
-    for cycle in range(1, 6):
+    for cycle in CYCLES:
         for rank in range(1, MAX_REBIRTH + 1):
             expected_height = 219 if rank >= 12 else 125
             assert render_card(cycle, rank).size == (DISPLAY_WIDTH, expected_height)
@@ -1019,12 +1023,13 @@ def test_update_release_requires_filename_to_match_tag_exactly():
         raise AssertionError("mismatched installer filename was accepted")
 
 
-def test_active_rebirth_wraps_after_rank_50():
+def test_active_rebirth_wraps_after_rank_55():
     assert active_rebirth(4, 34) == (4, 35)
     assert active_rebirth(4, 35) == (4, 36)
-    assert active_rebirth(4, 50) == (5, 1)
-    assert active_rebirth(5, 50) == (6, 1)
-    assert active_rebirth(6, 50) == (1, 1)
+    assert active_rebirth(4, 50) == (4, 51)
+    assert active_rebirth(4, 55) == (5, 1)
+    assert active_rebirth(5, 55) == (6, 1)
+    assert active_rebirth(6, 55) == (1, 1)
 
 
 def test_saved_config_is_normalized_and_written_atomically(monkeypatch, tmp_path):
@@ -1048,7 +1053,7 @@ def test_saved_config_is_normalized_and_written_atomically(monkeypatch, tmp_path
     )
     normalized = config.load_config()
     assert normalized["cycle"] == 1
-    assert normalized["completed_rebirth"] == 50
+    assert normalized["completed_rebirth"] == 55
     assert normalized["spawn_alert_sound"] == "droid_chime"
     assert normalized["spawn_alert_volume"] == 70
     assert normalized["spawn_alert_min_variant"] == "BESKAR"

@@ -1,0 +1,284 @@
+{
+  "base": "https://droid-advisor-rebirth-chart.vercel.app",
+  "deployment_id": "dpl_3KXaPw5tPYooxf6KU5RFYjuH2rA6",
+  "files_verified": 46,
+  "all_match": true,
+  "files": [
+    {
+      "file": "droids.css",
+      "status": 200,
+      "sha256": "af53310d945018c904f9b718db1113c7f7c5634c720c6ba801fe0e99192a68cb",
+      "bytes": 4083
+    },
+    {
+      "file": "droids.html",
+      "status": 200,
+      "sha256": "71b8a32b865f78e5c0b4c40ce526e3d65944d2b7fffa686b19304bdedbb5e2aa",
+      "bytes": 7296
+    },
+    {
+      "file": "droids.js",
+      "status": 200,
+      "sha256": "af699e7d931fcd50f2df63f7594461fa6a07e1a481c4ce72aa467f3248357988",
+      "bytes": 4579
+    },
+    {
+      "file": "fusion.css",
+      "status": 200,
+      "sha256": "d58b67e9ddb3791876291797f287cb0991458d284deec86af8c50f4e449337ed",
+      "bytes": 12619
+    },
+    {
+      "file": "fusion.html",
+      "status": 200,
+      "sha256": "8af03905047429ed8bd24cc0d1b93163b0216d50f6a149a02a5e04e4fa55b03a",
+      "bytes": 11699
+    },
+    {
+      "file": "fusion.js",
+      "status": 200,
+      "sha256": "27ef12935aa9d3f961c387fccf3de539f4416cc1c7be138b7a7eb1702e1ec479",
+      "bytes": 14335
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "8b862f81785c12dfc7b57eb11387596ffe5dd95b6bd14e24777430d3fa550d66",
+      "bytes": 14194
+    },
+    {
+      "file": "script.js",
+      "status": 200,
+      "sha256": "83c261928354cd9ed212e7b4ca27094b6cd0412c0e67acf61a048408510e3cfe",
+      "bytes": 4328
+    },
+    {
+      "file": "styles.css",
+      "status": 200,
+      "sha256": "a6d9e9898aaabcdeb11bceb0ff98e4bd7ad0842037d5081d009b24e01c89687b",
+      "bytes": 10923
+    },
+    {
+      "file": "assets/all-droid-income.json",
+      "status": 200,
+      "sha256": "ccc4d08b3eefa97beeb671bb833393d3310738d1be97125fb832af4f9672d627",
+      "bytes": 42277
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income-preview.jpg",
+      "status": 200,
+      "sha256": "ac9b1cd9eee2a166c075517399e9f8c57917ec2228554ed650bb02f1d51772a3",
+      "bytes": 151356
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income-web.webp",
+      "status": 200,
+      "sha256": "2168eaf8a4166236a3b8dbcec794b364911597023261262f0bc21545a56ae55a",
+      "bytes": 198002
+    },
+    {
+      "file": "assets/droid-advisor-all-droid-income.png",
+      "status": 200,
+      "sha256": "d72256e3016cc8941dd43733be27cff2981f13949f7b31a4b1d6d71eb15e5a99",
+      "bytes": 995076
+    },
+    {
+      "file": "assets/droid-advisor-all-rebirth-cycles-web.webp",
+      "status": 200,
+      "sha256": "edacbc86f91ce4b5fc6fb60caf8b7fb31700574015411eb5f8d427b163b6ea32",
+      "bytes": 218120
+    },
+    {
+      "file": "assets/droid-advisor-all-rebirth-cycles.png",
+      "status": 200,
+      "sha256": "9742c9772464d8a268d381d37da49e72acdded58029b7c47d264c098e627f75e",
+      "bytes": 1749626
+    },
+    {
+      "file": "assets/droid-advisor-fusion-chart-web.webp",
+      "status": 200,
+      "sha256": "9bfc4d9a4d1a23d48a6a62330e9a9ce6226659397e4495229bf9a0d5380b4285",
+      "bytes": 47730
+    },
+    {
+      "file": "assets/droid-advisor-fusion-chart.png",
+      "status": 200,
+      "sha256": "1b4e0d128e3cf07867d8dc5a61da95cf4287195d0956b44e0b95f4185f1680d0",
+      "bytes": 332917
+    },
+    {
+      "file": "assets/droid-advisor-fusion-income-impact-web.webp",
+      "status": 200,
+      "sha256": "f2f9d931d8a0047445871d7e8a8a9cbc982e62051253c8685e7b33ae674018a4",
+      "bytes": 76508
+    },
+    {
+      "file": "assets/droid-advisor-fusion-income-impact.png",
+      "status": 200,
+      "sha256": "c93bf8075156923042b8b81a7d1208114560b1ddb64e6a6afd90994f9b797fbf",
+      "bytes": 402022
+    },
+    {
+      "file": "assets/droid-advisor-fusion-preview.jpg",
+      "status": 200,
+      "sha256": "b68e66378d7dc6165e67fcab408ad2d8fb56e346d55c8b386ba3d2ded2490f8c",
+      "bytes": 148520
+    },
+    {
+      "file": "assets/droid-advisor-logo.png",
+      "status": 200,
+      "sha256": "f6886b2e02b0dcf048885f70fd845b4ea570e34591b3b812694cd8b8d2735212",
+      "bytes": 94817
+    },
+    {
+      "file": "assets/droid-advisor-rebirth-chart-preview.jpg",
+      "status": 200,
+      "sha256": "9671170c7c0dc5b73fe5c87d43bebf793e6feece548064b9548b442630014c7b",
+      "bytes": 170285
+    },
+    {
+      "file": "assets/droid-advisor-upgrade-chip-costs-web.webp",
+      "status": 200,
+      "sha256": "dcd6f15e724dc122c870fce6ce23a4f59b7bc35df192a1df0aa0933d75fe4f1a",
+      "bytes": 37898
+    },
+    {
+      "file": "assets/droid-advisor-upgrade-chip-costs.png",
+      "status": 200,
+      "sha256": "434c00efe1d51f1fea9022edf009427a324efbb3b17e7c7b0e632448aa14528e",
+      "bytes": 115288
+    },
+    {
+      "file": "assets/fusion-profitability.json",
+      "status": 200,
+      "sha256": "be4dfedfdeeedc29282dd2cd180679c28b6564af1c49bfb9fad71691c1092747",
+      "bytes": 92541
+    },
+    {
+      "file": "assets/fusion-recipes.json",
+      "status": 200,
+      "sha256": "8a9febd7ab50ef5188e6b6db03ed71d9d617a2d1e4057736e05a91b380b04a05",
+      "bytes": 26007
+    },
+    {
+      "file": "assets/rebirth-cycle-1-web.webp",
+      "status": 200,
+      "sha256": "0eb1126893cb005041c1ce3f9a44bb426c4a0e950b55aa60684703e869280201",
+      "bytes": 233046
+    },
+    {
+      "file": "assets/rebirth-cycle-1.png",
+      "status": 200,
+      "sha256": "71ec9b239595b17b71d01f13959f8e3f5c615aaae5644e9a2a636f580ee0c876",
+      "bytes": 813164
+    },
+    {
+      "file": "assets/rebirth-cycle-2-web.webp",
+      "status": 200,
+      "sha256": "334918b80c52dc56c783f2118138fcde60ede88a0090105c227b95af9bc1fd05",
+      "bytes": 231982
+    },
+    {
+      "file": "assets/rebirth-cycle-2.png",
+      "status": 200,
+      "sha256": "997df774c378df0704d5115e12a481e4975aec6aab9a1058987b989dbf912e59",
+      "bytes": 809453
+    },
+    {
+      "file": "assets/rebirth-cycle-3-web.webp",
+      "status": 200,
+      "sha256": "820da44011ec3eb319ccec115b9bdce8defcce2c0e56e746e3043cfa5d677c30",
+      "bytes": 232842
+    },
+    {
+      "file": "assets/rebirth-cycle-3.png",
+      "status": 200,
+      "sha256": "e316eb2d3dcc722554d180fb11543b245c66cdb7f677ac9839cc95806bbb5115",
+      "bytes": 812910
+    },
+    {
+      "file": "assets/rebirth-cycle-4-web.webp",
+      "status": 200,
+      "sha256": "e1bd949ef4f97df189c61ed8077c144cbce7879e45edc7b1fb2c38db28d17fc1",
+      "bytes": 232686
+    },
+    {
+      "file": "assets/rebirth-cycle-4.png",
+      "status": 200,
+      "sha256": "cfb9efa27261bfc3ae24f0b664c31547f440591d5fc99db1e4d3825eab9a142d",
+      "bytes": 813235
+    },
+    {
+      "file": "assets/rebirth-cycle-5-web.webp",
+      "status": 200,
+      "sha256": "2286c8f279bcca5e1f34a9fb7d2660d392c56f2e775cbb0ea8f9306dee74b608",
+      "bytes": 231726
+    },
+    {
+      "file": "assets/rebirth-cycle-5.png",
+      "status": 200,
+      "sha256": "32a9cb3891d54d161f3d2616aa6e45dbc63e9e2f48c4eb634bd6b06483d08720",
+      "bytes": 808030
+    },
+    {
+      "file": "assets/rebirth-cycle-6-web.webp",
+      "status": 200,
+      "sha256": "2a2e7602cb360afc5938a0035e9f455aa2d0f9a48ba630cd2890fb92c639b821",
+      "bytes": 228180
+    },
+    {
+      "file": "assets/rebirth-cycle-6.png",
+      "status": 200,
+      "sha256": "dc1c69fcaf707060696c7126a62dadec63addf4dce5889674774cb508c2f23fb",
+      "bytes": 787118
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-1.png",
+      "status": 200,
+      "sha256": "99d2d11636653f733f959b4c3ac2c021601a5f367433a8d328434b5a842bc807",
+      "bytes": 187027
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-2.png",
+      "status": 200,
+      "sha256": "11762848dd014e7a6005b4d24a586c795b3a197381998ba58218f8bb5147ecad",
+      "bytes": 193093
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-3.png",
+      "status": 200,
+      "sha256": "bcca3d538db2310e6d422f08da398d8a73575625382992263f35029e67ef6966",
+      "bytes": 198645
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-4.png",
+      "status": 200,
+      "sha256": "b55da0b14c6965fc11b27c7f2a71be913e643ac7c1a47ec8692010aa6ff5baa9",
+      "bytes": 198581
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-5.png",
+      "status": 200,
+      "sha256": "59fcffe80ed4fe834aa056cd96ff3f818f2cce9a744b8b7252d1fead95956bdb",
+      "bytes": 205880
+    },
+    {
+      "file": "assets/rebirth-quick-list-cycle-6.png",
+      "status": 200,
+      "sha256": "6871c4b3bea2a4c4301e28311c2d17107c7779fbcafd49d90b0a5b14846056ca",
+      "bytes": 187150
+    },
+    {
+      "file": "assets/rebirth-quick-lists.json",
+      "status": 200,
+      "sha256": "3c7b2968628be27ef9f42e94834e1c4824dfec9147c6ca16fb8f5c0d8ee29ac5",
+      "bytes": 55760
+    },
+    {
+      "file": "assets/upgrade-chip-costs.json",
+      "status": 200,
+      "sha256": "667dc0392a51df4043e8214ba4896319808c34aa9ca267b0f74b41e901907ff5",
+      "bytes": 869
+    }
+  ]
+}

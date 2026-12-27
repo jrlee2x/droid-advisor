@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/portraits/sa-5.webp",
+    "match": true,
+    "sha256": "3d9a211c89f78c933d291aafcbe8cfa5c0a0255fa04e172387a0e7224733d443",
+    "status": 200
+  },
+  {
+    "file": "droids.html",
+    "match": true,
+    "sha256": "9020b18cb959de3ca7382f5f5401bcaee9b4ee323b18a2fe468f534867392022",
+    "status": 200
+  },
+  {
+    "file": "index.html",
+    "match": true,
+    "sha256": "7a25114db69aff4f5aa0ae70f0bd04aacdb841836c110cc0d35b677682cdc7bc",
+    "status": 200
+  },
+  {
+    "file": "protocol.css",
+    "match": true,
+    "sha256": "1c160e164b34686a223d1d3387f3a1d7ca6a8140e98af5b216ce1f68c77bc26b",
+    "status": 200
+  },
+  {
+    "file": "protocol.js",
+    "match": true,
+    "sha256": "7e0c8e9dcb692d606f21a16fae95648355bd9f0275088b40597ee84fe2f18e26",
+    "status": 200
+  }
+]

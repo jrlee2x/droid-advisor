@@ -183,7 +183,7 @@ def test_rarity_guard_tracks_badge_without_neighboring_animated_artwork():
 
 def test_revised_path_six_uses_its_own_finishes_and_keeps_kt_through_rank_38():
     assert next_cycle(5) == 6 and next_cycle(6) == 1
-    assert len(CYCLES[6]) == 50
+    assert len(CYCLES[6]) == 55
     assert [i for i, row in enumerate(CYCLES[6][:40], 1) if "KT" in row] == [7, 13, 15, 18, 22, 29, 33, 38]
     assert advise(6, 28, "KT", "GOLD").next_required_quality == "GALACTIC"
     assert not advise(6, 37, "KT").safe_to_sell

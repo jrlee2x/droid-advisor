@@ -61,8 +61,10 @@ def test_kyber_ocr_does_not_mistake_blueprint_for_blue_activation():
     assert high_value_spawn([token("Kyber Droid (Mythic) spawned at the Sandcrawler")], 1000, 1000) == ("KYBER", "MYTHIC")
 
 
-def test_rank_50_is_recognized_without_accepting_51():
+def test_rank_55_is_recognized_without_accepting_56():
     assert rebirth_rank([token("Rank 50")]) == 50
-    assert rebirth_rank([token("Rank 51")]) is None
+    assert rebirth_rank([token("Rank 55")]) == 55
+    assert rebirth_rank([token("Rank 56")]) is None
     assert completed_rebirth([token("50", 180, 790)], 1000, 1000) == 50
-    assert completed_rebirth([token("51", 180, 790)], 1000, 1000) is None
+    assert completed_rebirth([token("55", 180, 790)], 1000, 1000) == 55
+    assert completed_rebirth([token("56", 180, 790)], 1000, 1000) is None

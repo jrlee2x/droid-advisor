@@ -1,4 +1,4 @@
-"""Raw kyber income from Droid Archives, checked 2026-12-06."""
+"""Raw Kyber income from Droid Archives (2026-12-06), with the v1.43 Red bonus."""
 
 KYBER_INCOME = {'2BB': {'KYBER': 598.4, 'KYBER_BLUE': 1944.8, 'KYBER_GREEN': 1795.2, 'KYBER_PURPLE': 2154.24, 'KYBER_YELLOW': 2513.28},
  'ALT': {'KYBER': 1267.2,
@@ -453,3 +453,7 @@ KYBER_INCOME = {'2BB': {'KYBER': 598.4, 'KYBER_BLUE': 1944.8, 'KYBER_GREEN': 179
             'KYBER_GREEN': 7603.2,
             'KYBER_PURPLE': 9123.84,
             'KYBER_YELLOW': 10644.48}}
+
+# Droidex v1.43 patch notes: Red adds 380% to the inactive Kyber rate.
+for _rates in KYBER_INCOME.values():
+    _rates["KYBER_RED"] = round(_rates["KYBER"] * 4.8, 2)

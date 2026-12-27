@@ -1,0 +1,32 @@
+{
+  "verified_modules": [
+    "droid_advisor",
+    "droid_advisor.aa_map",
+    "droid_advisor.aa_ui",
+    "droid_advisor.advice_state",
+    "droid_advisor.app",
+    "droid_advisor.base_map",
+    "droid_advisor.chip_costs",
+    "droid_advisor.config",
+    "droid_advisor.cycles",
+    "droid_advisor.diagnostics",
+    "droid_advisor.droid_catalog",
+    "droid_advisor.droid_income",
+    "droid_advisor.engine",
+    "droid_advisor.fusion_recipes",
+    "droid_advisor.inventory",
+    "droid_advisor.inventory_map",
+    "droid_advisor.kyber",
+    "droid_advisor.notifications",
+    "droid_advisor.qualities",
+    "droid_advisor.scourge",
+    "droid_advisor.updater",
+    "droid_advisor.vision",
+    "droid_advisor.windowing"
+  ],
+  "card_matches": 330,
+  "quality_requirements_match": true,
+  "installer_bytes": 89821926,
+  "installer_sha256": "59549e0faf376dc8fb64cd560aba7a483ef3b1b6e6e2e6a8c0d870bfe1d106ec",
+  "binary_sha256": "48617bdf43f93cf730f54758c47b9b6c302ab2010c4bfef96bf184abdce3db5d"
+}

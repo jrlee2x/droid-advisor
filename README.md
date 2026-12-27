@@ -4,26 +4,26 @@ Droid Advisor is a free, community-built Windows companion for Fortnite Droid Ty
 
 ## Current status
 
-This project is community software under active development. Version 1.5.0 includes:
+This project is community software under active development. Version 1.6.0 includes:
 
-- All six v1.42 paths through RB50, including fusion and Protocol requirements and Kyber color minimums.
-- Fusion component coverage and keep reminders for ingredients needed in future required fusions.
+- All six [v1.43 paths through RB55](docs/rebirth-55-2026-12-26.md), including four Red Kyber requirements per path. RB51 through RB55 unlock on December 26, 2026 at 3 PM Central.
+- Next refers to the next rank that names the droid. Mint notes show optional substitutes and their required variant, separately from any recipe reminders.
+- Amber fusion reminders show the output, rank and copies per recipe on your path. Check whether you still need to craft it before you sell or use an ingredient.
 - Scourge OCR, Sandcrawler alerts and inventory support. Scourge covers ordinary tiers, but not a Kyber color minimum.
 - Scourge collection/fusion reminders after a droid's last rebirth use, plus cautious guidance when its finish is unreadable.
-- Current income for all nine variants, all 28 fusion recipes and the Iconic Scourge Prime.
+- Income for all nine base variants and the five active Kyber colors, all 28 fusion recipes and the Iconic Scourge Prime.
 
-- Automatic RBC and rebirth-rank detection from the View Rebirth menu.
+- Automatic path and rebirth-rank detection from the View Rebirth menu.
 - Explicit PATH label recognition for shared requirements and visual validation of slow rebirth OCR.
 - A draggable current and next rebirth overlay using consistent screen-safe rank cards.
 - Keep or sell guidance for opened droid cards, with visual validation that tolerates slow OCR.
 - Periodic card scans when lounge controls miss the legacy color gates, with unchanged identity and button-layout checks.
 - Faster repeat card reads using validated panel geometry; the droid name and badge are read anew on every capture.
 - Stable advice when optional finish labels are missed, with separate confirmation before inventory updates.
-- A 114-droid catalog including Power Droids, WG-22 and Protocol droids.
+- A 115-droid catalog including Power Droids, WG-22 and Protocol droids.
 - Held-blueprint recognition.
 - Optional Sandcrawler spawn alerts with configurable minimum variant and rarity, bundled or user-selected WAV sounds, and volume control.
-- A `Ctrl+Shift+Z` overlay listing previously required droids with no remaining use in the current cycle.
-- Six rebirth cycles through RB50, including the revised Path 6 from Droid Tycoon update 1.35.
+- A `Ctrl+Shift+Z` overlay listing previously required droids with no remaining use in the current path.
 - A `Ctrl+Shift+C` reference for the Update 1.32 upgrade-chip costs.
 - A redesigned Swag Studios interface with direct links to the Droid Tycoon community and the DepSwag profile.
 - An interactive v1.28.0 base inventory map with per-droid records, physical drag-and-drop slots, manual reconciliation, undo, legacy-data migration, and safe owned-card confirmation.
@@ -84,7 +84,7 @@ powershell -ExecutionPolicy Bypass -File .\droid_advisor\build_release.ps1
 
 ## Guide artwork
 
-Guide artwork is not stored in this source repository. `download_guide_assets.ps1` downloads the original thumbnail charts for visual reference. `download_rebirth_tiles.ps1` retains the credited legacy charts as reference sources, then generates all 300 overlay cards in one consistent, screen-safe Droid Advisor layout from the verified requirement data. See `droid_advisor/assets/ATTRIBUTION.txt`.
+Guide artwork is not stored in this source repository. `download_guide_assets.ps1` downloads the original thumbnail charts for visual reference. `download_rebirth_tiles.ps1` retains the credited legacy charts as reference sources, then generates all 330 overlay cards in one consistent, screen-safe Droid Advisor layout from the verified requirement data. See `droid_advisor/assets/ATTRIBUTION.txt`.
 
 Before mirroring or redistributing the guide-derived thumbnails outside release binaries, obtain permission from the guide creator and follow the applicable platform and game-art terms.
 

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><title>Droid Advisor | The road to RB55</title>
+<link rel="stylesheet" href="../../rebirth-chart-site/styles.css">
+<link rel="stylesheet" href="../../rebirth-chart-site/chart-ui.css">
+<style>
+body {width:1352px}
+main {width:1264px; margin:auto; padding:0}
+header {height:165px; display:flex;gap:24px;align-items:center;border-bottom:4px solid var(--orange)}
+header img {height:116px;width:116px}
+header h1 {font:56px/1 "Arial Black";letter-spacing:-2.5px;color:var(--white);margin:5px 0 0}
+.eyeline {color:var(--cyan);font:900 18px/1.2 "Arial Black";text-transform:uppercase;letter-spacing:2px}
+header aside {margin-left:auto; text-align:right;display:grid;gap:7px}
+header aside b {color:var(--white);font:900 32px/1.2 "Arial Black";letter-spacing:-.85px}
+header aside b span {color:#ff838a}
+header aside div {color:#bdcde0;font-size:20px;font-weight:bold}
+section.twin {display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.head {display:flex;align-items:center;gap:14px;margin:26px 0 15px}
+.head .seq {font:normal 17px/1 "Arial Black";color:var(--cyan);padding:6px 9px;border-radius:7px;border:1px solid #2e637c;background:#0d2d45}
+h2 {margin:0;font:normal 26px/1.15 "Arial Black";letter-spacing:-.75px;color:#f8fbff}
+.head .stat {margin-left:auto;color:#a8c3db;font:bold 18px/1.25 Arial}
+.head h2, .head .stat {white-space:nowrap} .head .loud {color:#ff838a}
+.head .gold {color:#ffcf70}
+.clipping {overflow:hidden;position:relative;isolation:isolate;max-width:100%}
+.clipping img {position:absolute;max-width:none;display:block;margin:0;object-fit:fill}
+.twin article {min-width:0}
+.dex {display:flex;flex-direction:column;align-items:stretch}
+.detail {flex:1; margin:0 0 13px;padding:15px 20px;display:flex;flex-direction:column;justify-content:center;background:var(--panel-solid);border:1px solid #254561;border-radius:13px;color:#c1d4e7;font:19px/1.44 Arial}
+.detail b {color:#72e7ce}
+.detail span {color:var(--cyan);font-weight:bold}
+footer {margin:26px 0 0;display:flex;justify-content:space-between;align-items:center;padding:22px 0 27px;font-size:20px;font-weight:bold;border-top:1px solid #28405a;color:#b8cbe0}
+footer strong {color:var(--cyan)}
+footer span {color:var(--orange);padding:0 10px}
+</style>
+<body><main>
+<header><img src="../../rebirth-chart-site/assets/droid-advisor-logo.png" alt=""><div><div class="eyeline">Droid Tycoon &nbsp; / &nbsp; December 26</div><h1>DROID ADVISOR</h1></div><aside><b>RB55 &amp; <span>RED KYBER</span></b><div>6 paths &nbsp; / &nbsp; 330 rebirth cards</div></aside></header>
+<div class="head"><span class="seq">01</span><h2>Rebirth chart</h2><span class="stat">Path 5 &nbsp; / &nbsp; “Sell” applies after the rank &nbsp; / &nbsp; <span class="loud">4 Red Kyber droids</span></span></div>
+<div class="clipping" data-frame="01 46 421 1268 383"></div>
+<section class="twin">
+<article class="dex">
+<div class="head"><span class="seq">02</span><h2>Scourgedex checklist</h2><span class="stat">101 droids</span></div>
+<div class="detail"><div>Mark each droid <b>Have</b> once you’ve set it aside. Open <span>Blueprints</span> to reserve copies for fusions and see what you still need.</div></div>
+<div class="clipping" data-frame="02 60 480 658 371"></div>
+</article>
+<article>
+<div class="head"><span class="seq">03</span><h2>Protocol stations</h2><span class="stat">Red KL-NK on · Nova 10</span></div>
+<div class="clipping" data-frame="03 71 244 766 567"></div>
+</article></section>
+<div class="head"><span class="seq">04</span><h2>Iconic traits</h2><span class="stat gold">14 Iconics &nbsp; / &nbsp; Rainbow traits &amp; base perks</span></div>
+<div class="clipping" data-frame="04 75 359 1310 205"></div>
+<footer><strong>droid-advisor-rebirth-chart.vercel.app</strong><div>28 fusion recipes <span>•</span> Income for 115 droids</div></footer>
+</main>
+<script>
+const captures=['','01-Rebirth-RB53-55','02-Scourgedex','03-Protocol-Stations','04-Iconic-Traits'];
+for(const box of document.querySelectorAll('[data-frame]')){
+ const [id,x,y,w,h]=box.dataset.frame.split(' ').map(Number);
+ const i=document.createElement('img');i.src='Screenshots/'+captures[id]+'.png';
+ const ratio=box.getBoundingClientRect().width/w;
+ box.style.height=h*ratio+'px';
+ i.style.left=-x*ratio+'px'; i.style.top=-y*ratio+'px';
+ i.onload=()=>{i.style.width=(i.naturalWidth/1.5)*ratio+'px'};
+ box.append(i);
+}
+</script></body></html>

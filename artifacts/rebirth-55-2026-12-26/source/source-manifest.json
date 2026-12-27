@@ -1,0 +1,52 @@
+{
+  "cycle-1.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-1.json",
+    "retrievedUTC": "2026-12-26T16:34:17.382763+00:00",
+    "sha256": "96caf1fbc462a0a5d01de300ed48066a27f5a78d58b99e402fffc856628fb222"
+  },
+  "cycle-2.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-2.json",
+    "retrievedUTC": "2026-12-26T16:34:17.375391+00:00",
+    "sha256": "431f77eff0f88bdaf65823c2e48e0ce52c51be09dc93b1c81238bd4fe580d8de"
+  },
+  "cycle-3.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-3.json",
+    "retrievedUTC": "2026-12-26T16:34:17.619121+00:00",
+    "sha256": "42ec493f9159eef68353949d7e19ec56c47840a2a4771881bb2263cb08adec3d"
+  },
+  "cycle-4.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-4.json",
+    "retrievedUTC": "2026-12-26T16:34:17.392920+00:00",
+    "sha256": "c007192caec97dba7e25fb42ba5d8557146703cf211637cdc9598f220ae88ec2"
+  },
+  "cycle-5.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-5.json",
+    "retrievedUTC": "2026-12-26T16:34:17.404397+00:00",
+    "sha256": "27f49cf420dd16840aed098b9225715f894b179db94b04fc90d0099735fa831c"
+  },
+  "cycle-6.json": {
+    "url": "https://droidarchives.co.uk/data/rebirth-cycles/cycle-6.json",
+    "retrievedUTC": "2026-12-26T16:34:17.501385+00:00",
+    "sha256": "4b5a35534fa48c2378daae98c4f0bee56ee2f53b1f8183f3707c96b9e0584dc4"
+  },
+  "nova-shop.json": {
+    "url": "https://droidarchives.co.uk/data/nova-shop.json",
+    "retrievedUTC": "2026-12-26T16:34:17.481170+00:00",
+    "sha256": "115287f4c36c949ae133540a3445673b3087c09a3fd68de6740de6387020172e"
+  },
+  "droidex-v1-43.html": {
+    "url": "https://www.dubtrackr.win/droidex/updates/droid-tycoon-v1-43/",
+    "retrievedUTC": "2026-12-26T16:34:17.639253+00:00",
+    "sha256": "87e399d0b7da9a3cdea1c02a9c304f093680dd2944f0380d5d5ad417d8bb0d5f"
+  },
+  "droidex-srb.html": {
+    "url": "https://www.dubtrackr.win/droidex/guides/droid-tycoon-super-rebirth-nova-crystals/",
+    "retrievedUTC": "2026-12-26T16:34:17.648841+00:00",
+    "sha256": "446cb5ec2c85f4ddc7c4a07eb3ba4d99129b66564d2dadb28fb1fe3f4ad27d0f"
+  },
+  "droids.json": {
+    "url": "https://droidarchives.co.uk/data/droids.json",
+    "retrievedUTC": "2026-12-26T16:36:20.760769+00:00",
+    "sha256": "35056abfb09d2c0b21e2e513f4fdb80d41fbcec9fd0bcefa5b39d8c7ffd818e2"
+  }
+}

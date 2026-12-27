@@ -15,23 +15,17 @@ QUALITY_ORDER = {
     "STELLAR": 6,
     "KYBER": 7,
     # Display order only. Use quality_covers for rebirth eligibility.
-    "KYBER_GREEN": 7,
-    "KYBER_BLUE": 7.1,
-    "KYBER_PURPLE": 7.2,
-    "KYBER_YELLOW": 7.3,
+    "KYBER_GREEN": 7.1,
+    "KYBER_BLUE": 7.2,
+    "KYBER_PURPLE": 7.3,
+    "KYBER_YELLOW": 7.4,
+    "KYBER_RED": 7.5,
     "SCOURGE": 8,
 }
 
+ACTIVE_KYBER = tuple(name for name in QUALITY_ORDER if name.startswith("KYBER_"))
 SPAWN_VARIANT_ORDER = {
-    "DEFAULT": 0,
-    "GOLD": 1,
-    "DIAMOND": 2,
-    "RAINBOW": 3,
-    "BESKAR": 4,
-    "GALACTIC": 5,
-    "STELLAR": 6,
-    "KYBER": 7,
-    "SCOURGE": 8,
+    ("DEFAULT" if name == "BASE" else name): level for name, level in QUALITY_ORDER.items()
 }
 RARITY_ORDER = {
     "COMMON": 0,
@@ -44,7 +38,12 @@ SPAWN_VARIANTS = tuple(SPAWN_VARIANT_ORDER)
 RARITIES = tuple(RARITY_ORDER)
 INVENTORY_RARITIES = RARITIES + ("ICONIC",)
 
-ACTIVE_KYBER = ("KYBER_GREEN", "KYBER_BLUE", "KYBER_PURPLE", "KYBER_YELLOW")
+
+def variant_label(value: str) -> str:
+    """Display an active finish in game order, e.g. Red Kyber."""
+    if value in ACTIVE_KYBER:
+        return f"{value.removeprefix('KYBER_').title()} Kyber"
+    return value.title()
 
 
 def quality_covers(owned: str, required: str) -> bool:

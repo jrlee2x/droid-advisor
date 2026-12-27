@@ -1,6 +1,6 @@
 """Verified rebirth-cycle data shared by the workbook and advisor."""
 
-MAX_REBIRTH = 50
+MAX_REBIRTH = 55
 NUM_CYCLES = 6
 
 CYCLES = {
@@ -262,6 +262,55 @@ LATE_REBIRTHS = {1: [('SEN-TRI', 'SKM-MR', 'TDA'),
      ('QIK-BIT', 'GUNRUNNER', 'B2 HEAVY'),
      ('FUS-3', 'LOM', 'OPTI-STRK')]}
 for _cycle, _rows in LATE_REBIRTHS.items():
+    CYCLES[_cycle].extend(_rows)
+
+
+# v1.43, RB51-55. Sources and name aliases in docs/rebirth-55-2026-12-26.md.
+RED_KYBER_REBIRTHS = {
+    1: [
+        ("KL-NK", "KT", "OPTI-POD"),
+        ("RIV-3T", "ORB-WALKER", "LO"),
+        ("LUG-G", "AMP WALKER", "LOADLIFTER"),
+        ("X-ONK", "MO-TRAK", "OPTI-STRK"),
+        ("AX-L", "RIC", "KX"),
+    ],
+    2: [
+        ("SCRP-R", "R6", "AMP WALKER"),
+        ("ARM-CORE", "SNOW MOUSE", "GUNRUNNER"),
+        ("ORB-XL", "DRFT-R", "MONO-WLKR"),
+        ("FUS-3", "STRIKE-ORB", "R2"),
+        ("RIV-3T", "PZ", "TRI-TEK"),
+    ],
+    3: [
+        ("KL-NK", "SEN-TRI", "CYCLO-GRAV"),
+        ("N-UL", "RIC", "LEP"),
+        ("OPT-AR", "B2 HEAVY", "TRAK-R"),
+        ("RO-TOR", "GROUNDMECH", "B2 SUPER"),
+        ("QIK-BIT", "LOADLIFTER", "DRFT-R"),
+    ],
+    4: [
+        ("LOW-MO", "LEP", "B2 HEAVY"),
+        ("AX-L", "TRI-TEK", "MO-TRAK"),
+        ("HV-EE", "IG", "MONO-WLKR"),
+        ("STRD-3", "TRAK-R", "B2 SUPER"),
+        ("N-UL", "PZ", "RIC-1200"),
+    ],
+    5: [
+        ("SRV-O", "HAUL-R", "CYCLENS"),
+        ("X-ONK", "STRIKE-ORB", "TRI-TEK"),
+        ("BI-BIT", "UTIL-TEC", "B2 HEAVY"),
+        ("MO-TRO", "MO-TRAK", "IG"),
+        ("SKM-MR", "TDA", "PROTO-ROLLER"),
+    ],
+    6: [
+        ("LUG-G", "BB", "AMP WALKER"),
+        ("AXI-POD", "STRIKE-ORB", "MO-TRAK"),
+        ("SCRP-R", "CYCLENS", "MECHA-DROID"),
+        ("ORB-XL", "TRAK-R", "IG"),
+        ("RO-TOR", "PZ", "MONO-WLKR"),
+    ],
+}
+for _cycle, _rows in RED_KYBER_REBIRTHS.items():
     CYCLES[_cycle].extend(_rows)
 
 

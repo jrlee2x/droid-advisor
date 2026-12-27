@@ -15,8 +15,21 @@ from PIL import Image, ImageEnhance, ImageOps
 from .engine import ALL_DROIDS, canonical
 from .cycles import CYCLES, MAX_REBIRTH
 from .droid_catalog import CATALOG, droid_metadata
-from .qualities import RARITY_ORDER, SPAWN_VARIANT_ORDER
+from .qualities import ACTIVE_KYBER, RARITY_ORDER, SPAWN_VARIANT_ORDER, variant_label
 from .advice_state import TextPatch, VisualEvidence
+
+
+# OCR can give either "Red Kyber" or "Kyber Red". Match whole colour
+# words on cards so e.g. BLUEPRINT or REQUIRED never counts as a colour.
+_KYBER_COLOURS = "|".join(value.removeprefix("KYBER_") for value in ACTIVE_KYBER)
+_KYBER_BADGE = re.compile(
+    rf"\b(?=(?:KYBER[\s-]+({_KYBER_COLOURS})|({_KYBER_COLOURS})[\s-]+KYBER)\b)"
+)
+_SPAWN_LABELS = {canonical(value): value for value in SPAWN_VARIANT_ORDER}
+_FINISH_LABELS = set(_SPAWN_LABELS) | {canonical(variant_label(value)) for value in ACTIVE_KYBER}
+_SPAWN_NOTIFICATION = re.compile(
+    rf"({'|'.join(_SPAWN_LABELS)})DROID({'|'.join(RARITY_ORDER)})SPAWN(?:ED)?"
+)
 
 
 @dataclass(frozen=True)
@@ -496,12 +509,13 @@ def owned_droid(tokens: list[OcrToken]) -> tuple[str | None, float]:
         else:
             line.append(token)
     candidates: dict[str, float] = {}
-    labels = set(SPAWN_VARIANT_ORDER) | set(RARITY_ORDER) | {"ICONIC", "WORKER", "COMPANION", "BATTLE"}
+    labels = _FINISH_LABELS | set(RARITY_ORDER) | {"ICONIC", "WORKER", "COMPANION", "BATTLE"}
     for line in lines:
         line.sort(key=lambda token: token.center[0])
         compact = canonical(" ".join(token.text for token in line))
         if any(cue in compact for cue in (
-            "SAFETOSELL", "KEEP", "NEEDEDAT", "NOTUSEDINTHISCYCLE", "LASTNEEDED",
+            "SAFETOSELL", "KEEP", "NEEDEDAT", "NOTUSEDINTHISCYCLE", "NOTUSEDONTHISPATH",
+            "LASTNEEDED", "FUSIONOPTION", "OPTIONALSUBSTITUTE",
         )):
             continue
         # Only standalone badge/role tokens can be removed. Unknown text
@@ -604,18 +618,17 @@ def card_controls_visual_evidence(full_image, image, region_name, controls):
 
 def blueprint_details(tokens: list[OcrToken]) -> tuple[str | None, str | None]:
     """Return optional (finish, rarity) labels from the blueprint card."""
-    words = " ".join(token.text.upper() for token in tokens if token.confidence >= 0.80)
+    words = " ".join(token.text.upper() for token in tokens if token.confidence >= 0.80).replace("_", " ")
     finishes = {value for value in SPAWN_VARIANT_ORDER if re.search(r"\b" + value + r"\b", words)}
     rarities = {value for value in (*RARITY_ORDER, "ICONIC") if re.search(r"\b" + value + r"\b", words)}
     finish = next(iter(finishes)) if len(finishes) == 1 else None
     rarity = next(iter(rarities)) if len(rarities) == 1 else None
     if finish == "KYBER":
-        colours = re.findall(
-            r"\b(?:KYBER[\s_-]+(GREEN|BLUE|PURPLE|YELLOW)|(GREEN|BLUE|PURPLE|YELLOW)[\s_-]+KYBER)\b", words,
-        )
-        colours = {left or right for left, right in colours}
+        colours = {left or right for left, right in _KYBER_BADGE.findall(words)}
         if len(colours) == 1:
             finish = "KYBER_" + next(iter(colours))
+        elif colours:
+            finish = None  # Conflicting badges must not create an inactive inventory entry.
     return finish, rarity
 
 
@@ -627,6 +640,13 @@ def high_value_spawn(
     minimum_rarity: str = "LEGENDARY",
 ) -> tuple[str, str] | None:
     """Read Sandcrawler notifications meeting both configured minimums."""
+    def notification_text(items: Iterable[OcrToken]) -> str:
+        words = " ".join(item.text.upper() for item in items)
+        # Flip the prefix only at a word boundary before compacting the OCR.
+        # Otherwise the end of "REQUIRED KYBER" would look like a red badge.
+        words = re.sub(rf"\b({_KYBER_COLOURS})[\s_-]*KYBER", r"KYBER\1", words)
+        return canonical(words).replace("BESKER", "BESKAR")
+
     relevant_tokens = []
     for token in tokens:
         cx, cy = token.center
@@ -648,26 +668,22 @@ def high_value_spawn(
         else:
             line.append(token)
     line_texts = [
-        canonical(" ".join(item.text for item in sorted(line, key=lambda token: token.center[0])))
-        .replace("BESKER", "BESKAR")
+        notification_text(sorted(line, key=lambda token: token.center[0]))
         for line in lines
     ]
-    compact = canonical(" ".join(token.text for token in relevant_tokens)).replace("BESKER", "BESKAR")
-    notification_pattern = re.compile(
-        r"(DEFAULT|GOLD|DIAMOND|RAINBOW|BESKAR|GALACTIC|STELLAR|KYBER|SCOURGE)"
-        r"DROID(COMMON|RARE|EPIC|LEGENDARY|MYTHIC)SPAWN(?:ED)?"
-    )
+    compact = notification_text(relevant_tokens)
     match = next(
         (
             candidate
             for text in (*line_texts, compact)
-            if (candidate := notification_pattern.search(text))
+            if (candidate := _SPAWN_NOTIFICATION.search(text))
         ),
         None,
     )
     if not match:
         return None
-    finish, rarity = match.groups()
+    label, rarity = match.groups()
+    finish = _SPAWN_LABELS[label]
     variant_floor = SPAWN_VARIANT_ORDER.get(str(minimum_variant).upper(), SPAWN_VARIANT_ORDER["BESKAR"])
     rarity_floor = RARITY_ORDER.get(str(minimum_rarity).upper(), RARITY_ORDER["LEGENDARY"])
     if SPAWN_VARIANT_ORDER[finish] >= variant_floor and RARITY_ORDER[rarity] >= rarity_floor:
@@ -761,7 +777,8 @@ def selected_droid(tokens: list[OcrToken], width: int, height: int) -> tuple[str
         token_key = canonical(token.text)
         if token_key in role_labels or any(
             phrase in token.text.upper()
-            for phrase in ("SAFE TO SELL", "KEEP", "NEEDED AT", "NOT USED IN THIS CYCLE")
+            for phrase in ("SAFE TO SELL", "KEEP", "NEEDED AT", "NOT USED IN THIS CYCLE",
+                           "NOT USED ON THIS PATH", "FUSION OPTION", "OPTIONAL SUBSTITUTE")
         ):
             continue
         identity_tokens.append(token)

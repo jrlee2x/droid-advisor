@@ -19,7 +19,7 @@ REFERENCE = json.loads((Path(__file__).parent / 'fixtures/update-v1.42.json').re
 
 @pytest.mark.parametrize('cycle', range(1, 7))
 def test_every_rebirth_slot_matches_saved_reference(cycle):
-    assert len(CYCLES[cycle]) == 50
+    assert len(REFERENCE["cycles"][str(cycle)]) == 50
     for row in REFERENCE['cycles'][str(cycle)]:
         rank = row['to']
         expected = sorted((canonical(d['droidName']), d['variant'].replace('DEFAULT', 'BASE')) for d in row['requiredDroids'])
@@ -27,7 +27,7 @@ def test_every_rebirth_slot_matches_saved_reference(cycle):
         assert actual == expected
     assert active_rebirth(cycle, 40) == (cycle, 41)
     assert active_rebirth(cycle, 49) == (cycle, 50)
-    assert active_rebirth(cycle, 50) == (cycle % 6 + 1, 1)
+    assert active_rebirth(cycle, 50) == (cycle, 51)
 
 
 def test_all_recipes_preserve_ingredient_multiplicity():
@@ -69,7 +69,10 @@ def test_owned_fusion_covers_its_components_with_color_checks(tmp_path):
     assert ledger.assess(3, 48, 'KX').covered
     ledger.set('X-ONK', 1, 'SCOURGE')
     assert not ledger.assess(3, 48, 'KX').covered
-    assert advise(3, 48, 'X-ONK').next_needed == 50
+    result = advise(3, 48, 'X-ONK')
+    assert result.next_needed is None and result.next_direct is None
+    assert result.coverage_only and not result.safe_to_sell
+    assert "Optional substitute for KX at RB50" in result.message
 
 
 def test_groundmech_is_reserved_for_required_scrp_r():

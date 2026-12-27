@@ -1,0 +1,26 @@
+{
+  "errors": [],
+  "widths": [
+    320,
+    375,
+    390,
+    640,
+    768,
+    1024,
+    1080,
+    1280,
+    1440
+  ],
+  "clips": [
+    {
+      "name": "Droid-Advisor-Protocol-Credits.png",
+      "digest": "0d6f46d314579a8568e800e61ec394a32692bf49f75fd8e854f2e1b1b94e0888"
+    }
+  ],
+  "links": [
+    "https://droid-advisor-rebirth-chart.vercel.app/#credit-multipliers",
+    "https://droid-advisor-rebirth-chart.vercel.app/#protocol-stations"
+  ],
+  "count": 974,
+  "passed": true
+}

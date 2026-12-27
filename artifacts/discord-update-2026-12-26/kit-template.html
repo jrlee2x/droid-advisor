@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Droid Advisor • Discord announcement</title>
+<style>
+:root{--cyan:#34d7ff;--light:#c1d4e7;--border:#254561;--panel:#0b1a2e;--bg:#07111f;--white:#f8fbff;--orange:#ff9d00;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.42 Arial,"Segoe UI Emoji",sans-serif;color:var(--white);background:radial-gradient(ellipse 62% 550px at 14% 0,#0d2946,transparent 86%),var(--bg)}
+main{margin:auto;width:min(1390px,94%);padding-bottom:40px}
+header,nav,.actions,.mode,.row{display:flex;align-items:center;gap:12px}
+header{border-bottom:1px solid var(--border);padding:18px 0}
+header strong{font:22px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+header span{margin-left:auto;color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.instruction{margin:20px 0 24px;color:var(--light);font-size:16px}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+nav{padding:16px 18px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.number{background:#103450;color:var(--cyan);font:bold 14px Arial;padding:7px;border-radius:6px}
+nav b{font:19px 'Arial Black',Arial,sans-serif;letter-spacing:-.6px}
+button,.download{color:var(--cyan);background:#0c243a;font:bold 14px/1.2 Arial;min-height:40px;border:1px solid #28536f;padding:0 15px;border-radius:8px;cursor:pointer}
+button:hover,.download:hover,button[aria-pressed=true]{background:#103450;border-color:var(--cyan)}
+button:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:2px}
+button.copy{margin-left:auto;background:var(--orange);border:0;color:#07111f;padding:0 18px}
+button.copy:hover{background:#ffb541}
+.mode{padding:12px 20px;gap:8px}
+.mode button{min-height:30px;font-size:13px;padding:0 10px}
+.mode span{margin-left:auto;color:#9cb0c8;font-size:12px}
+.text{font:16px/1.37 "Segoe UI","Segoe UI Emoji",sans-serif;background:#222329;color:#e9e9ee;padding:20px 22px 24px}
+.text a{color:#76caff;text-decoration:none}
+.text a:hover{text-decoration:underline}
+.text h1,.text h2{line-height:1.18;font-size:24px;letter-spacing:-.5px;margin:0 0 10px;color:white}
+.text h2{font-size:20px;margin:22px 0 12px}
+.text b{font-weight:700;color:white}
+.text blockquote{border-left:4px solid #5c606b;border-radius:3px;margin:0;padding:3px 0 3px 13px}
+.text time,.text code{background:#393b42;border-radius:4px;padding:0 4px}
+.text code{font:14px Consolas,monospace}
+section+section{margin-top:14px}
+textarea{display:block;width:100%;height:740px;resize:vertical;background:#081627;color:#f8fbff;font:15px/1.58 Consolas,monospace;border:0;padding:22px}
+#selected{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto;background:#07111f;cursor:zoom-in}
+.row{padding:12px 18px;justify-content:space-between;color:var(--light);font-weight:bold;font-size:15px}
+.download{display:inline-flex;align-items:center;text-decoration:none;min-height:32px;font-size:13px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:0 18px}
+.shot{padding:4px;min-width:0;overflow:hidden}
+.shot img{width:100%;height:66px;object-fit:cover;object-position:50% 45%;border-radius:5px;display:block}
+.shot span{display:block;font-size:12px;font-weight:normal;color:var(--light);margin:7px 0 4px}
+.shot[aria-pressed=true] span{color:var(--cyan)}
+.note{padding:12px 18px 16px;margin:0;font-size:13px;color:#adc1d8}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:14px 22px;border:1px solid #508f83;color:#c2fff2;background:#113a36;border-radius:12px;font-weight:700;z-index:10;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:1020px){.grid{grid-template-columns:1fr}main{width:min(760px,94%)}}
+@media(max-width:560px){header{gap:8px}header strong{font-size:17px}header span{font-size:10px;max-width:103px;text-align:right}header img{max-width:38px;height:auto}nav{padding:12px 10px;gap:7px}nav b{font-size:16px}.number{padding:5px;font-size:12px}button.copy{padding:0 10px;font-size:13px}.text{padding:16px;font-size:15px}.text h1{font-size:20px}.mode{padding:10px;flex-wrap:wrap}.mode span{font-size:11px}.shots{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px}.row{padding:12px;gap:3px;font-size:14px}.instruction{font-size:15px}#toast{width:90%}}
+</style></head>
+<body><main>
+<header><img width="50" height="50" src="@LOGO@" alt=""><strong>DROID ADVISOR</strong><span>Discord announcement</span></header>
+<p class="instruction">Copy the message and paste it into Discord. Before sending, copy the image and paste it into the same draft. Use the thumbnails to choose a different screenshot.</p>
+<div class="grid">
+<div class="panel">
+<nav><span class="number">01</span><b>Message</b><button class="copy" id="text-copy">Copy message</button></nav>
+<div class="mode"><button aria-pressed="true" id="preview">Preview</button><button aria-pressed="false" id="code">Discord text</button><span>@COUNT@ / 2,000</span></div>
+<div class="text" id="formatted">@MESSAGE@</div>
+<textarea spellcheck="false" aria-label="Discord markdown" readonly hidden id="raw">@RAW@</textarea>
+<p class="note">Discord shows the unlock time in each reader’s time zone. The preview uses your local time.</p>
+</div>
+<div class="panel">
+<nav><span class="number">02</span><b>Attachment</b><button class="copy" id="image-copy">Copy image</button></nav>
+<img id="selected" alt="Announcement attachment" tabindex="0" role="button" title="Open full-size image">
+<div class="row"><span id="caption"></span><a id="save" class="download">Save PNG</a></div>
+<div class="shots">@IMAGES@</div><p class="note">These screenshots show the live website with example checklist progress and Protocol settings. Selecting an image changes only this preview.</p>
+</div>
+</div></main>
+<div id="toast" role="status" hidden></div>
+<script>
+const el=id=>document.getElementById(id),raw=el('raw'),image=el('selected'),save=el('save'),feedback=el('toast');
+let delay;
+const say=s=>{feedback.textContent=s;feedback.hidden=false;clearTimeout(delay);delay=setTimeout(()=>feedback.hidden=true,4200)};
+document.querySelectorAll('time').forEach(t=>{const d=new Date(Number(t.dataset.time)*1000);t.dateTime=d.toISOString();t.textContent=d.toLocaleString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})});
+function change(code){raw.hidden=!code;el('formatted').hidden=code;el('preview').setAttribute('aria-pressed',!code);el('code').setAttribute('aria-pressed',code)}
+el('preview').onclick=()=>change(false);el('code').onclick=()=>change(true);
+el('text-copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(raw.value);say("Message copied. Paste it into Discord first.")}
+ catch(e){change(true);raw.focus();raw.select();say(document.execCommand('copy')?'Message copied. Paste it into Discord first.':'The message is selected. Press Ctrl+C to copy.')}
+};
+const shots=document.querySelectorAll('.shot');
+function choose(btn){for(const s of shots)s.setAttribute('aria-pressed',s===btn);image.src=btn.querySelector('img').src;save.href=image.src;save.download=btn.dataset.name;image.alt=btn.innerText;el('caption').textContent=btn.innerText}
+for(const btn of shots)btn.onclick=()=>choose(btn);choose(shots[0]);
+image.onclick=()=>{const w=window.open('','_blank');if(w){w.document.title=save.download;const i=w.document.createElement('img');i.src=image.src;w.document.body.style='margin:0;background:#07111f';i.style='display:block;max-width:100%;margin:auto;cursor:zoom-in';i.onclick=()=>{const fit=i.style.maxWidth==='100%';i.style.maxWidth=fit?'none':'100%';i.style.cursor=fit?'zoom-out':'zoom-in'};w.document.body.appendChild(i)}};
+image.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();image.click()}};
+el('image-copy').onclick=async()=>{
+ try{const bin=atob(image.src.split(',')[1]);const blob=new Blob([Uint8Array.from(bin,x=>x.charCodeAt(0))],{type:'image/png'});await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]);say("Image copied. Paste it into the Discord draft.")}
+ catch(e){say('Use Save PNG, then drag that file into the Discord draft.')}
+};
+</script></body></html>
